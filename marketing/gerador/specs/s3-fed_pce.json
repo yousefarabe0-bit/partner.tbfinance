@@ -1,0 +1,82 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-fed.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-fed.jpg",
+   "h": 1350,
+   "pos": "center center",
+   "brilho": 0.82,
+   "kicker": "MUNDO",
+   "titulo": "A inflação nos EUA acelerou para 3,8% e o Fed deve *subir os juros* na semana que vem.",
+   "fs": 72,
+   "credito": "Foto: AgnosticPreachersKid (CC BY-SA 3.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O DADO",
+   "titulo": "O índice preferido do Fed subiu",
+   "escuro": true,
+   "fonte": "Fontes: CNBC (25/11/2026); Benzinga (25/11/2026).",
+   "lista": [
+    "PCE: 3,8% em 12 meses, em outubro",
+    "Núcleo (sem alimentos e energia): 3,3%, acima do previsto",
+    "Quase o dobro da meta de 2% do Fed"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE VEM",
+   "titulo": "Mercado já conta com *alta de juros*",
+   "escuro": true,
+   "fonte": "Fontes: CNBC (25/11/2026); Benzinga (25/11/2026).",
+   "paragrafos": [
+    "O Fed decide em 8 e 9 de dezembro. Segundo a CNBC, o mercado precifica totalmente uma alta de 0,25 ponto. É o remédio clássico: juro mais alto para frear os preços."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O DETALHE",
+   "titulo": "Renda subiu, *poupança* também",
+   "escuro": true,
+   "fonte": "Fontes: CNBC (25/11/2026); Benzinga (25/11/2026).",
+   "paragrafos": [
+    "A renda pessoal subiu 0,7% e o consumo, 0,3%. A taxa de poupança foi a 4,1%: mesmo ganhando mais, as famílias seguraram gastos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "POR QUE IMPORTA",
+   "titulo": "Juro lá fora mexe aqui dentro",
+   "escuro": true,
+   "fonte": "Fontes: CNBC (25/11/2026); Benzinga (25/11/2026).",
+   "paragrafos": [
+    "Juros mais altos nos EUA tendem a atrair investimentos para lá. Isso pode pressionar preços de importados e o custo do crédito no Brasil."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Inflação alta pede plano",
+   "escuro": true,
+   "fonte": "Fontes: CNBC (25/11/2026); Benzinga (25/11/2026).",
+   "lista": [
+    "Revise seus gastos fixos a cada trimestre",
+    "Prefira dívidas com parcela fixa e juros menores",
+    "Se a renda subir, guarde uma parte antes de gastar"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Juros subindo? Troque dívida cara antes que piore.",
+   "palavra": "EBOOK",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

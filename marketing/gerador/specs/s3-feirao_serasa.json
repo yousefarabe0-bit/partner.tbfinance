@@ -1,0 +1,84 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-cartoes.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-cartoes.jpg",
+   "h": 1350,
+   "pos": "center 0%",
+   "brilho": 0.82,
+   "kicker": "ÚLTIMA SEMANA",
+   "titulo": "O Feirão Serasa Limpa Nome termina no domingo (06/12). *Vale a pena correr?*",
+   "fs": 72,
+   "credito": "Foto: $5000 (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O EVENTO",
+   "titulo": "Prazo: até 23h59 de *06/12*",
+   "escuro": true,
+   "fonte": "Fontes: Serasa (novembro/2026); Folha de Pernambuco (12/11/2026).",
+   "lista": [
+    "Mais de 3,3 mil empresas parceiras",
+    "Mais de 750 milhões de ofertas",
+    "Descontos de até 99%, segundo a Serasa"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O CONTEXTO",
+   "titulo": "Recorde de *84,2 milhões* de inadimplentes",
+   "escuro": true,
+   "fonte": "Fontes: Serasa (novembro/2026); Folha de Pernambuco (12/11/2026).",
+   "paragrafos": [
+    "Em setembro, 51,1% dos adultos tinham contas em atraso. A dívida média por pessoa era de R$ 7.093,83, cerca de 4,4 salários mínimos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ONDE",
+   "titulo": "Online ou presencial",
+   "escuro": true,
+   "fonte": "Fontes: Serasa (novembro/2026); Folha de Pernambuco (12/11/2026).",
+   "lista": [
+    "Site e app oficiais da Serasa",
+    "Mais de 7 mil agências dos Correios, sem custo",
+    "Leve documento oficial com foto"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "CUIDADO",
+   "titulo": "Desconto bom é o que você *consegue pagar*",
+   "escuro": true,
+   "fonte": "Fontes: Serasa (novembro/2026); Folha de Pernambuco (12/11/2026).",
+   "paragrafos": [
+    "Um acordo quebrado faz a dívida voltar a pesar. Antes de fechar, confirme se a parcela cabe no orçamento até a última."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Checklist antes de aceitar",
+   "escuro": true,
+   "fonte": "Fontes: Serasa (novembro/2026); Folha de Pernambuco (12/11/2026).",
+   "lista": [
+    "Some todas as parcelas do acordo",
+    "Use só canais oficiais: golpes crescem nessas datas",
+    "Guarde o comprovante e confira a baixa da dívida"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Negocie só a parcela que cabe no bolso até o fim.",
+   "palavra": "EBOOK",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

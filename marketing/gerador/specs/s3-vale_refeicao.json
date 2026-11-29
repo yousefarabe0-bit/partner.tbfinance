@@ -1,0 +1,72 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-maquininha.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-maquininha.jpg",
+   "h": 1350,
+   "pos": "center 30%",
+   "brilho": 0.82,
+   "kicker": "BENEFÍCIOS",
+   "titulo": "Justiça restabeleceu o teto de 3,6% na taxa do vale-refeição. *O que muda no seu almoço?*",
+   "fs": 72,
+   "credito": "Foto: Basile Morin (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "TRF-1 derrubou a liminar das operadoras",
+   "escuro": true,
+   "fonte": "Fontes: Metrópoles (25/11/2026); Exame (24/11/2026).",
+   "paragrafos": [
+    "O TRF-1 suspendeu a liminar que livrava operadoras ligadas à ABBT (como Alelo, Pluxee e VR) das novas regras do PAT. A decisão é provisória e ainda será analisada pela 12ª Turma."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "AS REGRAS",
+   "titulo": "O que *volta a valer*",
+   "escuro": true,
+   "fonte": "Fontes: Metrópoles (25/11/2026); Exame (24/11/2026).",
+   "lista": [
+    "Taxa máxima de 3,6% por venda para o estabelecimento",
+    "Tarifa de intercâmbio limitada a 2%",
+    "Repasse ao restaurante em até 15 dias (antes, 30 ou mais)"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "POR QUE IMPORTA",
+   "titulo": "Taxa menor, *custo menor* para o comércio",
+   "escuro": true,
+   "fonte": "Fontes: Metrópoles (25/11/2026); Exame (24/11/2026).",
+   "paragrafos": [
+    "Quando o restaurante paga menos para aceitar o vale e recebe mais rápido, sobra fôlego para segurar preço. Mas o repasse ao cliente não é automático."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Faça o VR durar o mês todo",
+   "escuro": true,
+   "fonte": "Fontes: Metrópoles (25/11/2026); Exame (24/11/2026).",
+   "lista": [
+    "Divida o saldo pelos dias úteis e respeite o limite diário",
+    "Compare preços entre restaurantes e mercados",
+    "Evite cobrir com cartão de crédito o almoço que o VR não alcançou"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Trate o VR como um orçamento à parte e faça render o mês.",
+   "palavra": "DESTRAVA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

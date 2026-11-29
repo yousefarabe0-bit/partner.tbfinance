@@ -1,0 +1,82 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-contrato.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-contrato.jpg",
+   "h": 1350,
+   "pos": "center 40%",
+   "brilho": 0.82,
+   "kicker": "MUNDO",
+   "titulo": "Rede que vendia carro usado financiado para quem tinha crédito ruim quebrou nos EUA. *O que deu errado?*",
+   "fs": 72,
+   "credito": "Foto: Blogtrepreneur (CC BY 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "America's Car-Mart pediu *recuperação* nos EUA",
+   "escuro": true,
+   "fonte": "Fontes: Bloomberg (24/11/2026); Wolf Street (24/11/2026); Financier Worldwide (26/11/2026).",
+   "paragrafos": [
+    "Em 24/11, a rede entrou com pedido de Chapter 11 (a recuperação judicial americana) e acertou a venda de quase todos os ativos. Ela vendia carros usados e financiava a compra para clientes de crédito ruim."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "OS NÚMEROS",
+   "titulo": "Do auge ao *quase zero*",
+   "escuro": true,
+   "fonte": "Fontes: Bloomberg (24/11/2026); Wolf Street (24/11/2026); Financier Worldwide (26/11/2026).",
+   "lista": [
+    "Calote em empréstimo de US$ 300 mi com o fundo Silver Point",
+    "Fechou 60 lojas; restaram 94",
+    "Ação: de US$ 174,52 (2021) para cerca de US$ 0,31"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O MOTIVO",
+   "titulo": "Cliente atrasa, a empresa *afunda junto*",
+   "escuro": true,
+   "fonte": "Fontes: Bloomberg (24/11/2026); Wolf Street (24/11/2026); Financier Worldwide (26/11/2026).",
+   "paragrafos": [
+    "Com juros altos e atrasos recordes no crédito de carro para quem tem nome mais arriscado, o dinheiro que entrava ia primeiro para pagar a dívida da própria empresa. Faltou caixa para operar."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O SOCORRO",
+   "titulo": "Até para se salvar, *dinheiro caro*",
+   "escuro": true,
+   "fonte": "Fontes: Bloomberg (24/11/2026); Wolf Street (24/11/2026); Financier Worldwide (26/11/2026).",
+   "paragrafos": [
+    "O financiamento emergencial de US$ 60 mi cobra cerca de 14,4% ao ano, em dólar. Quem já está apertado costuma pagar mais caro para conseguir crédito."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Financiamento de carro: a conta inteira",
+   "escuro": true,
+   "fonte": "Fontes: Bloomberg (24/11/2026); Wolf Street (24/11/2026); Financier Worldwide (26/11/2026).",
+   "lista": [
+    "Some todas as parcelas e compare com o preço à vista",
+    "Inclua seguro, IPVA e manutenção no orçamento",
+    "A parcela só cabe se nenhuma outra conta ficar para trás"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Antes de financiar, some o custo total de todas as parcelas.",
+   "palavra": "EBOOK",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

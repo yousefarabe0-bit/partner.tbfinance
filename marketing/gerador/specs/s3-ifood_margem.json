@@ -1,0 +1,82 @@
+{
+ "tag": "YOUSEF AMER · @YOUSEFAMEROFICIAL",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-compra-online.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-compra-online.jpg",
+   "h": 1350,
+   "pos": "70% 20%",
+   "brilho": 0.82,
+   "kicker": "NEGÓCIOS",
+   "titulo": "O iFood derrubou a margem de 22% para 2% para defender o mercado. *Estratégia ou risco?*",
+   "fs": 72,
+   "credito": "Foto: Shixart1985 (CC BY 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Cresceu, mas *lucrou bem menos*",
+   "escuro": true,
+   "fonte": "Fontes: Brazil Journal (25/11/2026).",
+   "lista": [
+    "Receita de abril a setembro: R$ 6,6 bi, alta de 32%",
+    "Ebitda: R$ 131 mi, margem de 2%",
+    "No ano fiscal anterior, a margem era de 22%"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O MOTIVO",
+   "titulo": "*R$ 24 bi* em investimento",
+   "escuro": true,
+   "fonte": "Fontes: Brazil Journal (25/11/2026).",
+   "paragrafos": [
+    "O plano prevê R$ 24 bi entre abril de 2026 e março de 2027; cerca de R$ 16 bi já foram aplicados. O objetivo é segurar clientes diante de rivais como a chinesa Keeta."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A DEFESA",
+   "titulo": "\"Movimento contracíclico\"",
+   "escuro": true,
+   "fonte": "Fontes: Brazil Journal (25/11/2026).",
+   "paragrafos": [
+    "O CEO Diego Barreto diz que o iFood perdeu só 5 pontos de participação em 18 meses e que a margem volta perto da anterior com investimento menor, cerca de R$ 8 bi, no 2º semestre."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE EU PENSO",
+   "titulo": "Sacrificar lucro só funciona com *prazo*",
+   "escuro": true,
+   "fonte": "Fontes: Brazil Journal (25/11/2026).",
+   "paragrafos": [
+    "Abrir mão de margem para proteger mercado é legítimo quando há caixa e data para acabar. Sem isso, vira sangria. Na vida pessoal, qualquer fase de aperto precisa da mesma regra."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Aperto planejado, não eterno",
+   "escuro": true,
+   "fonte": "Fontes: Brazil Journal (25/11/2026).",
+   "lista": [
+    "Vai gastar mais por um objetivo? Defina a data de fim",
+    "Tenha caixa para atravessar a fase sem cartão",
+    "Meça mês a mês se está funcionando"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Toda fase de aperto precisa de data para acabar.",
+   "palavra": "EBOOK",
+   "assinatura": "Yousef Amer · fundador da @tbfinance_"
+  }
+ ]
+}

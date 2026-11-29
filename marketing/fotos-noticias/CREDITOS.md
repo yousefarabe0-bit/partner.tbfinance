@@ -33,3 +33,7 @@
 | hq-amodei.jpg | Dario Amodei | TechCrunch | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 01.jpg |
 | hq-dolar.jpg | Celular com ChatGPT sobre notas de dólar | Jernej Furman | CC BY 2.0 | File:Smartphone with ChatGPT text on the US dollar banknotes background (52916923766).jpg |
 | hq-reais.jpg | Nota de R$ 20 | Oleg Yunakov | CC BY-SA 4.0 | File:20 Brazilian Real banknote featuring a Golden Lion Tamarin monkey.jpg |
+| hq-petroquimica.jpg | Polo petroquímico | Bill Kasman | CC BY-SA 2.0 | Mossmorran Petrochemical Plant (geograph 7756043) |
+| hq-latam.jpg | Boeing 787 da LATAM | Ad Meskens | CC BY-SA 4.0 | Frankfurt Latam Boeing 787 CC-BGM |
+| hq-fed.jpg | Federal Reserve, Washington | AgnosticPreachersKid | CC BY-SA 3.0 | Marriner S. Eccles Federal Reserve Board Building |
+| hq-plataforma.jpg | Plataforma de petróleo | FrogsLegs71 | CC BY-SA 3.0 | Risers going below a offshore oil platform |

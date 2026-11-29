@@ -1,0 +1,84 @@
+{
+ "tag": "YOUSEF AMER · @YOUSEFAMEROFICIAL",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-nasdaq-tower.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-nasdaq-tower.jpg",
+   "h": 1350,
+   "pos": "center 30%",
+   "brilho": 0.82,
+   "kicker": "NEGÓCIOS",
+   "titulo": "A CrowdStrike vai comprar a Zscaler por US$ 43,9 bi sem pegar empréstimo. *Como assim?*",
+   "fs": 72,
+   "credito": "Foto: Nielsoncaetanosalmeron (CC BY 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Compra paga *100% em ações*",
+   "escuro": true,
+   "fonte": "Fontes: CrowdStrike, comunicado à SEC (23/11/2026).",
+   "lista": [
+    "Valor: cerca de US$ 43,9 bi",
+    "Prêmio de 34% sobre a cotação de 20/11",
+    "Cada ação da Zscaler vira 1,135 ação da CrowdStrike"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A ESTRATÉGIA",
+   "titulo": "Comprar clientes e *mercado*",
+   "escuro": true,
+   "fonte": "Fontes: CrowdStrike, comunicado à SEC (23/11/2026).",
+   "lista": [
+    "Cerca de 8 mil clientes da Zscaler ainda não são da CrowdStrike",
+    "Empresa combinada começa com mais de US$ 10 bi em receita recorrente",
+    "Meta: US$ 500 mi por ano em corte de custos em até 24 meses"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O CUSTO",
+   "titulo": "Sem dívida, mas *com diluição*",
+   "escuro": true,
+   "fonte": "Fontes: CrowdStrike, comunicado à SEC (23/11/2026).",
+   "paragrafos": [
+    "Pagar em ações evita empréstimo, mas divide o bolo: os acionistas atuais da CrowdStrike ficarão com cerca de 84,1% da empresa combinada. Nada sai de graça."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE EU PENSO",
+   "titulo": "A melhor compra é a que *não vira dívida*",
+   "escuro": true,
+   "fonte": "Fontes: CrowdStrike, comunicado à SEC (23/11/2026).",
+   "paragrafos": [
+    "Empresas grandes pensam tanto em como pagar quanto no que comprar. Na vida pessoal, comprar alto e financiar no juro errado é o caminho mais curto para o aperto."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Antes de comprar grande",
+   "escuro": true,
+   "fonte": "Fontes: CrowdStrike, comunicado à SEC (23/11/2026).",
+   "lista": [
+    "Pergunte: dá para pagar sem juros?",
+    "Se precisar financiar, compare o CET de várias ofertas",
+    "Lembre: toda parcela divide o seu orçamento futuro"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Antes de uma compra grande, pergunte: dá para pagar sem juros?",
+   "palavra": "EBOOK",
+   "assinatura": "Yousef Amer · fundador da @tbfinance_"
+  }
+ ]
+}

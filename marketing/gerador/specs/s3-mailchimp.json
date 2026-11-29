@@ -1,0 +1,82 @@
+{
+ "tag": "YOUSEF AMER · @YOUSEFAMEROFICIAL",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-dolar.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-dolar.jpg",
+   "h": 1350,
+   "pos": "center center",
+   "brilho": 0.82,
+   "kicker": "NEGÓCIOS",
+   "titulo": "A Intuit pagou US$ 12 bi no Mailchimp em 2021. Agora vendeu por US$ 3,68 bi. *O que isso ensina?*",
+   "fs": 72,
+   "credito": "Foto: Jernej Furman (CC BY 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Venda por cerca de *31%* do preço pago",
+   "escuro": true,
+   "fonte": "Fontes: Bending Spoons, comunicado à SEC (19/11/2026); TechCrunch (novembro/2026); FourWeekMBA (novembro/2026).",
+   "lista": [
+    "2021: Intuit compra o Mailchimp por US$ 12 bi",
+    "19/11/2026: venda à Bending Spoons por US$ 3,68 bi",
+    "Fechamento previsto para o início de 2027"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O MOTIVO",
+   "titulo": "O crescimento *parou*",
+   "escuro": true,
+   "fonte": "Fontes: Bending Spoons, comunicado à SEC (19/11/2026); TechCrunch (novembro/2026); FourWeekMBA (novembro/2026).",
+   "paragrafos": [
+    "A Intuit projeta receita do Mailchimp entre US$ 1,256 bi e US$ 1,266 bi no ano fiscal de 2027: de queda de 1% a estabilidade. O dinheiro deve ir para recompra de ações."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE EU PENSO",
+   "titulo": "Pagar no pico custa caro. *Insistir* custa mais.",
+   "escuro": true,
+   "fonte": "Fontes: Bending Spoons, comunicado à SEC (19/11/2026); TechCrunch (novembro/2026); FourWeekMBA (novembro/2026).",
+   "paragrafos": [
+    "A Intuit comprou no auge de 2021. O erro maior seria segurar por orgulho. Reconhecer a perda e realocar o dinheiro é decisão de quem pensa no longo prazo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A ANALOGIA",
+   "titulo": "Vale para carro, imóvel e dívida",
+   "escuro": true,
+   "fonte": "Fontes: Bending Spoons, comunicado à SEC (19/11/2026); TechCrunch (novembro/2026); FourWeekMBA (novembro/2026).",
+   "paragrafos": [
+    "Muita gente mantém um bem ou financiamento que não faz mais sentido só porque \"pagou caro\". O que importa é o melhor uso do dinheiro daqui para frente."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Revise o que você carrega",
+   "escuro": true,
+   "fonte": "Fontes: Bending Spoons, comunicado à SEC (19/11/2026); TechCrunch (novembro/2026); FourWeekMBA (novembro/2026).",
+   "lista": [
+    "Liste bens e parcelas que pesam mais do que ajudam",
+    "Compare o custo de manter com o de vender ou renegociar",
+    "Decida pelo futuro, não pelo preço que já pagou"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Decida pelo futuro, não pelo preço que você já pagou.",
+   "palavra": "PLANILHA",
+   "assinatura": "Yousef Amer · fundador da @tbfinance_"
+  }
+ ]
+}

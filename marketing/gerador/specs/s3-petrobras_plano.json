@@ -1,0 +1,82 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-plataforma.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-plataforma.jpg",
+   "h": 1350,
+   "pos": "center center",
+   "brilho": 0.82,
+   "kicker": "EMPRESAS",
+   "titulo": "A Petrobras vai investir US$ 122 bi em 5 anos e pagar R$ 15,6 bi extras. *Você tem um plano de 5 anos?*",
+   "fs": 72,
+   "credito": "Foto: FrogsLegs71 (CC BY-SA 3.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Plano 2027–2031 aprovado em 23/11",
+   "escuro": true,
+   "fonte": "Fontes: TV Sim Brasil (24/11/2026), com dados da Petrobras.",
+   "lista": [
+    "Investimento de US$ 122 bi, 12% acima do plano anterior",
+    "Mais de 70% em exploração e produção",
+    "Dividendo extraordinário de R$ 15,6 bi (R$ 1,21 por ação), pago em dezembro"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O OUTRO LADO",
+   "titulo": "Analistas acenderam *um alerta*",
+   "escuro": true,
+   "fonte": "Fontes: TV Sim Brasil (24/11/2026), com dados da Petrobras.",
+   "paragrafos": [
+    "O Itaú BBA viu investimentos de 2027 e 2028 bem acima do esperado. A XP avalia que o total pode pressionar a geração de caixa e os dividendos futuros."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A PREMISSA",
+   "titulo": "Todo plano depende de um *\"se\"*",
+   "escuro": true,
+   "fonte": "Fontes: TV Sim Brasil (24/11/2026), com dados da Petrobras.",
+   "paragrafos": [
+    "A Petrobras considera o petróleo Brent a US$ 74 em 2027 e US$ 70 de 2028 a 2031. Se o preço vier abaixo disso, a conta muda."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A LIÇÃO",
+   "titulo": "Dinheiro extra não é renda fixa",
+   "escuro": true,
+   "fonte": "Fontes: TV Sim Brasil (24/11/2026), com dados da Petrobras.",
+   "paragrafos": [
+    "Empresas separam o que é recorrente do que é extraordinário. Em casa, vale o mesmo: um dinheiro extra não deve virar parcela nova que dura anos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Faça o seu plano de 5 anos",
+   "escuro": true,
+   "fonte": "Fontes: TV Sim Brasil (24/11/2026), com dados da Petrobras.",
+   "lista": [
+    "Liste metas: quitar dívidas, reserva, patrimônio",
+    "Monte um cenário pessimista, não só o otimista",
+    "Renda extra vai primeiro para a dívida mais cara"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Escreva hoje 3 metas financeiras para 2031.",
+   "palavra": "PLANILHA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

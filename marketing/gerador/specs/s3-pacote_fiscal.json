@@ -1,0 +1,82 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-congresso.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-congresso.jpg",
+   "h": 1350,
+   "pos": "center center",
+   "brilho": 0.82,
+   "kicker": "ECONOMIA",
+   "titulo": "O Congresso aprovou o pacote fiscal: o governo também vai *apertar o cinto*. E o seu orçamento?",
+   "fs": 72,
+   "credito": "Foto: Jardelsliumba (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Câmara aprovou por *353 a 128*",
+   "escuro": true,
+   "fonte": "Fontes: O Tempo (23/11/2026); Exame (24/11/2026).",
+   "paragrafos": [
+    "O pacote (PLP 299/2026) já tinha passado no Senado e foi aprovado pela Câmara em 23/11 sem mudanças no texto, o que o leva à sanção presidencial."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE MUDA",
+   "titulo": "As regras para 2027",
+   "escuro": true,
+   "fonte": "Fontes: O Tempo (23/11/2026); Exame (24/11/2026).",
+   "lista": [
+    "Gasto pode ser bloqueado mirando superávit de 0,5% do PIB",
+    "Em ano de bloqueio, o gasto cresce no máximo 2% acima da inflação (era 2,5%)",
+    "Teto de corte de benefícios fiscais sobe de 10% para 20%"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O IMPACTO",
+   "titulo": "*R$ 45 a 56 bi* a mais nas contas",
+   "escuro": true,
+   "fonte": "Fontes: O Tempo (23/11/2026); Exame (24/11/2026).",
+   "paragrafos": [
+    "É a estimativa do governo para 2027. Bolsa Família, BPC, aposentadorias e pensões ficaram de fora dos cortes."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A ANALOGIA",
+   "titulo": "Todo orçamento precisa de teto",
+   "escuro": true,
+   "fonte": "Fontes: O Tempo (23/11/2026); Exame (24/11/2026).",
+   "paragrafos": [
+    "Governo, empresa ou família: quando as contas apertam, a saída passa por limitar o crescimento dos gastos e rever os benefícios que custam sem dar retorno."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Crie a sua regra fiscal",
+   "escuro": true,
+   "fonte": "Fontes: O Tempo (23/11/2026); Exame (24/11/2026).",
+   "lista": [
+    "Defina quanto seu gasto pode crescer em 2027",
+    "Revise os \"benefícios\" que você se dá: assinaturas, delivery",
+    "Direcione a sobra para quitar dívidas caras"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Defina um teto de gastos para 2027 ainda este mês.",
+   "palavra": "PLANILHA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

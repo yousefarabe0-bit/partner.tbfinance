@@ -1,0 +1,82 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-petroquimica.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-petroquimica.jpg",
+   "h": 1350,
+   "pos": "40% center",
+   "brilho": 0.82,
+   "kicker": "EMPRESAS",
+   "titulo": "Braskem fechou acordo com credores para renegociar cerca de US$ 10,9 bi em dívidas. *A lição vale para você.*",
+   "fs": 72,
+   "credito": "Foto: Bill Kasman (CC BY-SA 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Acordo com a *maioria* dos credores",
+   "escuro": true,
+   "fonte": "Fontes: Braskem, resposta à CVM arquivada na SEC (24/11/2026); CNN Brasil (24/08/2026).",
+   "paragrafos": [
+    "No fim do dia 23/11, a Braskem chegou a um acordo em princípio com o comitê de credores que reúne a maior parte das dívidas incluídas no seu plano de recuperação extrajudicial."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "CONTEXTO",
+   "titulo": "Como a empresa chegou aqui",
+   "escuro": true,
+   "fonte": "Fontes: Braskem, resposta à CVM arquivada na SEC (24/11/2026); CNN Brasil (24/08/2026).",
+   "paragrafos": [
+    "Em agosto, a Braskem pediu recuperação extrajudicial para renegociar cerca de US$ 10,9 bi em dívidas financeiras. As obrigações com fornecedores e clientes ficaram fora."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE FALTA",
+   "titulo": "Acordo não é *fim da história*",
+   "escuro": true,
+   "fonte": "Fontes: Braskem, resposta à CVM arquivada na SEC (24/11/2026); CNN Brasil (24/08/2026).",
+   "lista": [
+    "Os termos ainda não são definitivos",
+    "O plano atualizado vai à Justiça nas próximas semanas",
+    "A empresa pediu mais 20 dias úteis de prazo"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A LIÇÃO",
+   "titulo": "Negociar é melhor que esperar o pior",
+   "escuro": true,
+   "fonte": "Fontes: Braskem, resposta à CVM arquivada na SEC (24/11/2026); CNN Brasil (24/08/2026).",
+   "paragrafos": [
+    "Recuperação extrajudicial é uma negociação organizada: a empresa propõe novas condições e os credores aprovam. Na vida pessoal, o princípio é o mesmo: propor um acordo que dê para cumprir."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Monte a sua renegociação",
+   "escuro": true,
+   "fonte": "Fontes: Braskem, resposta à CVM arquivada na SEC (24/11/2026); CNN Brasil (24/08/2026).",
+   "lista": [
+    "Liste todas as dívidas, com juros e atrasos",
+    "Priorize as de juros mais altos",
+    "Proponha uma parcela que você consiga pagar até o fim"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Dívida apertou? Sente para negociar antes de travar.",
+   "palavra": "DESTRAVA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

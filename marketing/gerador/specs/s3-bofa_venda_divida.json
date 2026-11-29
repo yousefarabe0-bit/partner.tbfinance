@@ -1,0 +1,82 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-aperto-mao.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-aperto-mao.jpg",
+   "h": 1350,
+   "pos": "center 30%",
+   "brilho": 0.82,
+   "kicker": "EMPRESAS",
+   "titulo": "BofA: em 2027, empresas brasileiras vão vender ativos para reduzir dívida, não para crescer. *Por quê?*",
+   "fs": 72,
+   "credito": "Foto: rawpixel.com (CC0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Saem IPOs, entram *vendas e fusões*",
+   "escuro": true,
+   "fonte": "Fontes: NeoFeed (19/11/2026), entrevista coletiva do Bank of America.",
+   "paragrafos": [
+    "Executivos do BofA disseram em 19/11 que empresas que se preparavam para abrir capital passaram a discutir outras formas de levantar dinheiro, com a piora do mercado e a incerteza fiscal."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O MOTIVO",
+   "titulo": "Negócio para *reduzir dívida*",
+   "escuro": true,
+   "fonte": "Fontes: NeoFeed (19/11/2026), entrevista coletiva do Bank of America.",
+   "paragrafos": [
+    "Segundo o head de M&A do banco, as operações de 2027 devem ser mais táticas: motivadas por desalavancagem e falta de liquidez, não por expansão de longo prazo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O DETALHE",
+   "titulo": "Tem comprador, *falta acordo no preço*",
+   "escuro": true,
+   "fonte": "Fontes: NeoFeed (19/11/2026), entrevista coletiva do Bank of America.",
+   "lista": [
+    "O BofA diz que ainda há compradores interessados",
+    "O impasse é o preço, não a falta de confiança",
+    "Com muitas empresas em recuperação judicial, o movimento deve continuar"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A LIÇÃO",
+   "titulo": "Quem vende apertado, vende barato",
+   "escuro": true,
+   "fonte": "Fontes: NeoFeed (19/11/2026), entrevista coletiva do Bank of America.",
+   "paragrafos": [
+    "Empresa que precisa de caixa com urgência perde poder de negociação. Na vida pessoal é igual: vender carro ou bem às pressas para tapar dívida quase sempre sai no prejuízo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Aja antes de precisar",
+   "escuro": true,
+   "fonte": "Fontes: NeoFeed (19/11/2026), entrevista coletiva do Bank of America.",
+   "lista": [
+    "Mapeie dívidas caras enquanto ainda paga em dia",
+    "Renegocie prazo e juros antes do atraso",
+    "Tenha reserva para não depender de venda forçada"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Negocie suas dívidas antes de precisar vender algo às pressas.",
+   "palavra": "DESTRAVA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-latam.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-latam.jpg",
+   "h": 1350,
+   "pos": "center center",
+   "brilho": 0.82,
+   "kicker": "JUROS",
+   "titulo": "Latam pegou R$ 2,66 bi do BNDES a 5,6% ao ano. Por que essa taxa *é tão diferente da sua?*",
+   "fs": 72,
+   "credito": "Foto: Ad Meskens (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O FATO",
+   "titulo": "Empréstimo para *capital de giro*",
+   "escuro": true,
+   "fonte": "Fontes: Click Petróleo e Gás (29/11/2026); Transporte Moderno (27/11/2026).",
+   "paragrafos": [
+    "Em 26/11, o BNDES liberou R$ 2,664 bi do Fundo Nacional de Aviação Civil para a Latam Brasil. Parcelas mensais até julho de 2031, com custo de 5,6% ao ano."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O MOTIVO",
+   "titulo": "Combustível *quase dobrou*",
+   "escuro": true,
+   "fonte": "Fontes: Click Petróleo e Gás (29/11/2026); Transporte Moderno (27/11/2026).",
+   "paragrafos": [
+    "Segundo o BNDES, o querosene de aviação quase dobrou de preço entre abril e maio de 2026, com a escalada do conflito no Oriente Médio. A linha cobre parte desse custo extra."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O DETALHE",
+   "titulo": "A taxa *mudou no caminho*",
+   "escuro": true,
+   "fonte": "Fontes: Click Petróleo e Gás (29/11/2026); Transporte Moderno (27/11/2026).",
+   "paragrafos": [
+    "Em julho, o BNDES falou em juros fixos de 4% ao ano. O contrato da Latam mostra custo de 5,6%, e o banco não explicou a diferença."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A LIÇÃO",
+   "titulo": "Garantia e risco mudam o preço",
+   "escuro": true,
+   "fonte": "Fontes: Click Petróleo e Gás (29/11/2026); Transporte Moderno (27/11/2026).",
+   "paragrafos": [
+    "Linhas com fundo público ou garantia costumam ter juros menores que cartão e cheque especial. Para você, isso vale para consignado e crédito com garantia: mais barato, mas com regras."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Leia o CET, não só a taxa",
+   "escuro": true,
+   "fonte": "Fontes: Click Petróleo e Gás (29/11/2026); Transporte Moderno (27/11/2026).",
+   "lista": [
+    "Peça o Custo Efetivo Total (CET) antes de assinar",
+    "Compare o CET de pelo menos 3 ofertas",
+    "Confira se a taxa do contrato é a mesma anunciada"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Peça o CET por escrito antes de assinar qualquer crédito.",
+   "palavra": "EBOOK",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}

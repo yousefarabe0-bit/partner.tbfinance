@@ -1,0 +1,84 @@
+{
+ "tag": "NOTÍCIA · @TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/user/partner.tbfinance/marketing/fotos-noticias/hq-pagando-cartao.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "hq-pagando-cartao.jpg",
+   "h": 1350,
+   "pos": "70% center",
+   "brilho": 0.82,
+   "kicker": "CARTÃO DE CRÉDITO",
+   "titulo": "Juros do rotativo: 446% ao ano. E *2 em cada 3 reais* dessa dívida estão atrasados.",
+   "fs": 72,
+   "credito": "Foto: Hloom Templates (CC BY 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O DADO",
+   "titulo": "O BC divulgou os números de outubro",
+   "escuro": true,
+   "fonte": "Fontes: SBT News (27/11/2026); O Tempo (28/11/2026), com dados do Banco Central.",
+   "lista": [
+    "Rotativo do cartão: 446% ao ano",
+    "Inadimplência no rotativo: 65,9% (era 57,7% um ano antes)",
+    "Saldo no rotativo: R$ 97,5 bi (era R$ 82,9 bi)"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NA PRÁTICA",
+   "titulo": "O que é o rotativo, *sem rodeio*",
+   "escuro": true,
+   "fonte": "Fontes: SBT News (27/11/2026); O Tempo (28/11/2026), com dados do Banco Central.",
+   "paragrafos": [
+    "É o que acontece quando você paga menos que o total da fatura. O resto vira dívida com um dos juros mais caros do mercado. Desde 2024, juros e encargos não podem passar de 100% do valor original."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "COMPARE",
+   "titulo": "Crédito tem preços *muito* diferentes",
+   "escuro": true,
+   "fonte": "Fontes: SBT News (27/11/2026); O Tempo (28/11/2026), com dados do Banco Central.",
+   "lista": [
+    "Juro médio das concessões em outubro: 32,9% ao ano",
+    "Rotativo do cartão: 446% ao ano",
+    "Mais de 13 vezes a média do mercado"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ALERTA",
+   "titulo": "O atraso cresce no geral",
+   "escuro": true,
+   "fonte": "Fontes: SBT News (27/11/2026); O Tempo (28/11/2026), com dados do Banco Central.",
+   "paragrafos": [
+    "A inadimplência das pessoas físicas foi a 6,1% em outubro, alta de 1,1 ponto em 12 meses. No cartão como um todo, chegou a 10,1% (era 8,7%)."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NO SEU BOLSO",
+   "titulo": "Saia do rotativo o quanto antes",
+   "escuro": true,
+   "fonte": "Fontes: SBT News (27/11/2026); O Tempo (28/11/2026), com dados do Banco Central.",
+   "lista": [
+    "Pague o total da fatura sempre que possível",
+    "Se não der, compare o parcelado da fatura com linhas mais baratas",
+    "Já atrasou? Procure o banco e negocie antes que a dívida cresça"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PRÓXIMO PASSO",
+   "titulo": "Pague o total da fatura ou negocie antes do vencimento.",
+   "palavra": "DESTRAVA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho"
+  }
+ ]
+}
