@@ -182,8 +182,10 @@
     "publishedAt": "2026-11-30T14:03:17.573Z"
   },
   "2026-11-30-th-noticia-2": {
-    "attempts": 1,
-    "lastError": "me/threads_publish: The requested resource does not exist",
-    "lastAttemptAt": "2026-11-30T18:02:59.526Z"
+    "ids": [
+      "17920022661512346"
+    ],
+    "url": "https://www.threads.com/@yousefameroficial/post/DgYBUZoGODo",
+    "publishedAt": "2026-11-30T18:12:45.185Z"
   }
 }
