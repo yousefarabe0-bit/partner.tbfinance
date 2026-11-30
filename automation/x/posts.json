@@ -290,6 +290,30 @@
     ]
   },
   {
+    "id": "2026-11-30-x-noticia-1",
+    "type": "post",
+    "publishAt": "2026-11-30T10:00:00-03:00",
+    "text": "No sábado depois da Black Friday, o e-commerce faturou R$ 1,86 bilhão, 1,1% menos que em 2025 (Neotrust). Na sexta, a alta tinha sido de só 3%, longe dos 20% projetados.\n\nO consumidor segurou a mão. Quem comprou menos este ano vai sentir a diferença em janeiro."
+  },
+  {
+    "id": "2026-11-30-x-noticia-2",
+    "type": "post",
+    "publishAt": "2026-11-30T12:00:00-03:00",
+    "text": "Além de cortar limite de quem vive no rotativo, o BC vai criar um Painel de Dívidas Consolidadas, com alerta quando as parcelas passarem de 40% da renda mensal.\n\nNão precisa esperar o painel: some suas parcelas hoje. Passou de 30%, já é hora de agir."
+  },
+  {
+    "id": "2026-11-30-x-noticia-3",
+    "type": "post",
+    "publishAt": "2026-11-30T15:00:00-03:00",
+    "text": "Esta semana tem mutirões de renegociação em vários setores, de bancos a contas de luz, com descontos de até 98% e parcelamento em até 36x, conforme as regras de cada um (CNN Brasil).\n\nAntes de fechar: a parcela cabe até o fim? Acordo quebrado volta a dívida pior."
+  },
+  {
+    "id": "2026-11-30-x-noticia-4",
+    "type": "post",
+    "publishAt": "2026-11-30T19:00:00-03:00",
+    "text": "Hoje termina o prazo para as empresas pagarem a 1ª parcela do 13º.\n\nSe caiu na conta, dê destino antes de gastar: primeiro dívida de juros altos, depois as contas de janeiro. Se não caiu, procure o RH: atrasar o 13º gera multa para a empresa."
+  },
+  {
     "id": "2026-12-01-x-fio-lehman-brothers",
     "publishAt": "2026-12-01T09:00:00-03:00",
     "type": "thread",
