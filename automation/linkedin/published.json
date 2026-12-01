@@ -34,5 +34,10 @@
     "url": "https://www.linkedin.com/feed/update/urn:li:share:7533138377030852608/",
     "publishedAt": "2026-11-30T12:02:28.413Z",
     "firstCommentError": "POST /rest/socialActions/urn%3Ali%3Ashare%3A7533138377030852608/comments: HTTP 403 {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261101\"}"
+  },
+  "2026-12-01-li-plano-real": {
+    "postUrn": "urn:li:share:7533500830008631296",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7533500830008631296/",
+    "publishedAt": "2026-12-01T12:02:43.897Z"
   }
 }
