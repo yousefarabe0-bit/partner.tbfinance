@@ -72,6 +72,9 @@ Não mexer no código do site (`src/`).
   Para conferir o que já saiu, rodar o inventário (`automation/instagram/inventory.mjs`) e comparar as falas.
 - Depois de publicado, mover o vídeo para a "Postados" da pasta dele.
 - **Não postar:** "V041 FALA FOUNDER LIMPA NOME".
+- **Gravações novas têm prioridade** (decidido em 02/12): quando um vídeo novo do Yousef ficar pronto, ele entra
+  no lugar do vídeo de estoque do Yousef mais próximo na fila (o de estoque volta para a semana seguinte) ou entra
+  como post extra na semana. Avisar no chat o que mudou.
 
 ## 7. Fila de postagem
 - Arquivo: `automation/instagram/posts.json`. O workflow `.github/workflows/instagram.yml` roda a cada 15 min e publica o que venceu.
