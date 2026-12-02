@@ -54,6 +54,8 @@ Observação sobre os collabs: 6 vídeos de pastas compartilhadas saíram só em
    diferentes. Se forem atores ou criadores de UGC, **não podem ser apresentados como "cliente real"**
    (CONAR e Código de Defesa do Consumidor). Dá para publicar como peça publicitária, sem dizer que é depoimento
    de cliente.
+   **Atualização 02/12:** o Yousef confirmou que VIDEO 15, 16, 18 e 19 são clientes reais da TB. Liberados para o
+   perfil da TB como depoimento de cliente.
 3. **Promessas e selos:** IMG_3486 (já postado) diz "resultado garantido" e "certificados oficiais: Banco Central,
    Serasa, SPC". copy_DC5C97F9 e o 57EB (já postado) dizem "certificada pelo Banco Central". Se a TB não tem uma
    autorização do BC que se possa comprovar, vale tirar essas falas dos próximos vídeos, e talvez arquivar o
