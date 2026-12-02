@@ -30,6 +30,7 @@ Não mexer no código do site (`src/`).
   - **DESTRAVA**: aula grátis sobre organização financeira e negociação de dívidas com até 90% de desconto
   - **EBOOK**: e-book de organização financeira e liquidação de dívidas
   - **PLANILHA**: planilha de organização financeira pessoal e negociação de dívidas
+  - **AGENDA**: agendamento do diagnóstico (automação confirmada pelo Yousef em 02/12; usada no REELS_08 consignado)
   (As respostas automáticas já rodam no Meta Business Suite: usar a palavra exata.)
 - **Notícia + analogia (estilo G4 Educação):** pegar as notícias mais fortes da semana em **negócios e investimentos**
   e montar uma analogia com **finanças pessoais e dívidas**. Capa com **foto da pessoa envolvida** na notícia.
