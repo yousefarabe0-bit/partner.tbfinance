@@ -44,5 +44,11 @@
     "postUrn": "urn:li:share:7533864115908497409",
     "url": "https://www.linkedin.com/feed/update/urn:li:share:7533864115908497409/",
     "publishedAt": "2026-12-02T12:06:17.927Z"
+  },
+  "2026-12-03-li-cet": {
+    "postUrn": "urn:li:share:7534226839968509953",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7534226839968509953/",
+    "publishedAt": "2026-12-03T12:07:38.383Z",
+    "firstCommentError": "POST /rest/socialActions/urn%3Ali%3Ashare%3A7534226839968509953/comments: HTTP 403 {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261101\"}"
   }
 }
