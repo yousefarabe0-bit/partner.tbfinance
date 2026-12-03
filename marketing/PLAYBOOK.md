@@ -19,7 +19,21 @@ Não mexer no código do site (`src/`).
 | **Todo dia ~20h30** | Conferir as publicações do dia, mover os vídeos publicados para "Postados" no Drive e corrigir falhas. Se algo falhou, avisar por e-mail. |
 
 ## 3. Volume por semana
-- **@tbfinance_: 14 posts**, 2 por dia, às **12h e 19h**: **4 vídeos** e **10 carrosséis**, todos com temas diferentes.
+- **@tbfinance_: 1 post por dia às 12h** (decidido em 03/12; vale a partir de 06/12). Menos notícia, mais prova social.
+
+  | Dia | Formato |
+  |---|---|
+  | Seg | A notícia da semana que mexe no bolso (1 carrossel) |
+  | Ter | Depoimento de cliente real (vídeo) — **CTA para agendar** |
+  | Qua | Carrossel educativo (como funciona a negociação, mito ou verdade, o que acontece se parar de pagar) |
+  | Qui | Vídeo de conteúdo (Fala Founder, Entrevista, Vídeo com conteúdo) |
+  | Sex | Caso real em números (carrossel, sem nome do cliente) — **CTA para agendar** (até ter os casos: 2º vídeo do estoque) |
+  | Sáb | Vídeo de influenciador ou 2º vídeo de conteúdo |
+  | Dom | Bastidores da TB (até ter material: vídeo do estoque) |
+
+  - **Pode repetir vídeo que já saiu na TB** (autorizado pelo Yousef em 03/12): Fala Founder, Entrevista, Vídeo com conteúdo,
+    Influenciadores e Depoimentos, inclusive os das pastas "Postados" e "Descartados (já postado)". Regras: no mínimo
+    **60 dias** desde a última vez, **capa e legenda novas**. Nunca V041.
 - **@yousefameroficial: 1 post por dia** (decidido em 03/12, depois da análise de engajamento). Às **12h**; domingo às **10h**.
   O perfil do Yousef **não posta notícia**: notícia fica na TB, no X e no Threads.
 
