@@ -33,7 +33,7 @@ Não mexer no código do site (`src/`).
 
   - **Pode repetir vídeo que já saiu na TB** (autorizado pelo Yousef em 03/12): Fala Founder, Entrevista, Vídeo com conteúdo,
     Influenciadores e Depoimentos, inclusive os das pastas "Postados" e "Descartados (já postado)". Regras: no mínimo
-    **60 dias** desde a última vez, **capa e legenda novas**. Nunca V041.
+    **60 dias** desde a última vez, **capa e legenda novas**. O V041 não entra na repostagem (sai uma vez só).
 - **@yousefameroficial: 1 post por dia** (decidido em 03/12, depois da análise de engajamento). Às **12h**; domingo às **10h**.
   O perfil do Yousef **não posta notícia**: notícia fica na TB, no X e no Threads.
 
@@ -94,6 +94,12 @@ Não mexer no código do site (`src/`).
 - Renderizar em 2x e reduzir para 1080x1350 (texto mais nítido). Conferir cada slide ampliado antes de pôr na fila.
 
 ## 6. Drive
+- **Organização nova (03/12):** dentro de "Pastas" ficam **"Yousef"** (`1UiLjvu4LINu-yz1uyWMGpyG7Oxvvg509`) e **"TB Finance"** (`1AOlBj794giKvDqhcDep8hDMxOPqJncce`).
+  - Yousef: Vídeo de conteúdo, Analisando Financeiro, Motivacional, Caixinha de perguntas.
+  - TB Finance: Depoimentos Clientes, Fala Founder, Entrevista, Vídeo de conteúdo, Influenciadores, Bastidores.
+  - Cada tipo tem uma pasta **"Postados"** dentro. Vídeo novo entra na pasta do tipo; depois de postado vai para "Postados".
+  - O conector do Drive **não consegue mover arquivos que ele não criou** (todos os vídeos existentes). A mudança de pasta é feita
+    pelo Yousef/equipe; o robô registra o que saiu em `published.json` e avisa no relatório o que mover.
 - Pasta raiz das pastas de vídeo: **"Pastas"** (id `1W3rI1OrH366tjGKmNqTMII6XXWK39UMU`), compartilhada por link.
   Subpastas: Depoimentos Clientes (só TB), Influenciadores (só TB), Caixinha de perguntas (só Yousef),
   Exclusivo Yousef (só Yousef), Fala Founder, Entrevista e Vídeo com conteúdo (só TB desde 03/12, sem collab).
@@ -102,7 +108,7 @@ Não mexer no código do site (`src/`).
 - Antes de usar um vídeo: ler a transcrição (`read_file_content` no arquivo) e confirmar que não é repetido nem já postado.
   Para conferir o que já saiu, rodar o inventário (`automation/instagram/inventory.mjs`) e comparar as falas.
 - Depois de publicado, mover o vídeo para a "Postados" da pasta dele.
-- **Não postar:** "V041 FALA FOUNDER LIMPA NOME".
+- **V041 "Fala Founder Limpa Nome"**: liberado pelo Yousef em 03/12, agendado para 10/12 na TB. **Postar uma vez só, não repetir.**
 - **Gravações novas têm prioridade** (decidido em 02/12): quando um vídeo novo do Yousef ficar pronto, ele entra
   no lugar do vídeo de estoque do Yousef mais próximo na fila (o de estoque volta para a semana seguinte) ou entra
   como post extra na semana. Avisar no chat o que mudou.

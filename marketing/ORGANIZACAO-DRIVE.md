@@ -46,6 +46,7 @@ Observação sobre os collabs: 6 vídeos de pastas compartilhadas saíram só em
 
 ## ⚠️ Alertas antes de publicar
 
+   **Atualização 03/12: o Yousef liberou o V041 para a TB (1 vez só, agendado para 10/12).**
 1. **V041 FALA FOUNDER LIMPA NOME: recomendo não publicar.** O vídeo fala em "limpar o nome nos órgãos de
    proteção ao crédito sem precisar pagar a dívida, principalmente para políticos" e em deixar dívidas
    inadimplentes. Isso é exatamente o que Procon e Senacon apontam como golpe do "limpa nome", e pode gerar
