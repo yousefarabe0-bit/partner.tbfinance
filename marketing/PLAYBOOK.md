@@ -37,6 +37,8 @@ Não mexer no código do site (`src/`).
   - Thread: gerar com `marketing/gerador/gerar_thread.py spec.json pasta` (spec em `marketing/gerador/specs/thread-*.json`),
     renderizar em 1080x1350 e salvar em `marketing/yousef/threads/<data>-<tema>/jpg`. Até ~9 slides, texto conferido e sem recomendar ativo.
   - Frase da semana: `marketing/yousef/frases/<data>/`, frase original do Yousef.
+  - Foto do Yousef nos posts estáticos: **sempre a foto de perfil do Instagram** (`marketing/yousef/threads/avatar.jpg`, tirada via API).
+    Nunca usar frame de vídeo (sai de olho fechado).
 - **Sem collab** (decidido em 03/12): nada sai mais com `"collab"`. Vídeos das pastas de collab vão só para o @tbfinance_.
 
 ## 4. Regras de conteúdo
