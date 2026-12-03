@@ -32,7 +32,7 @@ for (const [alias, cfg] of Object.entries(accounts)) {
       userId = (pages.data || []).find((p) => p.instagram_business_account?.username?.toLowerCase() === cfg.handle.toLowerCase())?.instagram_business_account?.id
       if (!userId) throw new Error('token não enxerga a conta')
     }
-    Object.assign(acc, await get(userId, token, { fields: 'followers_count,media_count' }))
+    Object.assign(acc, await get(userId, token, { fields: 'followers_count,media_count,profile_picture_url' }))
     let page = await get(`${userId}/media`, token, { fields: 'id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count', limit: 50 })
     const media = []
     while (true) {
