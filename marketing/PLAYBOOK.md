@@ -20,9 +20,24 @@ Não mexer no código do site (`src/`).
 
 ## 3. Volume por semana
 - **@tbfinance_: 14 posts**, 2 por dia, às **12h e 19h**: **4 vídeos** e **10 carrosséis**, todos com temas diferentes.
-- **@yousefameroficial: 6 posts**, às **9h ou 10h**, sem post na segunda (é o pior dia dele): **3 vídeos** e **3 carrosséis**.
-- **Collab:** vídeos das pastas compartilhadas saem do @yousefameroficial com `"collab": ["@tbfinance_"]`. Contam para os dois perfis.
-  O @tbfinance_ precisa aceitar o convite no app.
+- **@yousefameroficial: 1 post por dia** (decidido em 03/12, depois da análise de engajamento). Às **12h**; domingo às **10h**.
+  O perfil do Yousef **não posta notícia**: notícia fica na TB, no X e no Threads.
+
+  | Dia | Formato |
+  |---|---|
+  | Seg | Vídeo motivacional (os 31 traduzidos; começam em 14/12) |
+  | Ter | Vídeo de conteúdo do Yousef (já gravado) |
+  | Qua | **Carrossel estilo thread do X** explicando algo de verdade (nada raso): "como os bancos analisam seu crédito", "como evoluir na carreira", "Bitcoin acabou? te explico", "como juntar R$ X mil em 2027" |
+  | Qui | Vídeo de conteúdo do Yousef (já gravado) |
+  | Sex | Vídeo do Yousef analisando um caso financeiro (enquanto não gravar: outro carrossel estilo thread) |
+  | Sáb | Vídeo motivacional |
+  | Dom | Frase da semana (imagem única) |
+
+  - CTA de palavra-chave só na **terça e na sexta**. Nos outros dias, pergunta aberta para puxar comentário.
+  - Thread: gerar com `marketing/gerador/gerar_thread.py spec.json pasta` (spec em `marketing/gerador/specs/thread-*.json`),
+    renderizar em 1080x1350 e salvar em `marketing/yousef/threads/<data>-<tema>/jpg`. Até ~9 slides, texto conferido e sem recomendar ativo.
+  - Frase da semana: `marketing/yousef/frases/<data>/`, frase original do Yousef.
+- **Sem collab** (decidido em 03/12): nada sai mais com `"collab"`. Vídeos das pastas de collab vão só para o @tbfinance_.
 
 ## 4. Regras de conteúdo
 - **Todo post de imagem é carrossel**, e o **último slide é sempre o CTA**.
@@ -65,7 +80,7 @@ Não mexer no código do site (`src/`).
 ## 6. Drive
 - Pasta raiz das pastas de vídeo: **"Pastas"** (id `1W3rI1OrH366tjGKmNqTMII6XXWK39UMU`), compartilhada por link.
   Subpastas: Depoimentos Clientes (só TB), Influenciadores (só TB), Caixinha de perguntas (só Yousef),
-  Exclusivo Yousef (só Yousef), Fala Founder, Entrevista e Vídeo com conteúdo (collab).
+  Exclusivo Yousef (só Yousef), Fala Founder, Entrevista e Vídeo com conteúdo (só TB desde 03/12, sem collab).
   **Não usar e não mexer em "Criativos TB Finance".**
 - Cada subpasta tem **"Postados"** (já publicados) e algumas têm **"Descartados (já postado)"**.
 - Antes de usar um vídeo: ler a transcrição (`read_file_content` no arquivo) e confirmar que não é repetido nem já postado.
@@ -80,7 +95,7 @@ Não mexer no código do site (`src/`).
 - Arquivo: `automation/instagram/posts.json`. O workflow `.github/workflows/instagram.yml` roda a cada 15 min e publica o que venceu.
 - Carrossel: `"type": "carousel"`, `"media": [caminhos dos JPG no repositório]`.
 - Reel do Drive: `"type": "reel"`, `"media": {"drive": "<id do arquivo>"}`, `"cover": "<caminho do JPG da capa>"`,
-  e `"collab": ["@tbfinance_"]` quando for collab. O robô baixa, recomprime e envia.
+  O robô baixa, recomprime e envia.
 - Validar antes de enviar:
   `MEDIA_BASE_URL=https://raw.githubusercontent.com/yousefarabe0-bit/partner.tbfinance/main/ node automation/instagram/publish.mjs --validate`
 - O histórico do que saiu fica em `automation/instagram/published.json` (o próprio robô atualiza).
