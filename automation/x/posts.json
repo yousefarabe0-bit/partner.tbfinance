@@ -463,5 +463,29 @@
     "publishAt": "2026-12-02T19:00:00-03:00",
     "type": "post",
     "text": "Amanhã o IBGE divulga a produção industrial de outubro. Em agosto caiu 0,6% e em setembro, 0,8%.\n\nO próprio IBGE aponta os juros altos como um dos motivos.\n\nIndústria fraca hoje vira menos vaga e menos hora extra amanhã. Arrumar o orçamento agora é proteção."
+  },
+  {
+    "id": "2026-12-03-x-noticia-1",
+    "publishAt": "2026-12-03T10:00:00-03:00",
+    "type": "post",
+    "text": "Saiu o PIB: a economia caiu 0,4% no 3º trimestre, a primeira queda desde 2021. O consumo das famílias recuou 0,1%.\n\nO próprio IBGE aponta crédito caro e endividamento alto como freio.\n\nQuando a economia esfria, quem está com a fatura apertada sente primeiro."
+  },
+  {
+    "id": "2026-12-03-x-noticia-2",
+    "publishAt": "2026-12-03T12:00:00-03:00",
+    "type": "post",
+    "text": "Warren Buffett morreu aos 96 anos.\n\nO maior investidor da história repetia uma lição simples: se ele devesse dinheiro a 18% ao ano no cartão, a primeira coisa que faria seria quitar essa dívida.\n\nNo Brasil, o rotativo passa de 400%. Nenhum investimento ganha disso."
+  },
+  {
+    "id": "2026-12-03-x-noticia-3",
+    "publishAt": "2026-12-03T15:00:00-03:00",
+    "type": "post",
+    "text": "O Copom decide os juros nos dias 8 e 9. O cenário: PIB caindo e inflação acima do teto da meta.\n\nCorte ou não, o juro do cartão e do cheque especial não cai junto tão cedo.\n\nQuem espera a Selic cair para resolver a dívida continua pagando juro enquanto espera."
+  },
+  {
+    "id": "2026-12-03-x-noticia-4",
+    "publishAt": "2026-12-03T19:00:00-03:00",
+    "type": "post",
+    "text": "Dado do Banco Central: as famílias comprometem 29% da renda só com parcelas de dívidas bancárias. É o maior nível em 21 anos.\n\nQuase um terço do salário já sai comprometido antes do mercado e das contas.\n\nFaz a conta da sua casa: acima de 30% já é sinal de alerta."
   }
 ]
