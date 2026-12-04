@@ -85,6 +85,9 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
       <label>Quanto paga durante a obra</label>
       <div class="plans" id="plans"></div>
       <div class="row">
+        <div><label for="vagaT">Vagas de garagem</label><select id="vagaT"><option value="padrao">2 vagas lado a lado (padrão)</option><option value="down">Downgrade (abate)</option><option value="up">Upgrade (acrescenta)</option><option value="extra">Vaga adicional (acrescenta)</option></select></div>
+        <div><label for="vagaV">Valor da diferença (R$)</label><input id="vagaV" inputmode="decimal"></div>
+        <div><label for="vagaD">Desconto da condição vale para a vaga?</label><select id="vagaD"><option value="sim">Sim</option><option value="nao">Não (vaga sem desconto)</option></select></div>
         <div><label for="extra">Desconto extra negociado (%)</label><input id="extra" inputmode="decimal"></div>
         <div><label for="keys">Entrega das chaves</label><input id="keys" type="month"></div>
       </div>
@@ -157,7 +160,7 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 <script>
 {
 const $=id=>document.getElementById(id);
-const DEF={un:'',tab:1600000,plano:30,extra:0,keys:'2030-07',ato:50000,atoD:'2026-12',ent:5,entT:'%',entN:1,entD:'2026-12',n:42,nD:'2027-01',bt:'anual',m:3,mD:'2030-01',mode:'mensal',balPct:8,men:10000,minMen:5000,vD:'2026-12'};
+const DEF={un:'',tab:1600000,plano:30,extra:0,keys:'2030-07',ato:50000,atoD:'2026-12',ent:5,entT:'%',entN:1,entD:'2026-12',n:42,nD:'2027-01',bt:'anual',m:3,mD:'2030-01',mode:'mensal',balPct:8,men:10000,minMen:5000,vD:'2026-12',vagaT:'padrao',vagaV:0,vagaD:'sim'};
 let S, U=[], onlyAv=false;
 try{S={...DEF,...JSON.parse(localStorage.getItem('neg_s3')||'{}')};U=JSON.parse(localStorage.getItem('neg_u')||'[]')}catch(e){S={...DEF}}
 const save=()=>{try{localStorage.setItem('neg_s3',JSON.stringify(S));localStorage.setItem('neg_u',JSON.stringify(U))}catch(e){}};
@@ -175,7 +178,9 @@ const baseDesc=p=>p==='vista'?15:(p-30)/10;
 
 function calc(s,p){
   p=p??s.plano;const vista=p==='vista',pct=vista?100:p;
-  const desc=baseDesc(p)+num(s.extra),tab=num(s.tab),fin=tab*(1-desc/100);
+  const VS={padrao:0,down:-1,up:1,extra:1}[s.vagaT]||0,adj=VS*num(s.vagaV),inD=s.vagaD!=='nao';
+  const finOf=d=>(num(s.tab)+(inD?adj:0))*(1-d/100)+(inD?0:adj);
+  const desc=baseDesc(p)+num(s.extra),tab=num(s.tab)+adj,fin=finOf(desc);
   const obra=fin*pct/100,chav=fin-obra,K=mi(s.keys),rows=[],W=[];
   const ato=Math.min(num(s.ato),obra);
   rows.push({i:mi(s.atoD),t:'Ato',v:ato,g:'ato'});
@@ -198,11 +203,11 @@ function calc(s,p){
     if(m&&(K-last<3||K-last>6))W.push(['',`Último balão ${ml(last)} está a ${K-last} meses das chaves (regra: 3 a 6).`]);
   }
   rows.sort((a,b)=>a.i-b.i);
-  return{p,pct,desc,tab,fin,obra,chav,ato,ent,men,balE,n,m,rows,W,K,vista,eco:tab*(1-(baseDesc(30)+num(s.extra))/100)-fin}
+  return{p,pct,desc,tab,fin,obra,chav,ato,ent,men,balE,n,m,rows,W,K,vista,adj,eco:finOf(baseDesc(30)+num(s.extra))-fin}
 }
 
-const MON=['atoD','entD','nD','mD','vD','keys'],TXT=['un','tab','extra','ato','ent','entT','entN','n','m','balPct','men','minMen'];
-function fill(){for(const k of[...MON,...TXT]){const e=$(k);if(document.activeElement!==e)e.value=k==='tab'||k==='ato'||k==='men'||k==='minMen'?num(S[k]).toLocaleString('pt-BR'):S[k]}}
+const MON=['atoD','entD','nD','mD','vD','keys'],TXT=['un','tab','extra','ato','ent','entT','entN','n','m','balPct','men','minMen','vagaT','vagaV','vagaD'];
+function fill(){for(const k of[...MON,...TXT]){const e=$(k);if(document.activeElement!==e)e.value=k==='tab'||k==='ato'||k==='men'||k==='minMen'||k==='vagaV'?num(S[k]).toLocaleString('pt-BR'):S[k]}}
 
 function render(){
   const r=calc(S);
@@ -212,7 +217,7 @@ function render(){
   $('fsObra').hidden=$('fsVista').hidden=false;$('fsObra').hidden=r.vista;$('fsVista').hidden=!r.vista;
   $('balRow').hidden=S.bt==='nenhum';$('fixBal').hidden=S.mode!=='mensal'||S.bt==='nenhum';$('fixMen').hidden=S.mode!=='balao'||S.bt==='nenhum';
   $('ttl').textContent=(S.un?`Unidade ${S.un}`:'Proposta')+' · '+planName(S.plano);
-  $('cond').innerHTML=`Tabela ${esc(f0(r.tab))} · desconto <b>${r.desc.toLocaleString('pt-BR')}%</b> (${esc(f0(r.tab-r.fin))})${r.eco>0.5?` · economiza ${esc(f0(r.eco))} vs 30/70`:''}`;
+  $('cond').innerHTML=`Tabela ${esc(f0(r.tab))}${r.adj?` (com vagas ${r.adj>0?'+':'−'}${esc(f0(Math.abs(r.adj)))})`:''} · desconto <b>${r.desc.toLocaleString('pt-BR')}%</b> (${esc(f0(r.tab-r.fin))})${r.eco>0.5?` · economiza ${esc(f0(r.eco))} vs 30/70`:''}`;
   const K=[[`Valor final`,f0(r.fin),`−${f0(r.tab-r.fin)}`,'main']];
   if(r.vista)K.push(['Ato',f0(r.ato),ml(mi(S.atoD))],['Saldo à vista',f0(r.fin-r.ato),ml(mi(S.vD))]);
   else{K.push(['Ato + entrada',f0(r.ato+r.ent),`${(100*(r.ato+r.ent)/r.fin).toFixed(1).replace('.',',')}% do total`]);
@@ -241,7 +246,9 @@ function renderUnits(){
 function proposal(){
   const r=calc(S),L=[];
   L.push(`*${S.un?'Unidade '+S.un:'Proposta'}* — ${planName(S.plano)}`);
-  L.push(`Valor de tabela: ${f0(r.tab)}`);
+  const VN={padrao:'2 vagas lado a lado (padrão)',down:'Downgrade de vagas',up:'Upgrade de vagas',extra:'Vaga adicional'}[S.vagaT];
+  if(r.adj){L.push(`Unidade: ${f0(r.tab-r.adj)}`,`${VN}: ${r.adj>0?'+':'−'}${f0(Math.abs(r.adj))}`)}
+  L.push(`Valor de tabela${r.adj?' total':''}: ${f0(r.tab)}`);
   L.push(`Desconto: ${r.desc.toLocaleString('pt-BR')}% (−${f0(r.tab-r.fin)})`);
   L.push(`*Valor final: ${f0(r.fin)}*`,'');
   L.push(`Ato: ${f2(r.ato)} (${ml(mi(S.atoD))})`);
