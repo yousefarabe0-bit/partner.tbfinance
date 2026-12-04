@@ -164,7 +164,7 @@ const $=id=>document.getElementById(id);
 const DEF={un:'',tab:1600000,plano:30,extra:0,atoIn:'sim',keys:'2030-07',ato:50000,atoD:'2026-12',ent:10,entT:'%',entN:1,entD:'2026-12',n:42,nD:'2027-01',bt:'anual',m:3,mD:'2030-01',mode:'mensal',balPct:5,men:10000,minMen:5000,vD:'2026-12',vagaT:'padrao',vagaV:0,vagaD:'sim'};
 const DEFU=[{"id": "401", "v": 2125900, "obs": "164 m²", "sold": false}, {"id": "402", "v": 2325900, "obs": "170 m²", "sold": false}, {"id": "406", "v": 1295900, "obs": "112 m²", "sold": false}, {"id": "501", "v": 2146250, "obs": "164 m²", "sold": false}, {"id": "502", "v": 2336250, "obs": "170 m²", "sold": false}, {"id": "506", "v": 1326250, "obs": "112 m²", "sold": false}, {"id": "601", "v": 2166600, "obs": "164 m²", "sold": false}, {"id": "602", "v": 2346600, "obs": "170 m²", "sold": false}, {"id": "606", "v": 1356600, "obs": "112 m²", "sold": false}, {"id": "701", "v": 2186950, "obs": "164 m²", "sold": false}, {"id": "702", "v": 2356950, "obs": "170 m²", "sold": false}, {"id": "706", "v": 1376950, "obs": "112 m²", "sold": false}, {"id": "801", "v": 2207300, "obs": "164 m²", "sold": false}, {"id": "802", "v": 2362300, "obs": "170 m²", "sold": false}, {"id": "806", "v": 1397300, "obs": "112 m²", "sold": false}, {"id": "901", "v": 2227650, "obs": "164 m²", "sold": false}, {"id": "902", "v": 2367650, "obs": "170 m²", "sold": false}, {"id": "906", "v": 1417650, "obs": "112 m²", "sold": false}, {"id": "1001", "v": 2248000, "obs": "164 m²", "sold": false}, {"id": "1002", "v": 2373000, "obs": "170 m²", "sold": false}, {"id": "1006", "v": 1438000, "obs": "112 m²", "sold": false}, {"id": "1101", "v": 2268350, "obs": "164 m²", "sold": false}, {"id": "1102", "v": 2378350, "obs": "170 m²", "sold": false}, {"id": "1106", "v": 1448350, "obs": "112 m²", "sold": false}, {"id": "1201", "v": 2278700, "obs": "164 m²", "sold": false}, {"id": "1202", "v": 2383700, "obs": "170 m²", "sold": false}, {"id": "1206", "v": 1458700, "obs": "112 m²", "sold": false}, {"id": "1301", "v": 2289050, "obs": "164 m²", "sold": false}, {"id": "1302", "v": 2389050, "obs": "170 m²", "sold": false}, {"id": "1306", "v": 1469050, "obs": "112 m²", "sold": false}, {"id": "1401", "v": 2299400, "obs": "164 m²", "sold": false}, {"id": "1402", "v": 2394400, "obs": "170 m²", "sold": false}, {"id": "1406", "v": 1479400, "obs": "112 m²", "sold": false}, {"id": "1501", "v": 4000000, "obs": "269 m² duplex", "sold": false}, {"id": "1502", "v": 2400000, "obs": "170 m²", "sold": false}, {"id": "1506", "v": 1489750, "obs": "112 m²", "sold": false}, {"id": "1602", "v": 3300000, "obs": "229 m² horiz.", "sold": false}];
 let S, U=[], onlyAv=false;
-try{S={...DEF,...JSON.parse(localStorage.getItem('neg_s4')||'{}')};U=JSON.parse(localStorage.getItem('neg_u2')||'null')||DEFU.map(u=>({...u}))}catch(e){S={...DEF}}
+try{S={...DEF,...JSON.parse(localStorage.getItem('neg_s4')||'{}')};if(![30,40,50,60,70,100,'vista'].includes(S.plano))S.plano=30;U=JSON.parse(localStorage.getItem('neg_u2')||'null')||DEFU.map(u=>({...u}))}catch(e){S={...DEF}}
 const save=()=>{try{localStorage.setItem('neg_s4',JSON.stringify(S));localStorage.setItem('neg_u2',JSON.stringify(U))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=v=>{if(typeof v==='number')return v;let s=String(v).replace(/[R$\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const x=parseFloat(s);return isFinite(x)?x:0};
@@ -174,9 +174,9 @@ const f0=v=>R0.format(v),f2=v=>R2.format(v);
 const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 const mi=s=>{const[y,m]=String(s||'2027-01').split('-').map(Number);return y*12+(m-1)};
 const ml=i=>MES[((i%12)+12)%12]+'/'+String(Math.floor(i/12)).slice(2);
-const PLANS=[30,40,50,60,70,80,90,100,'vista'];
+const PLANS=[30,40,50,60,70,100,'vista'];
 // [desconto %, entrada %, mensais %, anuais %, estimado?] conforme tabelas da incorporadora (04/12/2026)
-const PC={30:[0,10,15,5],40:[1,10,20,10],50:[2,10,25,15],60:[3,10,30,20],70:[4,10,35,25],80:[5,10,40,30,1],90:[6,10,45,35,1],100:[7.5,20,40,40],vista:[15]};
+const PC={30:[0,10,15,5],40:[1,10,20,10],50:[2,10,25,15],60:[3,10,30,20],70:[4,10,35,25],100:[7.5,20,40,40],vista:[15]};
 const planName=p=>p==='vista'?'À vista':p===100?'Durante obra':p+'/'+(100-p);
 const baseDesc=p=>PC[p][0];
 const planStd=(s,p)=>p==='vista'?{...s}:{...s,ent:PC[p][1],entT:'%',balPct:PC[p][3],mode:'mensal',bt:'anual',m:3,n:42};
@@ -223,7 +223,7 @@ function render(){
   $('fsObra').hidden=$('fsVista').hidden=false;$('fsObra').hidden=r.vista;$('fsVista').hidden=!r.vista;
   $('balRow').hidden=S.bt==='nenhum';$('fixBal').hidden=S.mode!=='mensal'||S.bt==='nenhum';$('fixMen').hidden=S.mode!=='balao'||S.bt==='nenhum';
   $('ttl').textContent=(S.un?`Unidade ${S.un}`:'Proposta')+' · '+planName(S.plano);
-  $('cond').innerHTML=`Tabela ${esc(f0(r.tab))}${r.adj?` (com vagas ${r.adj>0?'+':'−'}${esc(f0(Math.abs(r.adj)))})`:''} · desconto <b>${r.desc.toLocaleString('pt-BR')}%</b> (${esc(f0(r.tab-r.fin))})${r.eco>0.5?` · economiza ${esc(f0(r.eco))} vs 30/70`:''}${PC[S.plano][4]?' · <b>80/20 e 90/10 não estão nas tabelas: distribuição estimada</b>':''}`;
+  $('cond').innerHTML=`Tabela ${esc(f0(r.tab))}${r.adj?` (com vagas ${r.adj>0?'+':'−'}${esc(f0(Math.abs(r.adj)))})`:''} · desconto <b>${r.desc.toLocaleString('pt-BR')}%</b> (${esc(f0(r.tab-r.fin))})${r.eco>0.5?` · economiza ${esc(f0(r.eco))} vs 30/70`:''}`;
   const K=[[`Valor final`,f0(r.fin),`−${f0(r.tab-r.fin)}`,'main']];
   if(r.vista)K.push(['Ato',f0(r.ato),ml(mi(S.atoD))],['Saldo à vista',f0(r.fin-r.ato),ml(mi(S.vD))]);
   else{K.push(['Ato + entrada',f0(r.ato+r.ent),`${(100*(r.ato+r.ent)/r.fin).toFixed(1).replace('.',',')}% do total`]);
