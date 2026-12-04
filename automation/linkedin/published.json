@@ -50,5 +50,10 @@
     "url": "https://www.linkedin.com/feed/update/urn:li:share:7534226839968509953/",
     "publishedAt": "2026-12-03T12:07:38.383Z",
     "firstCommentError": "POST /rest/socialActions/urn%3Ali%3Ashare%3A7534226839968509953/comments: HTTP 403 {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261101\"}"
+  },
+  "2026-12-04-li-panico-1907": {
+    "postUrn": "urn:li:share:7534587985636429824",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7534587985636429824/",
+    "publishedAt": "2026-12-04T12:02:41.913Z"
   }
 }
