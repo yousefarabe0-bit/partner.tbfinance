@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Negociador do Lançamento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: balcão de vendas — rápido, exato, sem enfeite; o número final manda.
+   IDEA: a ficha de proposta que o negociador preenche na mesa com o cliente.
+   PICTURE: o resultado ao vivo (valor final, mensal, balões, chaves) grande na faixa azul + o fluxo em linha do tempo.
+   COLOUR and TYPE: céu #4fb3e8, branco, tinta #10223a, laranja #ff7a1a só para desconto; Outfit + Inter.
+   LAYOUT: faixa de resultado no topo; entradas à esquerda, cronograma à direita; comparativo e unidades abaixo. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--sky:light-dark(#4fb3e8,#163a5c);--skyink:light-dark(#0b1d33,#e8f1fa);--line:light-dark(#dbe4ee,#22364f);--soft:light-dark(#f3f7fb,#10213a);--org:#ff7a1a;--mut:light-dark(#53657c,#9fb3c9);--bad:light-dark(#c0261a,#ff8a7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Outfit,Inter,sans-serif}
+.band{padding:clamp(20px,3.5vw,48px) max(4vw,14px)}
+.top{background:var(--sky);color:var(--skyink)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.05;margin:0 0 4px;font-weight:700;text-wrap:balance}
+h2{font-size:22px;margin:0 0 12px;font-weight:600}
+.sub{margin:0 0 18px;opacity:.85}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.k{background:light-dark(rgba(255,255,255,.55),rgba(0,0,0,.22));border-radius:12px;padding:12px 14px}
+.k span{display:block;font-size:13px;opacity:.85}
+.k b{font:600 clamp(20px,3vw,28px)/1.15 Outfit,sans-serif;white-space:nowrap}
+.k.main b{font-size:clamp(26px,4.4vw,40px)}
+.k small{display:block;font-size:13px;opacity:.85}
+.disc{color:light-dark(#b34800,#ffb07a);font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin:0 0 14px}
+legend{font-weight:600;padding:0 6px}
+label{display:block;font-size:13px;color:var(--mut);margin:8px 0 3px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:110px}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--org);outline-offset:1px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0 10px}
+.plans{display:flex;flex-wrap:wrap;gap:6px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.pri{background:var(--org);border-color:var(--org);color:#1a0d00}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.warn{background:light-dark(#fff1e8,#3a2312);border-left:4px solid var(--org);padding:8px 12px;border-radius:6px;margin:0 0 10px;font-size:14px}
+.warn.bad{border-color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.g td{background:var(--soft);font-weight:600}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--soft)}
+tr.sel td{background:light-dark(#e3f3fc,#163a5c);font-weight:600}
+.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.u{border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;background:var(--bg);text-align:left;min-height:64px;font-weight:500}
+.u b{display:block;font:600 17px Outfit,sans-serif}
+.u.sold{opacity:.45;text-decoration:line-through}
+.u.cur{border:2px solid var(--org)}
+.note{font-size:13px;color:var(--mut)}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:9px;opacity:0;transition:opacity .25s;pointer-events:none}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band top"><div class="wrap">
+  <h1 id="ttl">Proposta</h1>
+  <p class="sub" id="cond">—</p>
+  <div class="kpis" id="kpis"></div>
+</div></section>
+
+<section class="band"><div class="wrap grid">
+  <div>
+    <fieldset><legend>Unidade e condição</legend>
+      <div class="row">
+        <div><label for="un">Unidade</label><input id="un" placeholder="ex.: 1204"></div>
+        <div><label for="tab">Valor de tabela (R$)</label><input id="tab" inputmode="decimal"></div>
+      </div>
+      <label>Quanto paga durante a obra</label>
+      <div class="plans" id="plans"></div>
+      <div class="row">
+        <div><label for="extra">Desconto extra negociado (%)</label><input id="extra" inputmode="decimal"></div>
+        <div><label for="keys">Entrega das chaves</label><input id="keys" type="month"></div>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>Ato e entrada</legend>
+      <div class="row">
+        <div><label for="ato">Ato (R$)</label><input id="ato" inputmode="decimal"></div>
+        <div><label for="atoD">Data do ato</label><input id="atoD" type="month"></div>
+      </div>
+      <div class="row">
+        <div><label for="ent">Entrada além do ato</label><input id="ent" inputmode="decimal"></div>
+        <div><label for="entT">em</label><select id="entT"><option value="%">% do valor final</option><option value="R$">R$ total</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="entN">Nº de parcelas da entrada</label><input id="entN" type="number" min="1" max="12"></div>
+        <div><label for="entD">1ª parcela da entrada</label><input id="entD" type="month"></div>
+      </div>
+    </fieldset>
+
+    <fieldset id="fsObra"><legend>Mensais e balões</legend>
+      <div class="row">
+        <div><label for="n">Nº de mensais</label><input id="n" type="number" min="0" max="120"></div>
+        <div><label for="nD">1ª mensal</label><input id="nD" type="month"></div>
+      </div>
+      <label>Balões</label>
+      <div class="seg" id="bt"><button data-v="anual">Anuais</button><button data-v="semestral">Semestrais</button><button data-v="nenhum">Sem balão</button></div>
+      <div class="row" id="balRow">
+        <div><label for="m">Nº de balões</label><input id="m" type="number" min="0" max="20"></div>
+        <div><label for="mD">Último balão</label><input id="mD" type="month"></div>
+      </div>
+      <label>O que eu fixo</label>
+      <div class="seg" id="mode"><button data-v="mensal">Fixo os balões → calcula mensal</button><button data-v="balao">Fixo a mensal → calcula balão</button></div>
+      <div id="fixBal"><label for="balPct">Total em balões (% do valor final)</label><input id="balPct" inputmode="decimal"></div>
+      <div id="fixMen"><label for="men">Valor da mensal (R$)</label><input id="men" inputmode="decimal"></div>
+    </fieldset>
+    <fieldset id="fsVista"><legend>À vista</legend>
+      <label for="vD">Pagamento do saldo</label><input id="vD" type="month">
+    </fieldset>
+    <div class="seg"><button class="pri" id="copy">Copiar proposta (WhatsApp)</button><button id="reset">Restaurar padrões</button></div>
+  </div>
+
+  <div>
+    <h2>Fluxo de pagamento</h2>
+    <div id="warns"></div>
+    <table id="sched"><thead><tr><th>Quando</th><th>O quê</th><th class="n">Valor</th></tr></thead><tbody></tbody></table>
+    <p class="note">Valores nominais, sem correção monetária (INCC/IPCA) — conferir o índice do contrato.</p>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>Comparativo para esta unidade</h2>
+  <p class="note">Toque numa linha para usar a condição. Mensal estimada mantendo o mesmo ato, entrada e % em balões.</p>
+  <div class="scroll"><table id="cmp" class="stack"><thead><tr><th>Condição</th><th class="n">Desc.</th><th class="n">Valor final</th><th class="n">Economia</th><th class="n">Na obra</th><th class="n">Mensal</th><th class="n">Chaves</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Unidades</h2>
+  <div class="seg" style="margin-bottom:10px"><input id="q" placeholder="Buscar unidade" style="max-width:240px"><button id="onlyAv">Só disponíveis</button><button id="soldBtn">Marcar atual como vendida</button></div>
+  <div class="units" id="units"></div>
+  <details style="margin-top:14px"><summary>Colar tabela de unidades</summary>
+    <p class="note">Uma unidade por linha: <code>unidade;valor;observação</code> (ou copie colunas direto do Excel). Ex.: <code>1204;1.620.000;3 suítes vista mar</code></p>
+    <textarea id="paste"></textarea>
+    <div class="seg" style="margin-top:8px"><button class="pri" id="load">Carregar tabela</button></div>
+  </details>
+</div></section>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const DEF={un:'',tab:1600000,plano:30,extra:0,keys:'2030-07',ato:50000,atoD:'2026-12',ent:5,entT:'%',entN:1,entD:'2026-12',n:42,nD:'2027-01',bt:'anual',m:3,mD:'2030-01',mode:'mensal',balPct:10,men:10000,vD:'2026-12'};
+let S, U=[], onlyAv=false;
+try{S={...DEF,...JSON.parse(localStorage.getItem('neg_s')||'{}')};U=JSON.parse(localStorage.getItem('neg_u')||'[]')}catch(e){S={...DEF}}
+const save=()=>{try{localStorage.setItem('neg_s',JSON.stringify(S));localStorage.setItem('neg_u',JSON.stringify(U))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{if(typeof v==='number')return v;let s=String(v).replace(/[R$\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const x=parseFloat(s);return isFinite(x)?x:0};
+const R0=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const R2=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:2});
+const f0=v=>R0.format(v),f2=v=>R2.format(v);
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const mi=s=>{const[y,m]=String(s||'2027-01').split('-').map(Number);return y*12+(m-1)};
+const ml=i=>MES[((i%12)+12)%12]+'/'+String(Math.floor(i/12)).slice(2);
+const PLANS=[30,40,50,60,70,80,90,100,'vista'];
+const planName=p=>p==='vista'?'À vista':p+'/'+(100-p);
+const baseDesc=p=>p==='vista'?15:(p-30)/10;
+
+function calc(s,p){
+  p=p??s.plano;const vista=p==='vista',pct=vista?100:p;
+  const desc=baseDesc(p)+num(s.extra),tab=num(s.tab),fin=tab*(1-desc/100);
+  const obra=fin*pct/100,chav=fin-obra,K=mi(s.keys),rows=[],W=[];
+  const ato=Math.min(num(s.ato),obra);
+  rows.push({i:mi(s.atoD),t:'Ato',v:ato,g:'ato'});
+  let men=0,balE=0,n=0,m=0,ent=0;
+  if(vista){rows.push({i:mi(s.vD),t:'Saldo à vista',v:fin-ato,g:'vista'})}
+  else{
+    ent=s.entT==='%'?fin*num(s.ent)/100:num(s.ent);const en=Math.max(1,Math.round(num(s.entN)));
+    if(ent>0)for(let k=0;k<en;k++)rows.push({i:mi(s.entD)+k,t:'Entrada'+(en>1?` ${k+1}/${en}`:''),v:ent/en,g:'ent'});
+    n=Math.max(0,Math.round(num(s.n)));m=s.bt==='nenhum'?0:Math.max(0,Math.round(num(s.m)));
+    const step=s.bt==='semestral'?6:12,last=mi(s.mD),rest=obra-ato-ent;
+    if(s.mode==='mensal'||m===0){const bt=m?fin*num(s.balPct)/100:0;balE=m?bt/m:0;men=n?(rest-bt)/n:0;if(!n&&Math.abs(rest-bt)>1)W.push(['bad',`Sem mensais: sobram ${f0(rest-bt)} sem destino.`])}
+    else{men=num(s.men);balE=(rest-men*n)/m}
+    for(let k=0;k<n;k++)rows.push({i:mi(s.nD)+k,t:`Mensal ${k+1}/${n}`,v:men,g:'men'});
+    for(let k=0;k<m;k++)rows.push({i:last-(m-1-k)*step,t:`Balão ${s.bt==='semestral'?'semestral':'anual'} ${k+1}/${m}`,v:balE,g:'bal'});
+    if(chav>0.5)rows.push({i:K,t:'Chaves (saldo / financiamento)',v:chav,g:'chav'});
+    if(men<0||balE<0||rest<0)W.push(['bad','Valor negativo: ato + entrada + balões passam do total da obra. Reduza entrada ou balões.']);
+    const late=rows.filter(r=>r.g!=='chav'&&r.i>=K);
+    if(late.length)W.push(['',`${late.length} parcela(s) de obra caem no mês das chaves ou depois (${ml(K)}). Confira a data de entrega ou o nº de mensais.`]);
+    if(m&&(K-last<3||K-last>6))W.push(['',`Último balão ${ml(last)} está a ${K-last} meses das chaves (regra: 3 a 6).`]);
+  }
+  rows.sort((a,b)=>a.i-b.i);
+  return{p,pct,desc,tab,fin,obra,chav,ato,ent,men,balE,n,m,rows,W,K,vista,eco:tab*(1-(baseDesc(30)+num(s.extra))/100)-fin}
+}
+
+const MON=['atoD','entD','nD','mD','vD','keys'],TXT=['un','tab','extra','ato','ent','entT','entN','n','m','balPct','men'];
+function fill(){for(const k of[...MON,...TXT]){const e=$(k);if(document.activeElement!==e)e.value=k==='tab'||k==='ato'||k==='men'?num(S[k]).toLocaleString('pt-BR'):S[k]}}
+
+function render(){
+  const r=calc(S);
+  $('plans').innerHTML=PLANS.map(p=>`<button data-p="${p}" class="${p===S.plano?'on':''}">${planName(p)}${baseDesc(p)?` <span class="disc">−${baseDesc(p)}%</span>`:''}</button>`).join('');
+  for(const b of $('bt').children)b.classList.toggle('on',b.dataset.v===S.bt);
+  for(const b of $('mode').children)b.classList.toggle('on',b.dataset.v===S.mode);
+  $('fsObra').hidden=$('fsVista').hidden=false;$('fsObra').hidden=r.vista;$('fsVista').hidden=!r.vista;
+  $('balRow').hidden=S.bt==='nenhum';$('fixBal').hidden=S.mode!=='mensal'||S.bt==='nenhum';$('fixMen').hidden=S.mode!=='balao'||S.bt==='nenhum';
+  $('ttl').textContent=(S.un?`Unidade ${S.un}`:'Proposta')+' · '+planName(S.plano);
+  $('cond').innerHTML=`Tabela ${esc(f0(r.tab))} · desconto <b>${r.desc.toLocaleString('pt-BR')}%</b> (${esc(f0(r.tab-r.fin))})${r.eco>0.5?` · economiza ${esc(f0(r.eco))} vs 30/70`:''}`;
+  const K=[[`Valor final`,f0(r.fin),`−${f0(r.tab-r.fin)}`,'main']];
+  if(r.vista)K.push(['Ato',f0(r.ato),ml(mi(S.atoD))],['Saldo à vista',f0(r.fin-r.ato),ml(mi(S.vD))]);
+  else{K.push(['Ato + entrada',f0(r.ato+r.ent),`${(100*(r.ato+r.ent)/r.fin).toFixed(1).replace('.',',')}% do total`]);
+    if(r.n)K.push([`${r.n} mensais`,f2(r.men),`${ml(mi(S.nD))} a ${ml(mi(S.nD)+r.n-1)}`]);
+    if(r.m)K.push([`${r.m} balões ${S.bt==='semestral'?'semestrais':'anuais'}`,f2(r.balE),`total ${f0(r.balE*r.m)}`]);
+    if(r.chav>0.5)K.push([`Chaves (${100-r.pct}%)`,f0(r.chav),ml(r.K)])}
+  $('kpis').innerHTML=K.map(([a,b,c,x])=>`<div class="k ${x||''}"><span>${esc(a)}</span><b>${esc(b)}</b><small>${esc(c)}</small></div>`).join('');
+  $('warns').innerHTML=r.W.map(([c,t])=>`<div class="warn ${c}">${esc(t)}</div>`).join('');
+  let tot=0,html='',lastY=null;
+  for(const x of r.rows){const y=Math.floor(x.i/12);if(y!==lastY){html+=`<tr class="g"><td colspan="3">${y}</td></tr>`;lastY=y}tot+=x.v;html+=`<tr><td>${ml(x.i)}</td><td>${esc(x.t)}</td><td class="n">${esc(f2(x.v))}</td></tr>`}
+  html+=`<tr class="tot"><td></td><td>Total</td><td class="n">${esc(f2(tot))}</td></tr>`;
+  $('sched').tBodies[0].innerHTML=html;
+  $('cmp').tBodies[0].innerHTML=PLANS.map(p=>{const c=calc({...S,mode:'mensal'},p);return`<tr class="click ${p===S.plano?'sel':''}" data-p="${p}"><td>${planName(p)}</td><td class="n">${c.desc.toLocaleString('pt-BR')}%</td><td class="n">${esc(f0(c.fin))}</td><td class="n">${esc(f0(c.eco))}</td><td class="n">${esc(f0(c.obra))}</td><td class="n">${c.vista?'—':esc(f2(c.men))}</td><td class="n">${c.vista?'—':esc(f0(c.chav))}</td></tr>`}).join('');
+  renderUnits();save();
+}
+
+function renderUnits(){
+  const q=$('q').value.trim().toLowerCase();
+  $('onlyAv').classList.toggle('on',onlyAv);
+  const L=U.filter(u=>(!onlyAv||!u.sold)&&(!q||(u.id+' '+u.obs).toLowerCase().includes(q)));
+  const av=U.filter(u=>!u.sold).length;
+  $('units').innerHTML=U.length?L.map(u=>`<button class="u ${u.sold?'sold':''} ${u.id===S.un?'cur':''}" data-u="${esc(u.id)}"><b>${esc(u.id)}</b>${esc(f0(u.v))}${u.obs?`<br><span class="note">${esc(u.obs)}</span>`:''}</button>`).join('')+`<p class="note" style="grid-column:1/-1">${av} de ${U.length} disponíveis</p>`
+   :'<p class="note" style="grid-column:1/-1">Nenhuma tabela carregada. Abra “Colar tabela de unidades” abaixo ou só digite o valor da unidade acima.</p>';
+}
+
+function proposal(){
+  const r=calc(S),L=[];
+  L.push(`*${S.un?'Unidade '+S.un:'Proposta'}* — ${planName(S.plano)}`);
+  L.push(`Valor de tabela: ${f0(r.tab)}`);
+  L.push(`Desconto: ${r.desc.toLocaleString('pt-BR')}% (−${f0(r.tab-r.fin)})`);
+  L.push(`*Valor final: ${f0(r.fin)}*`,'');
+  L.push(`Ato: ${f2(r.ato)} (${ml(mi(S.atoD))})`);
+  if(r.vista)L.push(`Saldo à vista: ${f2(r.fin-r.ato)} (${ml(mi(S.vD))})`);
+  else{const en=Math.max(1,Math.round(num(S.entN)));
+    if(r.ent>0)L.push(`Entrada: ${en>1?en+'x de '+f2(r.ent/en):f2(r.ent)} (${ml(mi(S.entD))}${en>1?' a '+ml(mi(S.entD)+en-1):''})`);
+    if(r.n)L.push(`${r.n} mensais de ${f2(r.men)} (${ml(mi(S.nD))} a ${ml(mi(S.nD)+r.n-1)})`);
+    if(r.m)L.push(`${r.m} balões ${S.bt==='semestral'?'semestrais':'anuais'} de ${f2(r.balE)} (${r.rows.filter(x=>x.g==='bal').map(x=>ml(x.i)).join(', ')})`);
+    if(r.chav>0.5)L.push(`Chaves (${ml(r.K)}): ${f2(r.chav)}`)}
+  L.push('','_Valores nominais, sujeitos à correção prevista em contrato._');
+  return L.join('\n');
+}
+function toast(t){const e=$('toast');e.textContent=t;e.style.opacity=1;clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.opacity=0,1800)}
+
+for(const k of[...MON,...TXT]){$(k).addEventListener('input',e=>{S[k]=['un','entT',...MON].includes(k)?e.target.value:e.target.value;render()});$(k).addEventListener('change',()=>{fill()})}
+$('plans').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.plano=b.dataset.p==='vista'?'vista':+b.dataset.p;render()});
+$('cmp').addEventListener('click',e=>{const t=e.target.closest('tr[data-p]');if(!t)return;S.plano=t.dataset.p==='vista'?'vista':+t.dataset.p;render();window.scrollTo({top:0,behavior:'smooth'})});
+$('bt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.bt=b.dataset.v;
+  if(S.bt==='semestral'&&+S.m===3)S.m=7;if(S.bt==='anual'&&+S.m===7)S.m=3;fill();render()});
+$('mode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  const r=calc(S);if(b.dataset.v==='balao')S.men=Math.round(r.men*100)/100;else if(r.fin)S.balPct=Math.round(r.balE*r.m/r.fin*1000)/10;
+  S.mode=b.dataset.v;fill();render()});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(proposal());toast('Proposta copiada')}catch(e){$('paste').value=proposal();$('paste').closest('details').open=true;toast('Não deu para copiar — texto colocado na caixa abaixo')}});
+$('reset').addEventListener('click',()=>{const un=S.un,tab=S.tab;S={...DEF,un,tab};fill();render();toast('Padrões restaurados')});
+$('units').addEventListener('click',e=>{const b=e.target.closest('[data-u]');if(!b)return;const u=U.find(x=>x.id===b.dataset.u);if(!u)return;S.un=u.id;S.tab=u.v;fill();render();window.scrollTo({top:0,behavior:'smooth'})});
+$('q').addEventListener('input',renderUnits);
+$('onlyAv').addEventListener('click',()=>{onlyAv=!onlyAv;renderUnits()});
+$('soldBtn').addEventListener('click',()=>{const u=U.find(x=>x.id===S.un);if(!u){toast('Selecione uma unidade da tabela');return}u.sold=!u.sold;save();renderUnits();toast(u.sold?`${u.id} marcada como vendida`:`${u.id} disponível de novo`)});
+$('load').addEventListener('click',()=>{const out=[];for(const line of $('paste').value.split(/\r?\n/)){const p=line.split(/[;\t]/).map(x=>x.trim());if(p.length<2||!p[0])continue;const v=num(p[1]);if(!v)continue;const old=U.find(x=>x.id===p[0]);out.push({id:p[0],v,obs:p.slice(2).join(' ').trim(),sold:old?.sold||false})}
+  if(!out.length){toast('Nenhuma linha válida (use unidade;valor)');return}U=out;save();renderUnits();toast(`${out.length} unidades carregadas`)});
+fill();render();
+}
+</script>
+</body>
+</html>
