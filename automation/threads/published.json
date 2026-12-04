@@ -257,5 +257,10 @@
     ],
     "url": "https://www.threads.com/@yousefameroficial/post/DggKJKqnzi-",
     "publishedAt": "2026-12-03T22:03:47.502Z"
+  },
+  "2026-12-04-th-noticia-1": {
+    "attempts": 1,
+    "lastError": "me/threads_publish: The requested resource does not exist",
+    "lastAttemptAt": "2026-12-04T14:03:03.225Z"
   }
 }
