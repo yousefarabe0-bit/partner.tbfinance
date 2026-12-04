@@ -250,5 +250,17 @@
     "type": "post",
     "publishAt": "2026-12-03T15:00:00-03:00",
     "text": "O PIB do Brasil caiu 0,4% no 3º trimestre. É a primeira queda desde 2021.\n\nE o IBGE disse o motivo: crédito caro e família endividada compram menos.\n\nPra você, na prática: se a economia esfria, empresa contrata menos e corta hora extra. É o pior momento pra estar com o orçamento no limite.\n\nVocê sente que o dinheiro está rendendo menos este ano?"
+  },
+  {
+    "id": "2026-12-04-th-noticia-1",
+    "publishAt": "2026-12-04T11:00:00-03:00",
+    "type": "post",
+    "text": "O dólar fechou ontem a R$ 5,68. Subiu quase 2% num dia só.\n\nNa prática, isso chega em você assim: viagem internacional mais cara, eletrônico mais caro e, daqui a pouco, até o preço de alguns alimentos.\n\nSe você está planejando alguma compra grande em dólar ou parcelada no cartão para o fim do ano, vale refazer a conta com o câmbio de hoje. O número de outubro já não vale mais."
+  },
+  {
+    "id": "2026-12-04-th-noticia-2",
+    "publishAt": "2026-12-04T15:00:00-03:00",
+    "type": "post",
+    "text": "A indústria brasileira produziu menos em outubro. É a queda que vem desde maio.\n\nE o IBGE explicou o motivo de um jeito bem direto: crédito caro, gente endividada e conta atrasada.\n\nQuando metade do salário vai para parcela, sobra pouco para comprar. A loja vende menos, a fábrica produz menos. A dívida de cada casa vira problema do país inteiro.\n\nAí na sua casa, quanto do salário já sai comprometido com parcela todo mês?"
   }
 ]

@@ -487,5 +487,29 @@
     "publishAt": "2026-12-03T19:00:00-03:00",
     "type": "post",
     "text": "Dado do Banco Central: as famílias comprometem 29% da renda só com parcelas de dívidas bancárias. É o maior nível em 21 anos.\n\nQuase um terço do salário já sai comprometido antes do mercado e das contas.\n\nFaz a conta da sua casa: acima de 30% já é sinal de alerta."
+  },
+  {
+    "id": "2026-12-04-x-noticia-1",
+    "publishAt": "2026-12-04T10:00:00-03:00",
+    "type": "post",
+    "text": "O dólar subiu 1,77% ontem e fechou a R$ 5,68. O Ibovespa caiu 1,1%, terceiro pregão seguido de queda.\n\nO motivo é o mesmo: dúvida sobre as contas do governo.\n\nQuem tem viagem, compra importada ou dívida em dólar no planejamento: refaz a conta hoje, não em janeiro."
+  },
+  {
+    "id": "2026-12-04-x-noticia-2",
+    "publishAt": "2026-12-04T12:00:00-03:00",
+    "type": "post",
+    "text": "A produção industrial caiu 0,2% em outubro e já perdeu 4,5% desde maio.\n\nO próprio IBGE explicou o motivo: crédito caro, endividamento e inadimplência.\n\nQuando as famílias estão afogadas em parcela, a fábrica sente. Dívida não é problema só de quem deve."
+  },
+  {
+    "id": "2026-12-04-x-noticia-3",
+    "publishAt": "2026-12-04T15:00:00-03:00",
+    "type": "post",
+    "text": "Lula se reuniu com Motta e Alcolumbre para fechar um novo pacote de corte de gastos, via PEC, mirando as despesas obrigatórias.\n\nO governo faz o que toda família endividada precisa fazer: olhar onde o dinheiro vaza antes de pedir mais emprestado."
+  },
+  {
+    "id": "2026-12-04-x-noticia-4",
+    "publishAt": "2026-12-04T19:00:00-03:00",
+    "type": "post",
+    "text": "Nos EUA, o mercado vê mais de 90% de chance de o Fed subir os juros na semana que vem, no mesmo dia do nosso Copom.\n\nJuro alto lá fora puxa o dólar pra cima aqui. E dólar alto vira preço alto no mercado.\n\nDezembro não é mês de criar parcela nova."
   }
 ]
