@@ -157,10 +157,10 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 <script>
 {
 const $=id=>document.getElementById(id);
-const DEF={un:'',tab:1600000,plano:30,extra:0,keys:'2029-07',ato:50000,atoD:'2026-12',ent:5,entT:'%',entN:1,entD:'2026-12',n:30,nD:'2027-01',bt:'anual',m:3,mD:'2029-01',mode:'mensal',balPct:10,men:10000,minMen:5000,vD:'2026-12'};
+const DEF={un:'',tab:1600000,plano:30,extra:0,keys:'2030-07',ato:50000,atoD:'2026-12',ent:5,entT:'%',entN:1,entD:'2026-12',n:42,nD:'2027-01',bt:'anual',m:3,mD:'2030-01',mode:'mensal',balPct:8,men:10000,minMen:5000,vD:'2026-12'};
 let S, U=[], onlyAv=false;
-try{S={...DEF,...JSON.parse(localStorage.getItem('neg_s2')||'{}')};U=JSON.parse(localStorage.getItem('neg_u')||'[]')}catch(e){S={...DEF}}
-const save=()=>{try{localStorage.setItem('neg_s2',JSON.stringify(S));localStorage.setItem('neg_u',JSON.stringify(U))}catch(e){}};
+try{S={...DEF,...JSON.parse(localStorage.getItem('neg_s3')||'{}')};U=JSON.parse(localStorage.getItem('neg_u')||'[]')}catch(e){S={...DEF}}
+const save=()=>{try{localStorage.setItem('neg_s3',JSON.stringify(S));localStorage.setItem('neg_u',JSON.stringify(U))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=v=>{if(typeof v==='number')return v;let s=String(v).replace(/[R$\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const x=parseFloat(s);return isFinite(x)?x:0};
 const R0=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
@@ -260,7 +260,7 @@ for(const k of[...MON,...TXT]){$(k).addEventListener('input',e=>{S[k]=['un','ent
 $('plans').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.plano=b.dataset.p==='vista'?'vista':+b.dataset.p;render()});
 $('cmp').addEventListener('click',e=>{const t=e.target.closest('tr[data-p]');if(!t)return;S.plano=t.dataset.p==='vista'?'vista':+t.dataset.p;render();window.scrollTo({top:0,behavior:'smooth'})});
 $('bt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.bt=b.dataset.v;
-  if(S.bt==="semestral"&&+S.m===3)S.m=5;if(S.bt==="anual"&&+S.m===5)S.m=3;fill();render()});
+  if(S.bt==="semestral"&&+S.m===3)S.m=7;if(S.bt==="anual"&&+S.m===7)S.m=3;fill();render()});
 $('mode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   const r=calc(S);if(b.dataset.v==='balao')S.men=Math.round(r.men*100)/100;else if(r.fin)S.balPct=Math.round(r.balE*r.m/r.fin*1000)/10;
   S.mode=b.dataset.v;fill();render()});
