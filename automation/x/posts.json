@@ -511,5 +511,29 @@
     "publishAt": "2026-12-04T19:00:00-03:00",
     "type": "post",
     "text": "Nos EUA, o mercado vê mais de 90% de chance de o Fed subir os juros na semana que vem, no mesmo dia do nosso Copom.\n\nJuro alto lá fora puxa o dólar pra cima aqui. E dólar alto vira preço alto no mercado.\n\nDezembro não é mês de criar parcela nova."
+  },
+  {
+    "id": "2026-12-05-x-noticia-1",
+    "publishAt": "2026-12-05T10:00:00-03:00",
+    "type": "post",
+    "text": "Semana pesada: o dólar subiu 3,5% e fechou ontem a R$ 5,70, quinta alta seguida. O Ibovespa caiu 3,6% na semana.\n\nO mercado está cobrando do governo o que o banco cobra de quem está endividado: um plano crível para fechar a conta."
+  },
+  {
+    "id": "2026-12-05-x-noticia-2",
+    "publishAt": "2026-12-05T12:00:00-03:00",
+    "type": "post",
+    "text": "Os EUA fecharam 6 mil vagas em novembro, bem abaixo do esperado.\n\nEmprego é a primeira coisa que some quando a economia esfria. E quem perde a renda com o cartão no limite descobre rápido que reserva de emergência não é luxo."
+  },
+  {
+    "id": "2026-12-05-x-noticia-3",
+    "publishAt": "2026-12-05T15:00:00-03:00",
+    "type": "post",
+    "text": "A CNC prevê que as vendas de Natal cresçam só 0,4% neste ano. E os presentes mais comprados estão 7,1% mais caros.\n\nO motivo, segundo a própria CNC: juros altos e famílias endividadas.\n\nPresente parcelado em 10x ainda vai estar na fatura no Carnaval."
+  },
+  {
+    "id": "2026-12-05-x-noticia-4",
+    "publishAt": "2026-12-05T19:00:00-03:00",
+    "type": "post",
+    "text": "O pacote fiscal do governo ficou para a semana que vem. Na mesa: cerca de R$ 50 bi em cortes de gastos, R$ 20 bi em receita nova e corte de 30% nas emendas.\n\nAjuste de verdade é como na sua casa: começa cortando o que vaza, não aumentando a renda no papel."
   }
 ]
