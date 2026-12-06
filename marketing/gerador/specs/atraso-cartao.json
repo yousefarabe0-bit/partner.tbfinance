@@ -1,0 +1,16 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": ["/home/user/partner.tbfinance/marketing/fotos-noticias/hq-cartoes.jpg","/home/user/partner.tbfinance/marketing/fotos-noticias/hq-maquininha.jpg","/home/user/partner.tbfinance/marketing/fotos-noticias/hq-reais.jpg","/home/user/partner.tbfinance/marketing/fotos-noticias/hq-bc-sede.jpg","/home/user/partner.tbfinance/marketing/fotos-noticias/hq-aperto-mao.jpg"],
+ "slides": [
+  {"tipo":"capa","kicker":"ENTENDA ANTES DE ATRASAR","titulo":"Atrasou a fatura do cartão. *O que acontece* depois?","fs":92,"foto":"hq-cartoes.jpg","pos":"center 45%","h":1350,"credito":"Foto: $5000 (CC BY-SA 4.0)"},
+  {"tipo":"texto","kicker":"NO DIA SEGUINTE","titulo":"A conta começa a crescer na hora.","lista":["**Multa de até 2%** sobre o valor em atraso","**Juros de mora** de até 1% ao mês","E os **juros do rotativo** sobre tudo o que ficou em aberto"],"fonte":"Fonte: Código de Defesa do Consumidor, art. 52, § 1º. Foto: Basile Morin (CC BY-SA 4.0).","foto":"hq-maquininha.jpg","pos":"center center","fade":24},
+  {"tipo":"texto","escuro":true,"kicker":"DEPOIS DE 30 DIAS","titulo":"O rotativo acaba. *A dívida, não.*","paragrafos":["O rotativo só pode durar **um mês**. Depois disso, o banco tem que oferecer o **parcelamento da fatura**, que também cobra juros.","Muita gente acha que \"parcelou e resolveu\". Na prática, trocou uma dívida cara por outra."],"fonte":"Fonte: Resolução CMN nº 4.549/2017."},
+  {"tipo":"texto","kicker":"O TETO QUE POUCA GENTE CONHECE","titulo":"Os juros não podem passar de *100% da dívida*.","paragrafos":["Desde 2024, juros e encargos do rotativo e do parcelamento da fatura ficam limitados ao **valor original** da dívida. Quem devia R$ 2 mil pode chegar a dever, no máximo, R$ 4 mil.","O teto ajuda. Mas dobrar a dívida continua sendo um estrago."],"fonte":"Fonte: Lei nº 14.690/2023. Foto: Oleg Yunakov (CC BY-SA 4.0).","foto":"hq-reais.jpg","pos":"center center","fade":24},
+  {"tipo":"texto","escuro":true,"kicker":"NOME NO CADASTRO DE DEVEDORES","titulo":"O banco pode negativar. Mas você *tem que ser avisado*.","lista":["O credor pode pedir a inclusão no **Serasa, SPC ou Boa Vista**","O órgão tem que te **avisar por escrito antes** de registrar","O cartão costuma ser **bloqueado** e o limite, cortado"],"fonte":"Fontes: Código de Defesa do Consumidor, art. 43, § 2º; Súmula 359 do STJ."},
+  {"tipo":"texto","kicker":"O REGISTRO QUE OS BANCOS VEEM","titulo":"O atraso também vai para o *SCR do Banco Central*.","paragrafos":["É o histórico que os bancos consultam antes de liberar crédito. Mesmo depois de pagar, o atraso fica registrado no seu histórico por um tempo.","Por isso tanta gente quita a dívida e continua ouvindo \"não\" do banco."],"fonte":"Fonte: Banco Central (Registrato). Foto: Senado Federal (CC BY 2.0).","foto":"hq-bc-sede.jpg","pos":"center center","fade":24},
+  {"tipo":"texto","escuro":true,"kicker":"RESUMO","titulo":"Quanto antes você negociar, *mais opções* você tem.","destaque":"Atrasou ou vai atrasar? Fale com o banco antes de virar uma bola de neve."},
+  {"tipo":"cta","kicker":"ORGANIZE ANTES DE ATRASAR","titulo":"Veja para onde vai o seu dinheiro e o que dá para negociar.","palavra":"PLANILHA","assinatura":"TB Finance · desde 2019 tirando brasileiros do vermelho"}
+ ]
+}
