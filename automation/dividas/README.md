@@ -42,3 +42,9 @@ Todo relatório termina com o checklist de **cobertura**:
 Infosimples: token no corpo da requisição (`INFOSIMPLES_TOKEN`), sem retentativa automática (alguns erros são cobrados). Respostas 200/612 ficam em cache por 24h.
 
 Para ligar uma fonte paga, crie um conector em `consulta.mjs` (lista `FONTES`) e tire a fonte de `PENDENTES`.
+
+## Registrato (PDF do cliente)
+
+`--registrato arquivo.pdf` lê o Relatório de Empréstimos e Financiamentos (SCR) e soma os bancos ao relatório (mês de referência mais recente).
+A leitura confere a soma de cada banco com o total do mês; se não bater, a fonte aparece como ❌ em vez de mostrar número errado.
+Limites não usados entram só como aviso (não são dívida). O PDF não é salvo no repositório.

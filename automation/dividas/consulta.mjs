@@ -17,6 +17,7 @@ import { pipeline } from 'node:stream/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { fontesInfosimples } from './infosimples.mjs'
+import { fonteRegistrato } from './registrato.mjs'
 
 // O fetch do Node só usa o HTTPS_PROXY (onde o token é injetado) com NODE_USE_ENV_PROXY=1.
 if ((process.env.HTTPS_PROXY || process.env.https_proxy) && !process.env.NODE_USE_ENV_PROXY) {
@@ -229,7 +230,7 @@ const PENDENTES = [
 // ---------- main ----------
 const args = process.argv.slice(2)
 // Opções com valor: --nome, --nascimento DD/MM/AAAA, --mae, --cidade "Cidade/UF", --placa, --renavam, --uf-veiculo
-const COM_VALOR = ['--nome', '--nascimento', '--mae', '--cidade', '--placa', '--renavam', '--uf-veiculo']
+const COM_VALOR = ['--registrato', '--nome', '--nascimento', '--mae', '--cidade', '--placa', '--renavam', '--uf-veiculo']
 const opt = {}
 const soltos = []
 for (let i = 0; i < args.length; i++) {
@@ -249,7 +250,7 @@ if (opt.cidade && !extra.uf) { console.error('--cidade deve ser "Cidade/UF", ex.
 const raw = soltos[0]
 const doc = digits(raw ?? '')
 const tipo = doc.length === 11 ? 'CPF' : doc.length === 14 ? 'CNPJ' : null
-if (!tipo) { console.error('Uso: consulta.mjs <cpf|cnpj> [--nome "NOME"] [--nascimento DD/MM/AAAA] [--mae "NOME"] [--cidade "Cidade/UF"] [--placa X] [--renavam N] [--uf-veiculo UF] [--pagas] [--atualizar]'); process.exit(2) }
+if (!tipo) { console.error('Uso: consulta.mjs <cpf|cnpj> [--nome "NOME"] [--nascimento DD/MM/AAAA] [--mae "NOME"] [--cidade "Cidade/UF"] [--placa X] [--renavam N] [--uf-veiculo UF] [--registrato arquivo.pdf] [--pagas] [--atualizar]'); process.exit(2) }
 if (!(tipo === 'CPF' ? cpfValido(doc) : cnpjValido(doc))) { console.error(`${tipo} inválido (dígito verificador não confere): ${raw}`); process.exit(2) }
 
 // Fontes pagas só rodam com --pagas (pedido explícito do dono da conta). Sem a flag, nada é cobrado.
@@ -259,6 +260,11 @@ const TODAS = [
   { nome: 'Protestos em cartório, todo o Brasil (IEPTB/CENPROT via Direct Data)', run: fonteProtestos, paga: true, custo: 'R$ 8,10' },
   ...fontesInfosimples({ cacheDir: CACHE, atualizar: args.includes('--atualizar') }),
 ]
+// Registrato: PDF enviado pelo cliente (--registrato arquivo.pdf). Sem o PDF, fica como pendente.
+if (opt.registrato) {
+  TODAS.push({ nome: 'SCR/Registrato (empréstimos e cartões em bancos, PDF do cliente)', run: fonteRegistrato(opt.registrato) })
+  PENDENTES.splice(PENDENTES.findIndex((p) => p.nome.startsWith('SCR/')), 1)
+}
 if (SEM_PAGAS) for (const f of TODAS.filter((f) => f.paga).reverse()) PENDENTES.unshift({ nome: f.nome, motivo: `fonte paga (${f.custo}), só roda com --pagas`, manual: '—' })
 const FONTES = TODAS.filter((f) => !(SEM_PAGAS && f.paga))
 const resultados = await Promise.all(FONTES.map(async (f) => {
@@ -277,6 +283,8 @@ const L = []
 L.push(`# Consulta de dívidas: ${tipo} ${docFmt}${nome ? ` (${nome})` : ''}`, '', `Gerado em ${agora}.`, '')
 const naoConfirmado = tipo === 'CPF' && !nome && dividas.length > 0
 L.push(`## ${naoConfirmado ? 'POSSÍVEIS dívidas (CPF não confirmado, veja os avisos)' : 'Dívidas encontradas'}: ${dividas.length} · total ${brl(total)}`, '')
+const bancosEmDia = dividas.filter((d) => d.fonte === 'SCR/Registrato').reduce((a, d) => a + d.valor - d.vencida, 0)
+if (bancosEmDia) L.push(`Desse total, ${brl(bancosEmDia)} são parcelas de bancos **em dia** (saldo devedor de contratos não atrasados). Atrasado/negativável: ${brl(total - bancosEmDia)}.`, '')
 if (dividas.length) {
   L.push('| Fonte | Credor / natureza | Inscrição | Devedor | Situação | Data | Valor |', '|---|---|---|---|---|---|---:|')
   for (const d of dividas.sort((a, b) => b.valor - a.valor)) L.push(`| ${d.fonte} | ${d.credor} | ${d.identificador} | ${d.devedor} | ${d.situacao} | ${d.data} | ${d.valorDesconhecido ? 'não informado' : d.processo ? `${brl(d.valor)} (valor da ação)` : d.foraDoTotal ? `${brl(d.valor)} (já somado na PGFN)` : `${brl(d.valor)}${d.conferir ? ' (conferir)' : ''}`} |`)
