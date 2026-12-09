@@ -113,12 +113,12 @@ Não mexer no código do site (`src/`).
   - As duas contas: **Motivacional** (`17V1uSLFZgHBY9WPuiXQiH5iKWiJITda0`, sequência da seção 3).
   - Cada uma tem **"Postados"** dentro. O robô registra o que saiu em `published.json` e avisa no resumo o que mover
     (a equipe move à mão: o conector não move os vídeos antigos).
-  - **Feita pela Feiticeira Escarlate** (agente de vídeo, 09/12/2026), as duas são fontes novas de vídeo, com prioridade sobre os antigos:
-    - **Cortes Reuniões** (`1ygwUpBRDXFtlPc48m5b8FhvkHkvYjKjk`): reels de reunião com cliente, nome escondido. Só TB: o depoimento entra na terça; a jogada e a fala, na quinta.
-      Todo corte de reunião entra no e-mail de aprovação da semana com a linha "corte de reunião com cliente: confirmar autorização". Sem o ok do Yousef, não sai.
-    - **Editados** (`1rEf5DWeuQ1j0u0IpOzZEML_ZLLv7E_68`): os brutos que o Yousef gravou, já editados. Cada um vai para a conta que o recado dele pedir.
-      Sem recado: o vídeo de conteúdo vai para a quinta da TB, e o pessoal ou de bastidor vai para o @yousefameroficial. Na dúvida, proponha no e-mail da semana.
-    - **Brutos** é a entrada da Feiticeira: não use nada dali.
+  - **Vídeos da Feiticeira Escarlate** (agente de vídeo, desde 09/12/2026) têm prioridade sobre os antigos. Ela entrega cada vídeo na pasta do tipo dele e registra na fila `~/video/entregas.json` do servidor.
+    - **Cortes Reuniões** (`1ygwUpBRDXFtlPc48m5b8FhvkHkvYjKjk`): reels de reunião com cliente, com o nome escondido. Só TB: o depoimento entra na terça; a jogada e a fala, na quinta.
+      Todo corte entra no e-mail da semana com "corte de reunião com cliente: confirmar autorização". Sem o ok do Yousef, não sai.
+    - Brutos editados: na pasta do tipo (Vídeo com conteúdo, Fala Founder, Exclusivo Yousef, Caixinha, Analisando Financeiro), com a conta indicada na fila.
+    - **Brutos** é a entrada dela: não use nada dali. Em Depoimentos Clientes, os arquivos numerados `NN_tipo_...mp4` são cópias da Cortes Reuniões: não use.
+    - Como falar com ela e mover para Postados: `python3 ~/video/entregas.py listar | marcar | postado` (ver o comum.md do agente). (antes: pasta Editados, até 09/12/2026)
   - **Não criar pasta nova** sem o Yousef pedir. **Não usar e não mexer em "Criativos TB Finance"** (é do tráfego pago).
 - Pasta raiz das pastas de vídeo: **"Pastas"** (id `1W3rI1OrH366tjGKmNqTMII6XXWK39UMU`), compartilhada por link.
   Subpastas: Depoimentos Clientes (só TB), Influenciadores (só TB), Caixinha de perguntas (só Yousef),
