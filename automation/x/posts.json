@@ -698,5 +698,29 @@
     "publishAt": "2026-12-08T19:00:00-03:00",
     "type": "post",
     "text": "Ontem a Tesla caiu cerca de 10% num dia, depois do fim das conversas de fusão com a SpaceX. A Nvidia perdeu perto de 6%.\n\nAté as maiores empresas do mundo oscilam forte. Por isso reserva de emergência fica em lugar seguro e líquido, nunca no que está na moda."
+  },
+  {
+    "id": "2026-12-09-x-noticia-1",
+    "publishAt": "2026-12-09T10:00:00-03:00",
+    "type": "post",
+    "text": "O dólar voltou a subir ontem e fechou perto de R$ 5,72. Durante o dia chegou a passar de R$ 5,80.\n\nO mercado não comprou o pacote fiscal.\n\nViagem, eletrônico e tudo que tem peça importada sente isso em semanas. Dezembro não é mês de parcelar compra em dólar."
+  },
+  {
+    "id": "2026-12-09-x-noticia-2",
+    "publishAt": "2026-12-09T12:00:00-03:00",
+    "type": "post",
+    "text": "O varejo cresceu só 0,1% em outubro, segundo o IBGE. Quem segurou foi o supermercado. Contando carro e material de construção, as vendas caíram 0,8%.\n\nQuando a família compra o básico e corta o resto, é sinal de que a parcela já ocupa espaço demais no salário."
+  },
+  {
+    "id": "2026-12-09-x-noticia-3",
+    "publishAt": "2026-12-09T15:00:00-03:00",
+    "type": "post",
+    "text": "Hoje o Fed deve subir os juros nos EUA para 4,00% a 4,25%, mesmo com o país fechando vagas em novembro.\n\nJuro subindo lá fora puxa dinheiro pra lá e o dólar pra cima aqui.\n\nNo fim, isso chega no seu bolso pelo preço das coisas, não pelo noticiário."
+  },
+  {
+    "id": "2026-12-09-x-noticia-4",
+    "publishAt": "2026-12-09T19:00:00-03:00",
+    "type": "post",
+    "text": "Saiu a última decisão do Copom do ano. O mercado esperava a Selic parada em 13,75%.\n\nSeja qual for o número, ele não alivia quem está no rotativo pagando mais de 400% ao ano. Essa dívida não espera o Banco Central: troque por uma mais barata."
   }
 ]
