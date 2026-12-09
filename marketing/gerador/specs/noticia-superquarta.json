@@ -1,0 +1,24 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "/home/brain/partner/marketing/fotos-noticias/hq-galipolo-cae.jpg",
+  "/home/brain/partner/marketing/fotos-noticias/hq-bc-sede.jpg",
+  "/home/brain/partner/marketing/fotos-noticias/hq-fed.jpg",
+  "/home/brain/partner/marketing/fotos-noticias/hq-dolar.jpg",
+  "/home/brain/partner/marketing/fotos-noticias/hq-cartoes.jpg",
+  "/home/brain/partner/marketing/fotos-noticias/hq-maquininha.jpg",
+  "/home/brain/partner/marketing/fotos-noticias/hq-aperto-mao.jpg"
+ ],
+ "slides": [
+  {"tipo":"capa","kicker":"SUPERQUARTA · 09/12","titulo":"Copom e Fed decidiram os juros. *O que muda na sua dívida?*","fs":82,"foto":"hq-galipolo-cae.jpg","pos":"center 22%","h":1350,"credito":"Foto: Agência Senado (CC BY 2.0)"},
+  {"tipo":"texto","kicker":"AQUI NO BRASIL","titulo":"O Copom manteve a Selic em *13,75% ao ano*.","paragrafos":["Foi a segunda reunião seguida sem corte. A taxa básica segue no maior patamar em quase dois anos.","Tradução para quem tem dívida: o crédito continua caro e o juro não vai cair tão cedo."],"fonte":"Fontes: Banco Central; Agência Brasil (09/12/2026). Foto: Senado Federal (CC BY 2.0).","foto":"hq-bc-sede.jpg","pos":"center center","fade":24},
+  {"tipo":"texto","escuro":true,"kicker":"LÁ FORA","titulo":"O Fed *subiu* os juros para 4,00% a 4,25%.","paragrafos":["O banco central dos Estados Unidos aumentou a taxa em 0,25 ponto e sinalizou mais altas em 2027.","Juro alto lá fora pressiona o dólar e dá menos espaço para o Brasil cortar os juros daqui."],"fonte":"Fonte: Federal Reserve (FOMC, 09/12/2026). Foto: AgnosticPreachersKid (CC BY-SA 3.0).","foto":"hq-fed.jpg","pos":"center center","fade":24},
+  {"tipo":"texto","escuro":true,"kicker":"O QUE OS DOIS TÊM EM COMUM","titulo":"Juro alto dos dois lados *empurra a conta para frente*.","paragrafos":["Com a Selic em 13,75% e o dólar pressionado, financiamento, crédito pessoal e cartão seguem nas alturas.","Esperar o juro cair para resolver a dívida é apostar num alívio que o próprio Copom disse que não vem agora."]},
+  {"tipo":"texto","kicker":"NO SEU BOLSO · CARTÃO","titulo":"O rotativo do cartão chegou a *446% ao ano*.","paragrafos":["É o crédito mais caro do país. A essa taxa, a dívida dobraria em poucos meses.","Por lei, os juros e encargos do cartão não podem passar de 100% do valor original: R$ 1.000 vira, no máximo, R$ 2.000. Ajuda, mas ainda é o dobro."],"fonte":"Fontes: Banco Central (rotativo de outubro/2026, divulgado em 27/11); Lei nº 14.690/2023. Foto: $5000 (CC BY-SA 4.0).","foto":"hq-cartoes.jpg","pos":"center 45%","fade":24},
+  {"tipo":"texto","kicker":"CHEQUE ESPECIAL E FINANCIAMENTO","titulo":"As outras dívidas também *não dão trégua*.","lista":["**Cheque especial**: juros limitados a 8% ao mês, perto de 150% ao ano","**Parcelado do cartão**: cerca de 181% ao ano","**Financiamento e crédito pessoal**: seguem caros enquanto a Selic fica em 13,75%"],"fonte":"Fontes: Resolução CMN nº 4.765/2019; Banco Central (outubro/2026). Foto: Basile Morin (CC BY-SA 4.0).","foto":"hq-maquininha.jpg","pos":"center center","fade":24},
+  {"tipo":"texto","escuro":true,"kicker":"A LIÇÃO","titulo":"Não espere o juro cair. *A dívida cara cresce agora.*","paragrafos":["Com Copom e Fed segurando os juros altos, o melhor retorno garantido hoje é quitar a dívida mais cara que você tem.","Liste tudo, ataque primeiro o rotativo e o cheque especial e negocie o resto."],"destaque":"Cada mês parado no rotativo custa mais do que qualquer investimento rende."},
+  {"tipo":"cta","kicker":"COMECE PELO MAPA DA SUA DÍVIDA","titulo":"Veja para onde vai o seu dinheiro e o que dá para negociar primeiro.","palavra":"PLANILHA","assinatura":"TB Finance · desde 2019 tirando brasileiros do vermelho","foto":"hq-aperto-mao.jpg","pos":"center 40%"}
+ ]
+}
