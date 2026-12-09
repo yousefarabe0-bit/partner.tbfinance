@@ -14,8 +14,8 @@ Não mexer no código do site (`src/`).
 | Quando | O quê |
 |---|---|
 | **Domingo ~18h** | E-mail para **contato@tbfinance.com.br** com a semana: calendário, prévia de todos os carrosséis e a lista dos vídeos (com a capa). Os posts já entram na fila da `main`. |
-| **Até terça 18h** | O Yousef responde. Sem resposta, **tudo sai como planejado**. |
-| **Terça ~18h** | Ler a resposta no Gmail e aplicar os ajustes (trocar, remover ou editar posts da fila). |
+| **Até segunda 8h** | O Yousef responde. Sem resposta, **o agente aprova sozinho e tudo sai como planejado** (antes: até terça 18h, até 2026-12-09). |
+| **Segunda 8h** | Ler a resposta no Gmail e aplicar os ajustes (trocar, remover ou editar posts da fila). |
 | **Todo dia ~20h30** | Conferir as publicações do dia, mover os vídeos publicados para "Postados" no Drive e corrigir falhas. Se algo falhou, avisar por e-mail. |
 
 ## 3. Volume por semana
@@ -146,7 +146,7 @@ Não mexer no código do site (`src/`).
 - Para: **contato@tbfinance.com.br**. Assunto: `Instagram · semana DD/MM a DD/MM · para aprovar`.
 - Conteúdo: o calendário da semana (dia, hora, perfil, formato, tema, CTA), a lista dos vídeos com o nome do arquivo e a capa,
   e as prévias dos carrosséis (uma imagem por carrossel com todos os slides).
-- Instrução no fim: "Responda **APROVADO** ou diga o que mudar até terça às 18h. Sem resposta, tudo sai como planejado."
+- Instrução no fim: "Responda **APROVADO** ou diga o que mudar até segunda às 8h. Sem resposta, aprovo sozinho e tudo sai como planejado."
 - Guardar as prévias em `marketing/previas/` e o cronograma em `marketing/cronograma/`.
 
 ## 9. LinkedIn (perfil pessoal do Yousef)
