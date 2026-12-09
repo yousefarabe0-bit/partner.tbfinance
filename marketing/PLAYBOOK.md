@@ -31,7 +31,7 @@ Não mexer no código do site (`src/`).
   | Sáb | Carrossel de notícia ou assunto relevante da semana (diferente do de segunda) |
   | Dom | Vídeo motivacional (sequência abaixo) |
 
-- **Vídeos motivacionais (decidido em 09/12/2026):** 30 vídeos legendados em PT na pasta Drive "Yousef > Motivacional"
+- **Vídeos motivacionais (decidido em 09/12/2026):** 30 vídeos legendados em PT na pasta Drive "Pastas > Motivacional"
   (`17V1uSLFZgHBY9WPuiXQiH5iKWiJITda0`), nomes `01_...mp4` a `30_...mp4`. Um por semana em cada conta, na ordem:
   - **@yousefameroficial, segunda 12h: do 01 ao 30** (semana 1 = 01, semana 2 = 02...).
   - **@tbfinance_, domingo 12h: do 30 ao 01** (semana 1 = 30, semana 2 = 29...).
@@ -104,12 +104,15 @@ Não mexer no código do site (`src/`).
 - Renderizar em 2x e reduzir para 1080x1350 (texto mais nítido). Conferir cada slide ampliado antes de pôr na fila.
 
 ## 6. Drive
-- **Organização nova (03/12):** dentro de "Pastas" ficam **"Yousef"** (`1UiLjvu4LINu-yz1uyWMGpyG7Oxvvg509`) e **"TB Finance"** (`1AOlBj794giKvDqhcDep8hDMxOPqJncce`).
-  - Yousef: Vídeo de conteúdo, Analisando Financeiro, Motivacional, Caixinha de perguntas.
-  - TB Finance: Depoimentos Clientes, Fala Founder, Entrevista, Vídeo de conteúdo, Influenciadores, Bastidores.
-  - Cada tipo tem uma pasta **"Postados"** dentro. Vídeo novo entra na pasta do tipo; depois de postado vai para "Postados".
-  - O conector do Drive **não consegue mover arquivos que ele não criou** (todos os vídeos existentes). A mudança de pasta é feita
-    pelo Yousef/equipe; o robô registra o que saiu em `published.json` e avisa no relatório o que mover.
+- **Organização (09/12/2026, pedido do Yousef: sem pasta repetida):** tudo direto dentro de **"Pastas"** (`1W3rI1OrH366tjGKmNqTMII6XXWK39UMU`).
+  As pastas "Yousef" e "TB Finance" criadas em 03/12 estavam vazias (os vídeos nunca saíram das pastas antigas, porque o conector
+  não move arquivos que não criou) e foram para a lixeira (antes: organização em "Yousef" e "TB Finance", de 03/12 até 09/12).
+  - Só TB: **Depoimentos Clientes**, **Influenciadores**, **Fala Founder**, **Entrevista**, **Vídeo com conteúdo**.
+  - Só Yousef: **Exclusivo Yousef** (vídeo de conteúdo do Yousef), **Caixinha de perguntas**, **Analisando Financeiro** (`1SHhBK_i7NX30xz0ZWm1M7CPx1G_ra6b_`).
+  - As duas contas: **Motivacional** (`17V1uSLFZgHBY9WPuiXQiH5iKWiJITda0`, sequência da seção 3).
+  - Cada uma tem **"Postados"** dentro. O robô registra o que saiu em `published.json` e avisa no resumo o que mover
+    (a equipe move à mão: o conector não move os vídeos antigos).
+  - **Não criar pasta nova** sem o Yousef pedir. **Não usar e não mexer em "Criativos TB Finance"** (é do tráfego pago).
 - Pasta raiz das pastas de vídeo: **"Pastas"** (id `1W3rI1OrH366tjGKmNqTMII6XXWK39UMU`), compartilhada por link.
   Subpastas: Depoimentos Clientes (só TB), Influenciadores (só TB), Caixinha de perguntas (só Yousef),
   Exclusivo Yousef (só Yousef), Fala Founder, Entrevista e Vídeo com conteúdo (só TB desde 03/12, sem collab).
