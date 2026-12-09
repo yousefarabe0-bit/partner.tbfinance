@@ -19,17 +19,27 @@ Não mexer no código do site (`src/`).
 | **Todo dia ~20h30** | Conferir as publicações do dia, mover os vídeos publicados para "Postados" no Drive e corrigir falhas. Se algo falhou, avisar por e-mail. |
 
 ## 3. Volume por semana
-- **@tbfinance_: 1 post por dia às 12h** (decidido em 03/12; vale a partir de 06/12). Menos notícia, mais prova social.
+- **@tbfinance_: 1 post por dia às 12h**, **2 vídeos por semana** + o motivacional de domingo (decidido em 09/12/2026; antes: 4 vídeos por semana, de 03/12 até 09/12).
 
   | Dia | Formato |
   |---|---|
   | Seg | A notícia da semana que mexe no bolso (1 carrossel) |
-  | Ter | Depoimento de cliente real (vídeo) — **CTA para agendar** |
+  | Ter | **Vídeo 1:** depoimento de cliente real — **CTA para agendar** |
   | Qua | Carrossel educativo (como funciona a negociação, mito ou verdade, o que acontece se parar de pagar) |
-  | Qui | Vídeo de conteúdo (Fala Founder, Entrevista, Vídeo com conteúdo) |
-  | Sex | Caso real em números (carrossel, sem nome do cliente) — **CTA para agendar** (até ter os casos: 2º vídeo do estoque) |
-  | Sáb | Vídeo de influenciador ou 2º vídeo de conteúdo |
-  | Dom | Bastidores da TB (até ter material: vídeo do estoque) |
+  | Qui | **Vídeo 2:** conteúdo (Fala Founder, Entrevista, Vídeo com conteúdo) |
+  | Sex | Caso real em números (carrossel, sem nome do cliente) — **CTA para agendar** (até ter os casos: carrossel de notícia ou assunto relevante da semana, nunca vídeo) |
+  | Sáb | Carrossel de notícia ou assunto relevante da semana (diferente do de segunda) |
+  | Dom | Vídeo motivacional (sequência abaixo) |
+
+- **Vídeos motivacionais (decidido em 09/12/2026):** 30 vídeos legendados em PT na pasta Drive "Yousef > Motivacional"
+  (`17V1uSLFZgHBY9WPuiXQiH5iKWiJITda0`), nomes `01_...mp4` a `30_...mp4`. Um por semana em cada conta, na ordem:
+  - **@yousefameroficial, segunda 12h: do 01 ao 30** (semana 1 = 01, semana 2 = 02...).
+  - **@tbfinance_, domingo 12h: do 30 ao 01** (semana 1 = 30, semana 2 = 29...).
+  - O mesmo vídeo sair nas duas contas em semanas diferentes é permitido (um não anula o outro). São 30 semanas de estoque.
+  - Cada post com **capa nova** (1080x1920, quadro do vídeo + nome da pessoa e a ideia central) e **legenda própria** (a lição ligada a
+    finanças e disciplina, crédito de quem fala, CTA de comentário da seção 4). Controle de qual número já saiu em cada conta:
+    `marketing/motivacionais/sequencia.json` (criar na primeira vez: `{"yousef": proximo, "tb": proximo}`).
+  - Enquanto a pasta do Drive estiver vazia, o dia sai com frase em imagem (como antes) e o resumo avisa que faltam os vídeos no Drive.
 
   - **Pode repetir vídeo que já saiu na TB** (autorizado pelo Yousef em 03/12): Fala Founder, Entrevista, Vídeo com conteúdo,
     Influenciadores e Depoimentos, inclusive os das pastas "Postados" e "Descartados (já postado)". Regras: no mínimo
@@ -39,7 +49,7 @@ Não mexer no código do site (`src/`).
 
   | Dia | Formato |
   |---|---|
-  | Seg | Vídeo motivacional (os 31 traduzidos; começam em 14/12) |
+  | Seg | Vídeo motivacional (sequência do 01 ao 30, ver acima) |
   | Ter | Vídeo de conteúdo do Yousef (já gravado) |
   | Qua | **Carrossel estilo thread do X** explicando algo de verdade (nada raso): "como os bancos analisam seu crédito", "como evoluir na carreira", "Bitcoin acabou? te explico", "como juntar R$ X mil em 2027" |
   | Qui | Vídeo de conteúdo do Yousef (já gravado) |
