@@ -41,9 +41,10 @@ Não mexer no código do site (`src/`).
     `marketing/motivacionais/sequencia.json` (criar na primeira vez: `{"yousef": proximo, "tb": proximo}`).
   - Enquanto a pasta do Drive estiver vazia, o dia sai com frase em imagem (como antes) e o resumo avisa que faltam os vídeos no Drive.
 
-  - **Pode repetir vídeo que já saiu na TB** (autorizado pelo Yousef em 03/12): Fala Founder, Entrevista, Vídeo com conteúdo,
-    Influenciadores e Depoimentos, inclusive os das pastas "Postados" e "Descartados (já postado)". Regras: no mínimo
-    **60 dias** desde a última vez, **capa e legenda novas**. O V041 não entra na repostagem (sai uma vez só).
+  - **Vídeo que já foi postado não se usa de novo** (decidido em 09/12/2026; antes: podia repetir depois de 60 dias com capa e legenda
+    novas, de 03/12 até 09/12). Fica na "Postados" da pasta dele. Antes de escolher um vídeo, confira em `published.json` e na pasta.
+    Exceção: os 30 motivacionais, que saem uma vez em cada conta pela sequência acima.
+
 - **@yousefameroficial: 1 post por dia** (decidido em 03/12, depois da análise de engajamento). Às **12h**; domingo às **10h**.
   O perfil do Yousef **não posta notícia**: notícia fica na TB, no X e no Threads.
 
