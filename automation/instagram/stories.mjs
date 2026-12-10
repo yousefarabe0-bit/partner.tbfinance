@@ -11,9 +11,9 @@ import path from 'node:path'
 const API = 'https://graph.facebook.com/v23.0'
 const OUT = process.env.STORIES_OUT || 'stories-out'
 const token = process.env.IG_PESSOAL_TOKEN
-const userId = process.env.IG_PESSOAL_USER_ID
+let userId = process.env.IG_PESSOAL_USER_ID
 const PUB = path.join(path.dirname(new URL(import.meta.url).pathname), 'stories-pub.pem')
-if (!token || !userId) { console.error('falta IG_PESSOAL_TOKEN ou IG_PESSOAL_USER_ID'); process.exit(1) }
+if (!token) { console.error('falta IG_PESSOAL_TOKEN'); process.exit(1) }
 
 async function get(endpoint, params = {}) {
   const url = new URL(`${API}/${endpoint}`)
@@ -25,6 +25,11 @@ async function get(endpoint, params = {}) {
   return data
 }
 
+if (!userId) {
+  const pages = await get('me/accounts', { fields: 'instagram_business_account{id,username}', limit: 100 })
+  userId = (pages.data || []).find((p) => p.instagram_business_account?.username?.toLowerCase() === 'yousefameroficial')?.instagram_business_account?.id
+  if (!userId) { console.error('o token não enxerga @yousefameroficial'); process.exit(1) }
+}
 await mkdir(OUT, { recursive: true })
 const { data = [] } = await get(`${userId}/stories`, { fields: 'id,media_type,media_url,timestamp' })
 const lista = []
