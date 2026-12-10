@@ -55,7 +55,7 @@ Não mexer no código do site (`src/`).
   | Qua | **Carrossel estilo thread do X** explicando algo de verdade (nada raso): "como os bancos analisam seu crédito", "como evoluir na carreira", "Bitcoin acabou? te explico", "como juntar R$ X mil em 2027" |
   | Qui | Vídeo de conteúdo do Yousef (já gravado) |
   | Sex | Vídeo do Yousef analisando um caso financeiro (enquanto não gravar: outro carrossel estilo thread) |
-  | Sáb | Vídeo motivacional |
+  | Sáb | Corte de reunião com cliente (escolher 1 da pasta Cortes Reuniões; só sai com autorização do cliente confirmada, ver seção 4). Enquanto não houver corte autorizado: vídeo motivacional |
   | Dom | Frase da semana (imagem única) |
 
   - CTA de palavra-chave só na **terça e na sexta**. Nos outros dias, pergunta aberta para puxar comentário.
