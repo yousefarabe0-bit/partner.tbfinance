@@ -54,12 +54,19 @@ Não mexer no código do site (`src/`).
   | Ter | Vídeo de conteúdo do Yousef (já gravado) |
   | Qua | **Carrossel estilo thread do X** explicando algo de verdade (nada raso): "como os bancos analisam seu crédito", "como evoluir na carreira", "Bitcoin acabou? te explico", "como juntar R$ X mil em 2027" |
   | Qui | Vídeo de conteúdo do Yousef (já gravado) |
-  | Sex | Reel do Yousef estilo lousa/TV: resolve uma dívida comum passo a passo, mês a mês, até zerar (CTA de agendar). Já há vários gravados. Enquanto faltar: carrossel de caso real em números, sem nome do cliente, com CTA de agendar |
-  | Sáb | Corte de reunião com cliente (escolher 1 da pasta Cortes Reuniões; só sai com autorização do cliente confirmada, ver seção 4). Enquanto não houver corte autorizado: vídeo motivacional |
+  | Sex | **Aula na TV**: o Yousef explicando um assunto com slides na TV (pasta Drive "Aula na TV", seção 6), um por sexta, do menor número para o maior (CTA de agendar). Acabou o estoque: carrossel de caso real em números, sem nome do cliente, com CTA de agendar (decidido em 10/12/2026; antes: "reel estilo lousa" sem pasta própria) |
+  | Sáb | Corte de reunião com cliente (sequência de cortes abaixo) |
+  | Seg 15h | **Segundo corte de reunião da semana** (sequência abaixo), além do motivacional das 12h (decidido em 10/12/2026) |
   | Dom | Frase da semana (imagem única) |
 
   - CTA de palavra-chave só na **terça e na sexta**. Nos outros dias, pergunta aberta para puxar comentário.
-  - **Extra eventual às 19h:** quando o Yousef gravar, o vídeo dele analisando um caso financeiro sai às 19h como post a mais, sem substituir o das 12h. Só nos dias em que houver.
+  - **19h é do Yousef:** o extra das 19h ele publica sozinho, quando quiser. O agente não agenda nada às 19h no @yousefameroficial (decidido em 10/12/2026; antes: o agente agendava o extra das 19h).
+  - **Ter e Qui, vídeo de conteúdo:** primeiro os vídeos novos que a Feiticeira entregar com `"urgente": true` (assunto do momento, gravado para sair logo: entra no primeiro horário livre de terça ou quinta, empurrando o de estoque para a frente), depois os outros novos, por último o estoque antigo do Drive, que pode esperar.
+
+- **Sequência dos cortes de reunião (decidido em 10/12/2026):** os cortes da pasta Cortes Reuniões são numerados (`NN_tipo_...mp4`). Todos os 55 primeiros têm autorização do cliente confirmada.
+  - **@yousefameroficial (sábado 12h e segunda 15h): do 01 para cima.** **@tbfinance_ (terça 12h): do 55 para baixo.**
+  - Quando as duas sequências se encontrarem, nenhuma repete o que a outra já postou: as duas passam para os cortes novos (56 em diante), na ordem em que a Feiticeira entregar, alternando entre as contas.
+  - Controle em `marketing/cortes/sequencia.json` (`{"yousef": proximo, "tb": proximo, "postados": {"NN": "conta"}}`). Corte com `autorizacao_cliente` diferente de `confirmada` não sai e entra no e-mail da semana para o Yousef confirmar.
   - Thread: gerar com `marketing/gerador/gerar_thread.py spec.json pasta` (spec em `marketing/gerador/specs/thread-*.json`),
     renderizar em 1080x1350 e salvar em `marketing/yousef/threads/<data>-<tema>/jpg`. Até ~9 slides, texto conferido e sem recomendar ativo.
   - Frase da semana: `marketing/yousef/frases/<data>/`, frase original do Yousef.
@@ -110,14 +117,14 @@ Não mexer no código do site (`src/`).
   As pastas "Yousef" e "TB Finance" criadas em 03/12 estavam vazias (os vídeos nunca saíram das pastas antigas, porque o conector
   não move arquivos que não criou) e foram para a lixeira (antes: organização em "Yousef" e "TB Finance", de 03/12 até 09/12).
   - Só TB: **Depoimentos Clientes**, **Influenciadores**, **Fala Founder**, **Entrevista**, **Vídeo com conteúdo**.
-  - Só Yousef: **Exclusivo Yousef** (vídeo de conteúdo do Yousef), **Caixinha de perguntas**, **Analisando Financeiro** (`1SHhBK_i7NX30xz0ZWm1M7CPx1G_ra6b_`).
+  - Só Yousef: **Aula na TV** (`1ymgAFgxlKhqZhiS0Ro82r3UuDPjDtgfF`, criada em 10/12/2026 a pedido do Yousef: ele explicando com slides na TV, sai toda sexta), **Exclusivo Yousef** (vídeo de conteúdo do Yousef falando para a câmera, terça e quinta), **Caixinha de perguntas**, **Analisando Financeiro** (`1SHhBK_i7NX30xz0ZWm1M7CPx1G_ra6b_`).
   - As duas contas: **Motivacional** (`17V1uSLFZgHBY9WPuiXQiH5iKWiJITda0`, sequência da seção 3).
   - Cada uma tem **"Postados"** dentro. O robô registra o que saiu em `published.json` e avisa no resumo o que mover
     (a equipe move à mão: o conector não move os vídeos antigos).
   - **Vídeos da Feiticeira Escarlate** (agente de vídeo, desde 09/12/2026) têm prioridade sobre os antigos. Ela entrega cada vídeo na pasta do tipo dele e registra na fila `~/video/entregas.json` do servidor.
-    - **Cortes Reuniões** (`1ygwUpBRDXFtlPc48m5b8FhvkHkvYjKjk`): reels de reunião com cliente, com o nome escondido. Só TB: o depoimento entra na terça; a jogada e a fala, na quinta.
-      Todo corte entra no e-mail da semana com "corte de reunião com cliente: confirmar autorização". Sem o ok do Yousef, não sai.
-    - Brutos editados: na pasta do tipo (Vídeo com conteúdo, Fala Founder, Exclusivo Yousef, Caixinha, Analisando Financeiro), com a conta indicada na fila.
+    - **Cortes Reuniões** (`1ygwUpBRDXFtlPc48m5b8FhvkHkvYjKjk`): reels de reunião com cliente, com o nome escondido. As duas contas, pela sequência de cortes da seção 3 (antes: só TB, depoimento na terça e jogada ou fala na quinta, até 10/12/2026).
+      Só sai corte com autorização do cliente confirmada na fila; o que estiver pendente entra no e-mail da semana com "corte de reunião com cliente: confirmar autorização".
+    - Brutos editados: na pasta do tipo (Vídeo com conteúdo, Fala Founder, Aula na TV, Exclusivo Yousef, Caixinha, Analisando Financeiro), com a conta indicada na fila.
     - **Brutos** é a entrada dela: não use nada dali. Em Depoimentos Clientes, os arquivos numerados `NN_tipo_...mp4` são cópias da Cortes Reuniões: não use.
     - Como falar com ela e mover para Postados: `python3 ~/video/entregas.py listar | marcar | postado` (ver o comum.md do agente). (antes: pasta Editados, até 09/12/2026)
   - **Não criar pasta nova** sem o Yousef pedir. **Não usar e não mexer em "Criativos TB Finance"** (é do tráfego pago).
