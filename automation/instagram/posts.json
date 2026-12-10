@@ -1074,16 +1074,17 @@
     ]
   },
   {
-    "id": "2026-12-12-yousef-motivacao",
+    "id": "2026-12-12-yousef-corte09-divida-100-320",
     "accounts": [
       "@yousefameroficial"
     ],
     "publishAt": "2026-12-12T12:00:00-03:00",
-    "type": "image",
-    "media": [
-      "marketing/yousef/frases/2026-12-12/jpg/01.jpg"
-    ],
-    "caption": "Ninguém vai organizar a sua vida financeira por você.\n\nNem o banco, nem o governo, nem o aumento que ainda não veio. Comece hoje, mesmo que seja anotando os gastos do mês.\n\nQual o primeiro passo que você vai dar ainda em dezembro? 👇\n\n#motivacao #financaspessoais #mentalidade"
+    "type": "reel",
+    "media": {
+      "drive": "1XRILnUUsAd0Col4Dw0s7GCYCXe8WjhwS"
+    },
+    "cover": "marketing/reels/2026-12-cortes/capas/corte09.jpg",
+    "caption": "Uma dívida de R$ 100 mil pode virar R$ 320 mil. E, na maioria das vezes, a pessoa nem percebe o momento em que isso aconteceu.\n\nO que faz a conta explodir não é o valor que você pegou no início. São os juros rodando todo mês, o mínimo do cartão, o rotativo e o parcelamento em cima de parcelamento. Quando você soma tudo, a dívida já está três vezes maior.\n\nNessa reunião eu explico por que esperar é o pior dos caminhos: quanto mais tempo passa, maior a bola de neve fica.\n\nSe a sua dívida já passou do valor que você pegou emprestado, não espera mais um mês. O primeiro passo é colocar tudo no papel e enxergar o tamanho real.\n\nQual foi a dívida que mais cresceu nas suas mãos? Conta aqui nos comentários 👇\n\n#dividas #juros #cartaodecredito #financaspessoais #tbfinance"
   },
   {
     "id": "2026-12-13-yousef-frase-da-semana",
@@ -1121,6 +1122,19 @@
       "marketing/yousef/frases/2026-12-14/jpg/01.jpg"
     ],
     "caption": "Todo mundo quer o resultado. Poucos aceitam a fase em que ninguém está vendo.\n\nSair das dívidas é assim: meses de disciplina que ninguém aplaude. Até o dia em que você olha o extrato e percebe que virou o jogo.\n\nEm que fase você está agora? 👇\n\n#motivacao #disciplina #financaspessoais"
+  },
+  {
+    "id": "2026-12-14-yousef-corte11-emprestar-mae",
+    "accounts": [
+      "@yousefameroficial"
+    ],
+    "publishAt": "2026-12-14T15:00:00-03:00",
+    "type": "reel",
+    "media": {
+      "drive": "1siKnwhYwOnEXFufkLhOEQqg72Gm5vdvb"
+    },
+    "cover": "marketing/reels/2026-12-cortes/capas/corte11.jpg",
+    "caption": "Emprestar dinheiro para a mãe, para o irmão, para um amigo. Quase todo mundo já passou por isso. O problema é quando esse empréstimo vira um buraco no seu próprio orçamento.\n\nAjudar a família é importante. Mas ajudar quebrando as suas contas não ajuda ninguém: daqui a pouco são duas pessoas no vermelho em vez de uma.\n\nA condição é simples: só empreste o valor que, se não voltar, não vai te colocar em apuros. E deixe combinado o prazo e a forma de devolver, para o dinheiro não virar mágoa depois.\n\nVocê já emprestou para alguém da família? Deu certo ou virou dor de cabeça? Conta aqui embaixo 👇\n\n#financaspessoais #familia #dividas #organizacaofinanceira #tbfinance"
   },
   {
     "id": "2027-01-22-yousef-aula-tv-patrimonio",
