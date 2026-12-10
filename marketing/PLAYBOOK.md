@@ -167,7 +167,7 @@ Não mexer no código do site (`src/`).
   (seção separada "LinkedIn"). Mais de 1 por dia derruba o alcance de cada post.
 - **Operação diferente do Instagram**: temas próprios, não repetir os carrosséis do IG. Rodízio de 3 editorias:
   **Negócios** (caso de empresa contado como história: decisão, erro, virada), **Investimentos** (conceito educativo com conta simples,
-  sem recomendar produto) e **História financeira** (crises, bolhas, planos econômicos, datas da semana). Sempre fechar com a lição
+  sem recomendar produto) e **História financeira** (crises, bolhas, planos econômicos, datas da semana). Terça e sexta: editoria **Opinião** (seção 13, desde 10/12/2026). Sempre fechar com a lição
   para as finanças pessoais e uma pergunta para gerar comentários.
 - Estrutura: 2 primeiras linhas com o fato mais forte, parágrafos curtos, história, "o que eu vejo na TB", pergunta final, fonte.
   Inspiração de formato: Morgan Housel e Nick Maggiulli (história e dados), Codie Sanchez (casos de negócio), Nathalia Arcuri (prático).
@@ -202,3 +202,13 @@ Não mexer no código do site (`src/`).
 - Ritmo: **3 por dia** (11h, 15h, 19h): as 2 melhores notícias do dia do X reescritas para o público do Instagram (até 500 caracteres,
   linguagem de conversa, sem jargão) + 1 post de conversa para gerar respostas ("qual foi a pior dívida que você já fez?").
 - Tipos: `"type": "post"` (`text`) ou `"type": "thread"` (`texts`). Lead: mesma regra 90/10 da seção 11, link com `utm_source=threads`.
+
+## 13. Opinião e debate (X e LinkedIn, desde 10/12/2026)
+Pedido do Yousef: gerar debate de nível em finanças e investimentos, com opinião política de **centro-direita**. Vale para o perfil pessoal dele no X e no LinkedIn (nunca nas contas da TB no Instagram).
+- **Linha:** responsabilidade fiscal (gasto controlado, dívida pública sob controle), Banco Central independente, imposto menor e mais simples, regra estável (segurança jurídica, não mudar a regra no meio do jogo), livre mercado e concorrência, empreendedor e quem investe como parte da solução.
+- **Só assunto de economia:** juros, inflação, gasto público, imposto, reforma tributária, câmbio, bolsa, investimentos, crédito e dívida. Nunca costumes, religião, segurança, STF, eleição, candidato ou pedido de voto.
+- **Ideia, não pessoa:** critica a medida, nunca quem a defende. Sem xingamento, rótulo ("petista", "bolsominion", "esquerdalha"), ironia ofensiva ou palavrão. Pode discordar firme e com dado.
+- **Fato conferido:** todo número com fonte checada no dia. Não sabe se é verdade: não usa. Nunca recomendar ativo específico.
+- **Formato:** uma posição clara na primeira frase, um argumento ou dado, fecha com pergunta que puxe resposta ("Qual seria a alternativa sem aumentar imposto?"). Sem link, sem CTA e sem falar da TB.
+- **Comentários em posts de outras pessoas:** a tarefa `comentarios` (11h) propõe 3 no X e 2 no LinkedIn; o Yousef aprova pelo WhatsApp ("comentar 1 3") e o `comentarios.py` do servidor põe na fila (X: `"replyTo"`; LinkedIn: `"type": "comment"`, `"target"`). Nunca pôr comentário na fila sem o ok dele.
+- **Opinião no próprio perfil:** no X, uma opinião por dia às 13h citando o post de notícia mais debatido (`"quoteId"`, sem link). No LinkedIn, a editoria **Opinião** entra 2 vezes por semana (terça e sexta) no rodízio da seção 9.
