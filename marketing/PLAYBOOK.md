@@ -54,11 +54,12 @@ Não mexer no código do site (`src/`).
   | Ter | Vídeo de conteúdo do Yousef (já gravado) |
   | Qua | **Carrossel estilo thread do X** explicando algo de verdade (nada raso): "como os bancos analisam seu crédito", "como evoluir na carreira", "Bitcoin acabou? te explico", "como juntar R$ X mil em 2027" |
   | Qui | Vídeo de conteúdo do Yousef (já gravado) |
-  | Sex | Vídeo do Yousef analisando um caso financeiro (enquanto não gravar: outro carrossel estilo thread) |
+  | Sex | Reel do Yousef estilo lousa/TV: resolve uma dívida comum passo a passo, mês a mês, até zerar (CTA de agendar). Já há vários gravados. Enquanto faltar: carrossel de caso real em números, sem nome do cliente, com CTA de agendar |
   | Sáb | Corte de reunião com cliente (escolher 1 da pasta Cortes Reuniões; só sai com autorização do cliente confirmada, ver seção 4). Enquanto não houver corte autorizado: vídeo motivacional |
   | Dom | Frase da semana (imagem única) |
 
   - CTA de palavra-chave só na **terça e na sexta**. Nos outros dias, pergunta aberta para puxar comentário.
+  - **Extra eventual às 19h:** quando o Yousef gravar, o vídeo dele analisando um caso financeiro sai às 19h como post a mais, sem substituir o das 12h. Só nos dias em que houver.
   - Thread: gerar com `marketing/gerador/gerar_thread.py spec.json pasta` (spec em `marketing/gerador/specs/thread-*.json`),
     renderizar em 1080x1350 e salvar em `marketing/yousef/threads/<data>-<tema>/jpg`. Até ~9 slides, texto conferido e sem recomendar ativo.
   - Frase da semana: `marketing/yousef/frases/<data>/`, frase original do Yousef.
