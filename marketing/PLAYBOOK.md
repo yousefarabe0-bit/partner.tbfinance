@@ -66,7 +66,7 @@ Não mexer no código do site (`src/`).
 - **Sequência dos cortes de reunião (decidido em 10/12/2026):** os cortes da pasta Cortes Reuniões são numerados (`NN_tipo_...mp4`). Todos os 55 primeiros têm autorização do cliente confirmada.
   - **@yousefameroficial (sábado 12h e segunda 15h): do 01 para cima.** **@tbfinance_ (terça 12h): do 55 para baixo.**
   - Quando as duas sequências se encontrarem, nenhuma repete o que a outra já postou: as duas passam para os cortes novos (56 em diante), na ordem em que a Feiticeira entregar, alternando entre as contas.
-  - **Pule os recusados:** a auditoria de 10/12/2026 achou nome do cliente na tela em 36 dos 55; eles estão `recusado` na fila da Feiticeira e ficam fora da sequência. Desde 10/12 a leva de cortes lê a tela (OCR) antes de subir e não sobe corte com nome à vista.
+  - Todos os 55 cortes estão liberados: os clientes assinaram autorização de imagem (decisão do Yousef em 10/12/2026). Não reeditar, postar como estão. (antes: 36 recusados por nome na tela, de 10/12 a 10/12/2026)
   - Controle em `marketing/cortes/sequencia.json` (`{"yousef": proximo, "tb": proximo, "postados": {"NN": "conta"}}`). Corte com `autorizacao_cliente` diferente de `confirmada` não sai e entra no e-mail da semana para o Yousef confirmar.
   - Thread: gerar com `marketing/gerador/gerar_thread.py spec.json pasta` (spec em `marketing/gerador/specs/thread-*.json`),
     renderizar em 1080x1350 e salvar em `marketing/yousef/threads/<data>-<tema>/jpg`. Até ~9 slides, texto conferido e sem recomendar ativo.
@@ -123,7 +123,7 @@ Não mexer no código do site (`src/`).
   - Cada uma tem **"Postados"** dentro. O robô registra o que saiu em `published.json` e avisa no resumo o que mover
     (a equipe move à mão: o conector não move os vídeos antigos).
   - **Vídeos da Feiticeira Escarlate** (agente de vídeo, desde 09/12/2026) têm prioridade sobre os antigos. Ela entrega cada vídeo na pasta do tipo dele e registra na fila `~/video/entregas.json` do servidor.
-    - **Cortes Reuniões** (`1ygwUpBRDXFtlPc48m5b8FhvkHkvYjKjk`): reels de reunião com cliente, com o nome escondido. As duas contas, pela sequência de cortes da seção 3 (antes: só TB, depoimento na terça e jogada ou fala na quinta, até 10/12/2026).
+    - **Cortes Reuniões** (`1ygwUpBRDXFtlPc48m5b8FhvkHkvYjKjk`): reels de reunião com cliente. As duas contas, pela sequência de cortes da seção 3 (antes: só TB, depoimento na terça e jogada ou fala na quinta, até 10/12/2026).
       Só sai corte com autorização do cliente confirmada na fila; o que estiver pendente entra no e-mail da semana com "corte de reunião com cliente: confirmar autorização".
     - Brutos editados: na pasta do tipo (Vídeo com conteúdo, Fala Founder, Aula na TV, Exclusivo Yousef, Caixinha, Analisando Financeiro), com a conta indicada na fila.
     - **Brutos** é a entrada dela: não use nada dali. Em Depoimentos Clientes, os arquivos numerados `NN_tipo_...mp4` são cópias da Cortes Reuniões: não use.
