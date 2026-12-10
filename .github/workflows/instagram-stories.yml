@@ -1,12 +1,13 @@
 name: instagram-stories
 # Pega os stories do @yousefameroficial enquanto estão no ar (24 h) para a pasta Caixinha de perguntas.
-# Sai cifrado como artefato de 2 dias; o servidor do brain baixa, decifra e sobe para o Drive. 2026-12-10.
+# Sai cifrado (chave pública do servidor) no ramo stories-cifrados, refeito a cada rodada só com os stories no ar;
+# o servidor do brain busca esse ramo, decifra e sobe para o Drive. 2026-12-10.
 on:
   schedule:
     - cron: '17 */3 * * *'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   stories:
@@ -22,9 +23,11 @@ jobs:
           IG_PESSOAL_USER_ID: ${{ secrets.IG_PESSOAL_USER_ID }}
           STORIES_OUT: ${{ runner.temp }}/stories-out
         run: node automation/instagram/stories.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: stories
-          path: ${{ runner.temp }}/stories-out
-          retention-days: 2
-          if-no-files-found: ignore
+      - name: Publica os cifrados no ramo stories-cifrados
+        run: |
+          cd "$RUNNER_TEMP/stories-out"
+          git init -q -b stories-cifrados
+          git config user.name "stories-bot"; git config user.email "stories-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "stories cifrados $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stories-cifrados
