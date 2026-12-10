@@ -66,6 +66,7 @@ Não mexer no código do site (`src/`).
 - **Sequência dos cortes de reunião (decidido em 10/12/2026):** os cortes da pasta Cortes Reuniões são numerados (`NN_tipo_...mp4`). Todos os 55 primeiros têm autorização do cliente confirmada.
   - **@yousefameroficial (sábado 12h e segunda 15h): do 01 para cima.** **@tbfinance_ (terça 12h): do 55 para baixo.**
   - Quando as duas sequências se encontrarem, nenhuma repete o que a outra já postou: as duas passam para os cortes novos (56 em diante), na ordem em que a Feiticeira entregar, alternando entre as contas.
+  - **Pule os recusados:** a auditoria de 10/12/2026 achou nome do cliente na tela em 36 dos 55; eles estão `recusado` na fila da Feiticeira e ficam fora da sequência. Desde 10/12 a leva de cortes lê a tela (OCR) antes de subir e não sobe corte com nome à vista.
   - Controle em `marketing/cortes/sequencia.json` (`{"yousef": proximo, "tb": proximo, "postados": {"NN": "conta"}}`). Corte com `autorizacao_cliente` diferente de `confirmada` não sai e entra no e-mail da semana para o Yousef confirmar.
   - Thread: gerar com `marketing/gerador/gerar_thread.py spec.json pasta` (spec em `marketing/gerador/specs/thread-*.json`),
     renderizar em 1080x1350 e salvar em `marketing/yousef/threads/<data>-<tema>/jpg`. Até ~9 slides, texto conferido e sem recomendar ativo.
