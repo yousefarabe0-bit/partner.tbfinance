@@ -58,6 +58,7 @@ Não mexer no código do site (`src/`).
   | Sáb | Corte de reunião com cliente (sequência de cortes abaixo) |
   | Seg 15h | **Segundo corte de reunião da semana** (sequência abaixo), além do motivacional das 12h (decidido em 10/12/2026) |
   | Dom | Frase da semana (imagem única) |
+  | Qua, Sex e Dom 15h30 | **Caixinha de perguntas**: segundo vídeo do dia, o Yousef respondendo caixinha nos stories (decidido em 10/12/2026). Os stories são puxados sozinhos a cada 3 h (workflow instagram-stories + servidor), a Feiticeira edita e entrega na pasta Caixinha de perguntas; o Homem-Aranha agenda do mais antigo para o mais novo, um por horário. Sem estoque, o horário fica vazio. |
 
   - CTA de palavra-chave só na **terça e na sexta**. Nos outros dias, pergunta aberta para puxar comentário.
   - **19h é do Yousef:** o extra das 19h ele publica sozinho, quando quiser. O agente não agenda nada às 19h no @yousefameroficial (decidido em 10/12/2026; antes: o agente agendava o extra das 19h).
