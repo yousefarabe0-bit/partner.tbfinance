@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Publica no perfil pessoal do LinkedIn os posts vencidos de automation/linkedin/posts.json.
 // Tipos: "text" (só texto) e "document" (carrossel em PDF). API oficial (Posts + Documents).
+// Tipo "comment" (2026-12-10): comentário do Yousef no post de outra pessoa, só depois do ok dele no WhatsApp.
+//   "target": "urn:li:activity:<id>" (ou ugcPost/share), "text" até 1250 caracteres. API socialActions/comments.
 // Env: LINKEDIN_TOKEN (escopo w_member_social + openid profile), LINKEDIN_VERSION (YYYYMM), LI_DRY_RUN.
 // Não imprime o token.
 import { readFile, writeFile } from 'node:fs/promises'
@@ -29,7 +31,8 @@ for (const p of posts) {
   if (!p.id || ids.has(p.id)) throw new Error(`id repetido ou vazio: ${p.id}`)
   ids.add(p.id)
   if (isNaN(new Date(p.publishAt))) throw new Error(`${p.id}: publishAt inválido`)
-  if (!['text', 'document'].includes(p.type)) throw new Error(`${p.id}: type deve ser text ou document`)
+  if (!['text', 'document', 'comment'].includes(p.type)) throw new Error(`${p.id}: type deve ser text, document ou comment`)
+  if (p.type === 'comment' && (!/^urn:li:(activity|ugcPost|share):\d+$/.test(p.target || '') || !p.text || p.text.length > 1250)) throw new Error(`${p.id}: comment precisa de target urn:li:activity:<id> e texto até 1250 caracteres`)
   if (!p.text || p.text.length > 3000) throw new Error(`${p.id}: texto vazio ou com mais de 3000 caracteres`)
   if (p.firstComment && p.firstComment.length > 1250) throw new Error(`${p.id}: firstComment muito longo`)
   if (p.type === 'document' && (!p.document || !p.title)) throw new Error(`${p.id}: document e title são obrigatórios`)
@@ -74,6 +77,14 @@ if (!DRY) author = `urn:li:person:${(await api('GET', '/v2/userinfo')).data.sub}
 let failed = 0
 for (const p of due) {
   try {
+    if (p.type === 'comment') {
+      if (DRY) { log(`[dry-run] ${p.id}: comentaria em ${p.target}`); continue }
+      const { res } = await api('POST', `/rest/socialActions/${encodeURIComponent(p.target)}/comments`, { actor: author, object: p.target, message: { text: p.text } })
+      state[p.id] = { postUrn: res.headers.get('x-restli-id') || 'ok', target: p.target, url: `https://www.linkedin.com/feed/update/${p.target}/`, publishedAt: new Date().toISOString() }
+      log(`✅ ${p.id}: comentário em ${p.target} (API ${VERSION})`)
+      await writeFile(STATE, JSON.stringify(state, null, 2) + '\n')
+      continue
+    }
     const body = {
       author,
       commentary: escape(p.text),
