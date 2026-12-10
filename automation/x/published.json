@@ -735,23 +735,30 @@
     "publishedAt": "2026-12-10T18:02:05.199Z"
   },
   "2026-12-10-x-opiniao": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 403 {\"detail\":\"You can only reply to or quote posts where you are mentioned or are the author.\",\"status\":403,\"title\":\"Authorization Error\",\"type\":\"https://api.x.com/2/problems/not-authorized-for-resource\"}",
-    "lastAttemptAt": "2026-12-10T20:45:45.700Z"
+    "lastAttemptAt": "2026-12-10T22:02:07.294Z"
   },
   "coment-x-2130784125871128605": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 403 {\"detail\":\"You can only reply to or quote posts where you are mentioned or are the author.\",\"status\":403,\"title\":\"Authorization Error\",\"type\":\"https://api.x.com/2/problems/not-authorized-for-resource\"}",
-    "lastAttemptAt": "2026-12-10T20:45:45.801Z"
+    "lastAttemptAt": "2026-12-10T22:02:07.393Z"
   },
   "coment-x-2130811021912674410": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 403 {\"detail\":\"You can only reply to or quote posts where you are mentioned or are the author.\",\"status\":403,\"title\":\"Authorization Error\",\"type\":\"https://api.x.com/2/problems/not-authorized-for-resource\"}",
-    "lastAttemptAt": "2026-12-10T20:45:45.905Z"
+    "lastAttemptAt": "2026-12-10T22:02:07.486Z"
   },
   "coment-x-2130795825978867820": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 403 {\"detail\":\"You can only reply to or quote posts where you are mentioned or are the author.\",\"status\":403,\"title\":\"Authorization Error\",\"type\":\"https://api.x.com/2/problems/not-authorized-for-resource\"}",
-    "lastAttemptAt": "2026-12-10T20:45:46.011Z"
+    "lastAttemptAt": "2026-12-10T22:02:07.607Z"
+  },
+  "2026-12-10-x-noticia-4": {
+    "ids": [
+      "2131147472944656619"
+    ],
+    "url": "https://x.com/i/status/2131147472944656619",
+    "publishedAt": "2026-12-10T22:02:07.170Z"
   }
 }
