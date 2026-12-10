@@ -1,0 +1,30 @@
+name: instagram-stories
+# Pega os stories do @yousefameroficial enquanto estão no ar (24 h) para a pasta Caixinha de perguntas.
+# Sai cifrado como artefato de 2 dias; o servidor do brain baixa, decifra e sobe para o Drive. 2026-12-10.
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Baixa e cifra os stories
+        env:
+          IG_PESSOAL_TOKEN: ${{ secrets.IG_PESSOAL_TOKEN }}
+          IG_PESSOAL_USER_ID: ${{ secrets.IG_PESSOAL_USER_ID }}
+          STORIES_OUT: ${{ runner.temp }}/stories-out
+        run: node automation/instagram/stories.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stories
+          path: ${{ runner.temp }}/stories-out
+          retention-days: 2
+          if-no-files-found: ignore
