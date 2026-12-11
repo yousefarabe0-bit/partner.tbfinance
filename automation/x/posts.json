@@ -797,5 +797,11 @@
     "publishAt": "2026-12-11T19:00:00-03:00",
     "type": "post",
     "text": "Wall Street teve um dia ruim ontem: o Dow Jones caiu 1.587 pontos, o S&P 500 perdeu 2,9% e o Nasdaq, 3%. Pesaram inflação firme, Fed duro e dúvida sobre o dinheiro da inteligência artificial.\n\nQuando o mercado treme, quem está sem reserva e cheio de parcela sente primeiro."
+  },
+  {
+    "id": "2026-12-11-x-opiniao",
+    "publishAt": "2026-12-11T13:00:00-03:00",
+    "type": "post",
+    "text": "O Banco Central acertou ao segurar a Selic em 13,75%. A projeção dele para a inflação subiu para 3,6%, acima da meta de 3%. Cortar agora seria adiar o problema. Juro só cai de vez quando o governo para de gastar mais do que arrecada. Quem vai cobrar o ajuste do gasto?"
   }
 ]
