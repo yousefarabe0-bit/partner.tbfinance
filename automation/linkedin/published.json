@@ -90,5 +90,11 @@
     "postUrn": "urn:li:share:7537124572995940352",
     "url": "https://www.linkedin.com/feed/update/urn:li:share:7537124572995940352/",
     "publishedAt": "2026-12-11T12:02:11.473Z"
+  },
+  "2026-12-12-li-amortizar-prazo-ou-parcela": {
+    "postUrn": "urn:li:share:7537487043535216640",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7537487043535216640/",
+    "publishedAt": "2026-12-12T12:02:31.210Z",
+    "firstCommentError": "POST /rest/socialActions/urn%3Ali%3Ashare%3A7537487043535216640/comments: HTTP 403 {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261101\"}"
   }
 }
