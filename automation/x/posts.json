@@ -827,5 +827,11 @@
     "publishAt": "2026-12-12T19:00:00-03:00",
     "type": "post",
     "text": "Depois do pior dia do ano, o Nasdaq subiu 1,09% ontem, puxado pelos fabricantes de chips. Mesmo assim, o S&P 500 perdeu mais de 3% na semana.\n\nMercado sobe e cai. Quem tem reserva e pouca parcela atravessa as duas coisas sem perder o sono."
+  },
+  {
+    "id": "2026-12-12-x-opiniao",
+    "publishAt": "2026-12-12T13:00:00-03:00",
+    "type": "post",
+    "text": "Tem quem aposte que um PIB fraco vai fazer o Banco Central acelerar os cortes da Selic em 2027. Cuidado: o Copom projeta inflação de 3,6% em 2028, acima da meta de 3%. Cortar rápido sem a conta pública em ordem troca recessão hoje por inflação amanhã. O ajuste basta?"
   }
 ]
