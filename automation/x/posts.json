@@ -803,5 +803,29 @@
     "publishAt": "2026-12-11T13:00:00-03:00",
     "type": "post",
     "text": "O Banco Central acertou ao segurar a Selic em 13,75%. A projeção dele para a inflação subiu para 3,6%, acima da meta de 3%. Cortar agora seria adiar o problema. Juro só cai de vez quando o governo para de gastar mais do que arrecada. Quem vai cobrar o ajuste do gasto?"
+  },
+  {
+    "id": "2026-12-12-x-noticia-1",
+    "publishAt": "2026-12-12T10:00:00-03:00",
+    "type": "post",
+    "text": "A inflação acelerou para 0,36% em novembro e chegou a 4,82% em 12 meses, acima do teto da meta, de 4,5% (IBGE). O tomate subiu 43% no mês.\n\nQuando a comida sobe, o primeiro reflexo é passar o mercado no cartão. É assim que a fatura vira bola de neve."
+  },
+  {
+    "id": "2026-12-12-x-noticia-2",
+    "publishAt": "2026-12-12T12:00:00-03:00",
+    "type": "post",
+    "text": "O petróleo Brent caiu 6% ontem e fechou a US$ 84,77, o menor nível desde agosto, com sinais de alívio na guerra do Irã.\n\nPetróleo mais barato ajuda a segurar inflação e juro lá na frente. Mas não espere a bomba baixar pra organizar seu orçamento."
+  },
+  {
+    "id": "2026-12-12-x-noticia-3",
+    "publishAt": "2026-12-12T15:00:00-03:00",
+    "type": "post",
+    "text": "O Ibovespa caiu 0,24% ontem, a 165 mil pontos, e fechou a semana com perda de 3%. O dólar recuou para perto de R$ 5,75.\n\nSemana ruim na bolsa assusta quem investe. Pra quem paga juro de rotativo do cartão, o prejuízo é certo todo mês."
+  },
+  {
+    "id": "2026-12-12-x-noticia-4",
+    "publishAt": "2026-12-12T19:00:00-03:00",
+    "type": "post",
+    "text": "Depois do pior dia do ano, o Nasdaq subiu 1,09% ontem, puxado pelos fabricantes de chips. Mesmo assim, o S&P 500 perdeu mais de 3% na semana.\n\nMercado sobe e cai. Quem tem reserva e pouca parcela atravessa as duas coisas sem perder o sono."
   }
 ]
