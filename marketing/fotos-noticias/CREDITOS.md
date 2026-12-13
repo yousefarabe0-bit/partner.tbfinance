@@ -37,3 +37,4 @@
 | hq-latam.jpg | Boeing 787 da LATAM | Ad Meskens | CC BY-SA 4.0 | Frankfurt Latam Boeing 787 CC-BGM |
 | hq-fed.jpg | Federal Reserve, Washington | AgnosticPreachersKid | CC BY-SA 3.0 | Marriner S. Eccles Federal Reserve Board Building |
 | hq-plataforma.jpg | Plataforma de petróleo | FrogsLegs71 | CC BY-SA 3.0 | Risers going below a offshore oil platform |
+| hq-natal-sp.jpg | Decoração de Natal em shopping de São Paulo | Wilfredo Rodríguez (Wilfredor) | CC0 | File:Christmas decorations and a Sephora store in a shopping-mall atrium, São Paulo.jpg |
