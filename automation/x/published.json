@@ -974,5 +974,13 @@
     "url": "https://x.com/i/status/2132597432248664087",
     "publishedAt": "2026-12-14T22:03:44.514Z",
     "image": "ok"
+  },
+  "2026-12-14-x-noticia-9": {
+    "ids": [
+      "2132619859611484353"
+    ],
+    "url": "https://x.com/i/status/2132619859611484353",
+    "publishedAt": "2026-12-14T23:32:51.605Z",
+    "image": "ok"
   }
 }
