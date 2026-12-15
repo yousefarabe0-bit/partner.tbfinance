@@ -982,5 +982,13 @@
     "url": "https://x.com/i/status/2132619859611484353",
     "publishedAt": "2026-12-14T23:32:51.605Z",
     "image": "ok"
+  },
+  "2026-12-14-x-noticia-10": {
+    "ids": [
+      "2132754233707634791"
+    ],
+    "url": "https://x.com/i/status/2132754233707634791",
+    "publishedAt": "2026-12-15T08:26:48.844Z",
+    "image": "ok"
   }
 }
