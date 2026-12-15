@@ -1019,5 +1019,40 @@
     "type": "post",
     "text": "ALERTA: ETHER FICA ABAIXO DE US$ 1.500 E PERDE 42% EM TRÊS MESES\n\nA segunda maior criptomoeda valia cerca de US$ 1.460 na segunda (14/12), queda de 41,8% em três meses (Fortune, TipRanks).\n\nCripto pode ter lugar na carteira. Reserva de emergência e dinheiro da dívida, não.",
     "image": "automation/x/imagens/2026-12-14-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-15-x-noticia-1",
+    "publishAt": "2026-12-15T08:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: FUNDOS DE BITCOIN NOS EUA PERDEM US$ 289 MILHÕES EM UM DIA\n\nFoi a saída líquida dos ETFs de bitcoin na segunda (14/12), com US$ 153,9 milhões só no da BlackRock (TokenPost).\n\nQuando o grande sai, quem entrou no impulso sente primeiro.",
+    "image": "automation/x/imagens/2026-12-15-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-15-x-noticia-2",
+    "publishAt": "2026-12-15T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: IBOVESPA TEM O MENOR FECHAMENTO DESDE JANEIRO\n\nA bolsa caiu 0,98% na segunda (14/12), aos 163.550 pontos, e perde 8,3% em dezembro. O dólar fechou a R$ 5,77 (Agência Brasil).\n\nDólar alto chega no mercado e na fatura. Dezembro pede conta feita antes de parcelar.",
+    "image": "automation/x/imagens/2026-12-15-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-15-x-noticia-3",
+    "publishAt": "2026-12-15T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: S&P 500 CAI 1,2% E FICA MAIS DE 10% ABAIXO DO RECORDE\n\nNa segunda (14/12), o Dow Jones perdeu 494 pontos. Bancos pesaram, com medo de juro alto freando a economia (AP).\n\nJuro alto lá fora encarece o crédito aqui também. Não é hora de dívida nova.",
+    "image": "automation/x/imagens/2026-12-15-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-15-x-noticia-4",
+    "publishAt": "2026-12-15T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: MERCADO JÁ VÊ INFLAÇÃO DE 5,2% EM 2026, ACIMA DO TETO DA META\n\nO Boletim Focus do Banco Central subiu a projeção de 5,18% para 5,2% na segunda (14/12). O teto é 4,5% (Agência Brasil).\n\nSeu salário precisa subir isso só para empatar. Dívida no rotativo cresce muito mais.",
+    "image": "automation/x/imagens/2026-12-15-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-15-x-noticia-5",
+    "publishAt": "2026-12-15T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: ORÇAMENTO DE 2027 PREVÊ R$ 15,1 BILHÕES A MAIS EM IMPOSTO\n\nA comissão do Congresso aprovou na segunda (14/12) a conta: taxa sobre big techs, CSLL maior dos bancos e Imposto de Renda em LCI e LCA (Agência Brasil).\n\nImposto em banco chega no juro do cliente.",
+    "image": "automation/x/imagens/2026-12-15-x-noticia-5.jpg"
   }
 ]
