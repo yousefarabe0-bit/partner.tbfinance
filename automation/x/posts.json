@@ -1136,5 +1136,40 @@
     "publishAt": "2026-12-16T13:00:00-03:00",
     "type": "post",
     "text": "A ata do Copom desta semana foi direta: juro alto por mais tempo, porque a expectativa de inflação se soltou da meta de 3%. Expectativa é confiança, e confiança vem de regra estável e Banco Central independente. O que traria essa confiança de volta?"
+  },
+  {
+    "id": "2026-12-16-x-noticia-6",
+    "publishAt": "2026-12-16T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: VENDAS NO VAREJO DOS EUA FICAM PARADAS EM NOVEMBRO\n\nVeio igual à previsão. Com gasolina mais barata, os postos venderam 5,3% menos; sem carros e postos, alta de 0,7% (Reuters, Bloomberg).\n\nConsumo firme segura o juro alto lá fora, e isso pesa no dólar aqui.",
+    "image": "automation/x/imagens/2026-12-16-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-16-x-noticia-7",
+    "publishAt": "2026-12-16T16:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: SENADO APROVA NOVO MARCO DOS PAGAMENTOS E TEXTO VAI À SANÇÃO\n\nO PL 2926/2023, aprovado na terça (15/12), define o papel do Banco Central e dá mais segurança às transações, mesmo em falência (TV Senado).\n\nRegra clara protege quem deixa o salário em conta digital.",
+    "image": "automation/x/imagens/2026-12-16-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-16-x-noticia-8",
+    "publishAt": "2026-12-16T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ÍNDICE DE MEDO DAS CRIPTOMOEDAS CAI A 6, DE 0 A 100\n\nÉ \"medo extremo\" (Alternative.me). O bitcoin valia US$ 43.956 hoje cedo, 2,9% abaixo de ontem e 32% abaixo de um mês atrás (Fortune).\n\nNo pânico, quem investiu sem reserva vende no pior momento.",
+    "image": "automation/x/imagens/2026-12-16-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-16-x-noticia-9",
+    "publishAt": "2026-12-16T19:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: TESOURO RENDA+ 2065 PERDE 2,5% EM UM DIA\n\nA taxa subiu de IPCA + 7,16% para IPCA + 7,22% nesta quarta (16/12). R$ 10 mil aplicados na terça virariam R$ 9.753,45 na venda hoje (InvestNews).\n\nTítulo longo não é reserva: a perda só vira real se precisar vender antes.",
+    "image": "automation/x/imagens/2026-12-16-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-16-x-noticia-10",
+    "publishAt": "2026-12-16T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: DAS DO SIMPLES NACIONAL VENCE NA SEGUNDA, DIA 21\n\nO imposto de novembro e o PGDAS-D vencem em 21/12, já que o dia 20 cai num domingo (agenda tributária da Receita).\n\nAtraso custa multa e juros. Separe o imposto antes de gastar o caixa de fim de ano.",
+    "image": "automation/x/imagens/2026-12-16-x-noticia-10.jpg"
   }
 ]
