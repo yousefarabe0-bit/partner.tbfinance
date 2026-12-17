@@ -1212,5 +1212,40 @@
     "publishAt": "2026-12-17T13:00:00-03:00",
     "type": "post",
     "text": "Imposto maior sobre banco não sai do lucro do banco, sai do juro de quem toma crédito. A lei sancionada ontem sobe a CSLL dos bancos de 20% para 25% e cobra 5% de IR de LCI e LCA novas. É ajuste fiscal pela receita de novo. Quando chega a vez do corte de gasto?"
+  },
+  {
+    "id": "2026-12-17-x-noticia-6",
+    "publishAt": "2026-12-17T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BANCO CENTRAL CORTA PELA METADE A PREVISÃO DO PIB DE 2027\n\nA projeção caiu de 1,4% para 0,7%, com crédito mais apertado. A de 2026 foi de 1,8% para 1,7% (Relatório de Política Monetária, via Reuters).\n\nEconomia mais fraca pede reserva maior e dívida menor.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-7",
+    "publishAt": "2026-12-17T16:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: PEDIDOS DE SEGURO-DESEMPREGO NOS EUA CAEM AO MENOR NÍVEL DESDE OS ANOS 1960\n\nForam 181 mil na semana, abaixo dos 194 mil previstos. Ataques hackers a sistemas estaduais podem ter distorcido o dado (Bloomberg).\n\nEmprego firme lá sustenta juro alto e pesa no dólar aqui.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-8",
+    "publishAt": "2026-12-17T18:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: BITCOIN SOBE 5,7% EM 24 HORAS E VOLTA A US$ 45 MIL\n\nEstava a US$ 45.398 no início da tarde. O índice de medo segue em 5, de 0 a 100 (Exame). Em um ano, a queda passa de 47% (Fortune).\n\nUm dia verde não apaga o ano. Cripto, só com dinheiro que pode esperar.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-9",
+    "publishAt": "2026-12-17T19:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: DONA DA FIAT E DA JEEP PERDE 71% NA BOLSA EM 2026 E VALE MENOS QUE A RENAULT\n\nA Stellantis vale 8,138 bilhões de euros, com venda fraca e fábricas paradas nos EUA, Canadá e México (Bloomberg).\n\nMarca famosa não garante investimento seguro. Diversificar protege.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-10",
+    "publishAt": "2026-12-17T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: 2ª PARCELA DO 13º TEM QUE CAIR NA CONTA ATÉ AMANHÃ, SEXTA (18/12)\n\nO prazo legal é domingo, dia 20. Sem expediente bancário, o Ministério do Trabalho orienta antecipar. Atraso pode dar multa (Exame).\n\nRecebeu? Separe antes o que vence em janeiro, como IPVA e IPTU.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-10.jpg"
   }
 ]
