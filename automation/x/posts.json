@@ -1171,5 +1171,40 @@
     "type": "post",
     "text": "ATENÇÃO: DAS DO SIMPLES NACIONAL VENCE NA SEGUNDA, DIA 21\n\nO imposto de novembro e o PGDAS-D vencem em 21/12, já que o dia 20 cai num domingo (agenda tributária da Receita).\n\nAtraso custa multa e juros. Separe o imposto antes de gastar o caixa de fim de ano.",
     "image": "automation/x/imagens/2026-12-16-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-1",
+    "publishAt": "2026-12-17T08:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: FUNDOS DE BITCOIN NOS EUA PERDEM MAIS DE US$ 1 BILHÃO EM 5 DIAS\n\nSó na quarta (16/12) saíram US$ 281,6 milhões dos ETFs. É a 5ª sessão seguida de saques (Farside).\n\nQuando o dinheiro grande sai, quem entrou pelo barulho sente mais. Arrisque só o que aguenta perder.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-2",
+    "publishAt": "2026-12-17T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: AÇÕES DE CHIPS DISPARAM 6% E PUXAM WALL STREET\n\nO índice de chips subiu 5,99% na quarta (16/12), o S&P 500 1,17% e a Nasdaq 1,48%. A Micron ganhou 7,87% com acordo de US$ 8,5 bi com a Apple (Exame).\n\nUm dia de alta não apaga semanas de queda.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-3",
+    "publishAt": "2026-12-17T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: IBOVESPA SOBE 0,70% E INTERROMPE 4 QUEDAS SEGUIDAS\n\nA bolsa fechou a quarta (16/12) aos 163.610 pontos, com bancos em alta. O dólar terminou a R$ 5,776 (Exame).\n\nUm dia bom não muda a tendência. Quem investe todo mês não precisa acertar o fundo.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-4",
+    "publishAt": "2026-12-17T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: CONGRESSO VOTA HOJE, AO MEIO-DIA, O ORÇAMENTO DE 2027\n\nA sessão conjunta analisa a LDO e o Orçamento, que deve incluir o pacote de ajuste fiscal do governo (Exame).\n\nAjuste de verdade é cortar gasto, não só arrecadar mais. A conta chega em quem paga imposto.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-17-x-noticia-5",
+    "publishAt": "2026-12-17T12:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: PETRÓLEO SOBE 3,6% UM DIA DEPOIS DE CAIR AO MENOR NÍVEL DESDE AGOSTO\n\nO Brent fechou a quarta (16/12) a US$ 86,18, com queda inesperada dos estoques nos EUA e tensão no Oriente Médio (Exame).\n\nO barril sobe e desce rápido. O preço no posto demora a cair.",
+    "image": "automation/x/imagens/2026-12-17-x-noticia-5.jpg"
   }
 ]
