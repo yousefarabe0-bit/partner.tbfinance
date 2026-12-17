@@ -116,5 +116,11 @@
     "postUrn": "urn:li:share:7538936525464707073",
     "url": "https://www.linkedin.com/feed/update/urn:li:share:7538936525464707073/",
     "publishedAt": "2026-12-16T12:02:14.608Z"
+  },
+  "2026-12-17-li-juro-real": {
+    "postUrn": "urn:li:share:7539298839724335104",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7539298839724335104/",
+    "publishedAt": "2026-12-17T12:01:57.077Z",
+    "firstCommentError": "POST /rest/socialActions/urn%3Ali%3Ashare%3A7539298839724335104/comments: HTTP 403 {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261101\"}"
   }
 }
