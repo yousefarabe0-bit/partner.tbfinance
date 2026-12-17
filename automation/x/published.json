@@ -1208,5 +1208,13 @@
     "url": "https://x.com/i/status/2133533172386414791",
     "publishedAt": "2026-12-17T12:02:02.307Z",
     "image": "ok"
+  },
+  "2026-12-17-x-noticia-2": {
+    "ids": [
+      "2133548259322831259"
+    ],
+    "url": "https://x.com/i/status/2133548259322831259",
+    "publishedAt": "2026-12-17T13:01:59.349Z",
+    "image": "ok"
   }
 }
