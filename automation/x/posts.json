@@ -1206,5 +1206,11 @@
     "type": "post",
     "text": "ALERTA: PETRÓLEO SOBE 3,6% UM DIA DEPOIS DE CAIR AO MENOR NÍVEL DESDE AGOSTO\n\nO Brent fechou a quarta (16/12) a US$ 86,18, com queda inesperada dos estoques nos EUA e tensão no Oriente Médio (Exame).\n\nO barril sobe e desce rápido. O preço no posto demora a cair.",
     "image": "automation/x/imagens/2026-12-17-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-17-x-opiniao",
+    "publishAt": "2026-12-17T13:00:00-03:00",
+    "type": "post",
+    "text": "Imposto maior sobre banco não sai do lucro do banco, sai do juro de quem toma crédito. A lei sancionada ontem sobe a CSLL dos bancos de 20% para 25% e cobra 5% de IR de LCI e LCA novas. É ajuste fiscal pela receita de novo. Quando chega a vez do corte de gasto?"
   }
 ]
