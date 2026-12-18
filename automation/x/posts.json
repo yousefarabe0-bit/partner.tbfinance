@@ -1282,5 +1282,11 @@
     "type": "post",
     "text": "ALERTA: ETHEREUM SOBE 12% EM 24 HORAS E RETOMA O 2º LUGAR ENTRE AS CRIPTOS\n\nNa quinta (17/12), passou a valer US$ 179,4 bi, contra US$ 171,5 bi do USDT. O bitcoin subiu 6,9% (CoinMarketCap).\n\nO que sobe 12% em um dia também cai 12%. Cripto só com dinheiro que pode esperar.",
     "image": "automation/x/imagens/2026-12-18-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-18-x-opiniao",
+    "publishAt": "2026-12-18T13:00:00-03:00",
+    "type": "post",
+    "text": "O Orçamento de 2027 aprovado ontem reserva R$ 57,4 bi para emendas, e o corte de 10% nelas ficou para depois. Já a receita sobe com imposto novo sobre banco e LCI. Ajuste que cobra mais de quem poupa e adia o próprio corte não convence. Quando o gasto entra na conta?"
   }
 ]
