@@ -1323,5 +1323,13 @@
     "url": "https://x.com/i/status/2133925784213766169",
     "publishedAt": "2026-12-18T14:02:08.271Z",
     "image": "ok"
+  },
+  "2026-12-18-x-noticia-4": {
+    "ids": [
+      "2133940937802018992"
+    ],
+    "url": "https://x.com/i/status/2133940937802018992",
+    "publishedAt": "2026-12-18T15:02:21.150Z",
+    "image": "ok"
   }
 }

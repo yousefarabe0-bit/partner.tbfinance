@@ -553,8 +553,8 @@
     "publishedAt": "2026-12-17T22:02:52.632Z"
   },
   "2026-12-18-th-noticia-1": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "me/threads: API access blocked.",
-    "lastAttemptAt": "2026-12-18T14:03:03.844Z"
+    "lastAttemptAt": "2026-12-18T15:02:21.811Z"
   }
 }
