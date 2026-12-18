@@ -122,5 +122,10 @@
     "url": "https://www.linkedin.com/feed/update/urn:li:share:7539298839724335104/",
     "publishedAt": "2026-12-17T12:01:57.077Z",
     "firstCommentError": "POST /rest/socialActions/urn%3Ali%3Ashare%3A7539298839724335104/comments: HTTP 403 {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261101\"}"
+  },
+  "2026-12-18-li-opiniao-fiscal-juros": {
+    "postUrn": "urn:li:share:7539661417537273856",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7539661417537273856/",
+    "publishedAt": "2026-12-18T12:02:42.329Z"
   }
 }
