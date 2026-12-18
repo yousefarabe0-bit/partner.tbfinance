@@ -1288,5 +1288,40 @@
     "publishAt": "2026-12-18T13:00:00-03:00",
     "type": "post",
     "text": "O Orçamento de 2027 aprovado ontem reserva R$ 57,4 bi para emendas, e o corte de 10% nelas ficou para depois. Já a receita sobe com imposto novo sobre banco e LCI. Ajuste que cobra mais de quem poupa e adia o próprio corte não convence. Quando o gasto entra na conta?"
+  },
+  {
+    "id": "2026-12-18-x-noticia-6",
+    "publishAt": "2026-12-18T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: MICRON CAI 7,7% MESMO COM LUCRO ACIMA DO ESPERADO\n\nA fabricante de chips de memória recuava no começo do pregão desta sexta (18/12): o presidente alertou para demanda menor no curto prazo (AP).\n\nResultado bom não segura ação que já subiu demais. Euforia cobra a conta.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-7",
+    "publishAt": "2026-12-18T16:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: NIKE CAI 5,5% COM VENDA 11% MENOR NO TRIMESTRE\n\nA receita foi de US$ 11,02 bi, abaixo dos US$ 11,10 bi esperados. A ação já perde 46% em 2026, a pior do Dow Jones (Yahoo Finance, Motley Fool).\n\nMarca famosa não é sinônimo de investimento seguro.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-8",
+    "publishAt": "2026-12-18T18:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BITCOIN DEVOLVE PARTE DA ALTA E CAI 2,6% EM 24 HORAS\n\nValia US$ 44.442 às 8h30 desta sexta (18/12). Há um mês, eram US$ 64.723: queda de 31% (Fortune).\n\nUm dia de alta não muda a tendência. Só aplique em cripto o que aguenta ver cair 30%.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-9",
+    "publishAt": "2026-12-18T19:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BRASIL TEM ROMBO DE US$ 4,4 BI NAS CONTAS EXTERNAS EM NOVEMBRO\n\nO investimento estrangeiro direto somou US$ 11,27 bi, acima dos US$ 8,3 bi previstos, e cobriu o déficit (Banco Central, via Reuters).\n\nDólar entrando segura o câmbio e o preço no mercado.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-10",
+    "publishAt": "2026-12-18T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: SIMPLES COBRA EM DEZEMBRO ATÉ A VENDA QUE VOCÊ AINDA NÃO RECEBEU\n\nQuem usou o regime de caixa em 2026 soma ao DAS de dezembro o que faturou e não recebeu até 31/12. Vence em 20/01/2027 (Resolução CGSN 196).\n\nEmpresário: separe esse imposto antes das festas.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-10.jpg"
   }
 ]
