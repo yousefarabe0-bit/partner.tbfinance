@@ -1247,5 +1247,40 @@
     "type": "post",
     "text": "ATENÇÃO: 2ª PARCELA DO 13º TEM QUE CAIR NA CONTA ATÉ AMANHÃ, SEXTA (18/12)\n\nO prazo legal é domingo, dia 20. Sem expediente bancário, o Ministério do Trabalho orienta antecipar. Atraso pode dar multa (Exame).\n\nRecebeu? Separe antes o que vence em janeiro, como IPVA e IPTU.",
     "image": "automation/x/imagens/2026-12-17-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-1",
+    "publishAt": "2026-12-18T08:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: NASDAQ DISPARA 4,14% E NVIDIA SOBE QUASE 12%\n\nNa quinta (17/12), o S&P 500 subiu 3,19% e o Dow Jones 2,21%, com as ações de chips na frente (Yahoo Finance).\n\nDia de euforia não muda o plano. Quem tem reserva montada não precisa correr atrás da alta nem fugir da queda.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-2",
+    "publishAt": "2026-12-18T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: CONGRESSO APROVA ORÇAMENTO DE 2027 COM R$ 57,4 BI EM EMENDAS\n\nVotado na quinta (17/12), mira superávit de R$ 73,2 bi e segue para a sanção do presidente (Agência Senado).\n\nConta pública apertada vira juro alto, e juro alto chega na fatura do seu cartão.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-3",
+    "publishAt": "2026-12-18T10:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: JAPÃO SOBE O JURO PARA 1,5%, O MAIOR DESDE 1995\n\nO Banco do Japão subiu 0,25 ponto nesta sexta (18/12), a terceira alta de 2026, com a inflação acima da meta (Euronews).\n\nQuando até o Japão sobe juro, crédito barato fica mais raro. Quem depende de dívida sente primeiro.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-4",
+    "publishAt": "2026-12-18T11:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: DÓLAR CAI 1,72% E FECHA A R$ 5,67\n\nNa quinta (17/12), a moeda fechou a R$ 5,6771 e o Ibovespa subiu 0,87%, a 165.026 pontos (G1, Money Times).\n\nTem gasto em dólar pela frente? Planejamento protege mais que palpite de câmbio.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-18-x-noticia-5",
+    "publishAt": "2026-12-18T12:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ETHEREUM SOBE 12% EM 24 HORAS E RETOMA O 2º LUGAR ENTRE AS CRIPTOS\n\nNa quinta (17/12), passou a valer US$ 179,4 bi, contra US$ 171,5 bi do USDT. O bitcoin subiu 6,9% (CoinMarketCap).\n\nO que sobe 12% em um dia também cai 12%. Cripto só com dinheiro que pode esperar.",
+    "image": "automation/x/imagens/2026-12-18-x-noticia-5.jpg"
   }
 ]
