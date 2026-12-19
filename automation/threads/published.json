@@ -573,8 +573,8 @@
     "lastAttemptAt": "2026-12-19T15:01:58.310Z"
   },
   "2026-12-19-th-noticia-2": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "me/threads: API access blocked.",
-    "lastAttemptAt": "2026-12-19T18:11:47.682Z"
+    "lastAttemptAt": "2026-12-19T19:41:08.981Z"
   }
 }
