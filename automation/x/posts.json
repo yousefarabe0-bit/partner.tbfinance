@@ -1358,5 +1358,12 @@
     "type": "post",
     "text": "ALERTA: ETFS DE BITCOIN VOLTAM A RECEBER DINHEIRO DEPOIS DE 6 DIAS DE SAÍDAS\n\nEntraram US$ 12,6 milhões na sexta (18/12), com US$ 18,6 milhões só no fundo da BlackRock (Farside Investors).\n\nUm dia de entrada não muda a tendência. Cripto só com dinheiro que pode esperar.",
     "image": "automation/x/imagens/2026-12-19-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-19-x-opiniao",
+    "publishAt": "2026-12-19T13:00:00-03:00",
+    "type": "post",
+    "text": "A quem deve o Estado? Em boa parte, a fundos de investimento e à previdência de quem poupa: juntos, têm 45% da dívida interna federal, diz o Tesouro (outubro). Juro alto é o preço da desconfiança no gasto, não capricho do Banco Central. Quem perderia com um gasto menor?",
+    "quoteId": "2133716230628684210"
   }
 ]
