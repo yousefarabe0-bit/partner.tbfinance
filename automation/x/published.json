@@ -1440,8 +1440,16 @@
     "image": "ok"
   },
   "2026-12-19-x-opiniao": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 403 {\"detail\":\"You can only reply to or quote posts where you are mentioned or are the author.\",\"status\":403,\"title\":\"Authorization Error\",\"type\":\"https://api.x.com/2/problems/not-authorized-for-resource\"}",
-    "lastAttemptAt": "2026-12-19T17:31:35.061Z"
+    "lastAttemptAt": "2026-12-19T18:02:24.155Z"
+  },
+  "2026-12-19-x-noticia-6": {
+    "ids": [
+      "2134348639497867593"
+    ],
+    "url": "https://x.com/i/status/2134348639497867593",
+    "publishedAt": "2026-12-19T18:02:24.832Z",
+    "image": "ok"
   }
 }
