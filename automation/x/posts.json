@@ -1323,5 +1323,40 @@
     "type": "post",
     "text": "ATENÇÃO: SIMPLES COBRA EM DEZEMBRO ATÉ A VENDA QUE VOCÊ AINDA NÃO RECEBEU\n\nQuem usou o regime de caixa em 2026 soma ao DAS de dezembro o que faturou e não recebeu até 31/12. Vence em 20/01/2027 (Resolução CGSN 196).\n\nEmpresário: separe esse imposto antes das festas.",
     "image": "automation/x/imagens/2026-12-18-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-19-x-noticia-1",
+    "publishAt": "2026-12-19T08:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: S&P 500 SOBE 1,46% E FECHA A SEMANA COM ALTA DE 3,3%\n\nNa sexta (18/12), fechou a 7.301 pontos, ainda 6,6% abaixo do recorde de outubro (CEO Economy, Business Upturn).\n\nSemana boa não apaga o tombo. Quem investe no longo prazo não precisa comemorar nem entrar em pânico.",
+    "image": "automation/x/imagens/2026-12-19-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-19-x-noticia-2",
+    "publishAt": "2026-12-19T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: JURO NOS EUA DEVE SUBIR MAIS, DIZ DIRIGENTE DO FED\n\nJohn Williams, do Fed de Nova York, disse na sexta (18/12) que a inflação vem da demanda forte. O juro está entre 4% e 4,25% (Reuters, via CNBC).\n\nJuro alto lá fora pressiona dólar e crédito aqui. Dívida cara pesa antes.",
+    "image": "automation/x/imagens/2026-12-19-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-19-x-noticia-3",
+    "publishAt": "2026-12-19T10:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: IMPOSTO SOBRE DIVIDENDOS JÁ RENDEU R$ 7,4 BI EM 2026\n\nDe janeiro a novembro, diz a Receita (18/12). A regra retém 10% sobre o que passa de R$ 50 mil por mês; o governo previa R$ 10,5 bi no ano.\n\nSócio de empresa: planeje a retirada de lucros de 2027 com o contador.",
+    "image": "automation/x/imagens/2026-12-19-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-19-x-noticia-4",
+    "publishAt": "2026-12-19T11:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: PETRÓLEO SOBE 6,2% NA SEMANA E VOLTA A US$ 90\n\nO Brent fechou a sexta (18/12) a US$ 90,02, depois de ataques a petroleiros no Golfo. Na segunda, estava em US$ 82,61, o menor em quatro meses (The Nation, A Crítica).\n\nPetróleo caro chega no frete e no preço de tudo.",
+    "image": "automation/x/imagens/2026-12-19-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-19-x-noticia-5",
+    "publishAt": "2026-12-19T12:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ETFS DE BITCOIN VOLTAM A RECEBER DINHEIRO DEPOIS DE 6 DIAS DE SAÍDAS\n\nEntraram US$ 12,6 milhões na sexta (18/12), com US$ 18,6 milhões só no fundo da BlackRock (Farside Investors).\n\nUm dia de entrada não muda a tendência. Cripto só com dinheiro que pode esperar.",
+    "image": "automation/x/imagens/2026-12-19-x-noticia-5.jpg"
   }
 ]
