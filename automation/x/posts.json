@@ -1399,5 +1399,40 @@
     "type": "post",
     "text": "ATENÇÃO: BOLSA FECHA EM 24, 25 E 31 DE DEZEMBRO; ÚLTIMO PREGÃO DO ANO É DIA 30\n\nNa semana do Natal, a B3 abre só de segunda a quarta (21 a 23). Depois do dia 30, volta em 4 de janeiro (B3).\n\nVai resgatar ou aplicar antes do ano virar? Faça com folga nos prazos.",
     "image": "automation/x/imagens/2026-12-19-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-1",
+    "publishAt": "2026-12-20T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: MERCADO CRIPTO COMPLETA 38 DIAS SEGUIDOS EM MEDO EXTREMO\n\nO índice de medo está em 13, de 0 a 100, e segue em medo extremo desde 13/11 (Alternative.me). Bitcoin a US$ 46.320 (CoinGecko).\n\nMedo não é sinal de compra nem de venda. Cripto, só com dinheiro que pode esperar.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-2",
+    "publishAt": "2026-12-20T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: GOVERNO ADIA PARA MARÇO A COBRANÇA DOS NOVOS IMPOSTOS DA REFORMA\n\nCBS e IBS passam de 1º/1 para 1º/3/2027, se o STF der aval. PIS e Cofins seguem até 28/2 (Agência Brasil).\n\nSão só 60 dias. Empresa que não ajustou nota e preço não deve tratar isso como folga.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-3",
+    "publishAt": "2026-12-20T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: BC TRAVA EM R$ 7 MIL O DINHEIRO RECEBIDO À NOITE E NO FIM DE SEMANA\n\nPessoa física: o que passar disso das 20h às 6h, fim de semana ou feriado só libera no dia útil seguinte. Vale em março (Agência Brasil).\n\nContra golpe. Recebe muito à noite? Peça limite maior ao banco.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-4",
+    "publishAt": "2026-12-20T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: INFLAÇÃO QUE O FED MAIS VIGIA SAI NA QUARTA; PREVISÃO É DE 3,3%\n\nO PCE núcleo de novembro deve subir 3,3% em 12 meses, diz pesquisa da Reuters. O Fed já subiu o juro duas vezes em 2026.\n\nInflação alta lá segura juro alto, e isso pesa no dólar e na bolsa daqui.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-5",
+    "publishAt": "2026-12-20T12:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: CHINA MANTÉM TAXA DE ATÉ 222% SOBRE BORRACHA DOS EUA POR 5 ANOS\n\nA sobretaxa antidumping sobre a borracha sintética EPDM vale desde hoje (20/12) para EUA, União Europeia e Coreia do Sul (Investing.com).\n\nGuerra comercial não fica lá fora: encarece insumo e chega no preço.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-5.jpg"
   }
 ]
