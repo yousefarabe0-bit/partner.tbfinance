@@ -1443,6 +1443,41 @@
     "quoteId": "2134302741753151614"
   },
   {
+    "id": "2026-12-20-x-noticia-6",
+    "publishAt": "2026-12-20T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: 76,7% AINDA NÃO FECHARAM A LISTA DE PRESENTES DE NATAL\n\nPesquisa do Reclame Aqui divulgada hoje (20/12): 40,9% nem começaram a pesquisar preço (Agência Brasil).\n\nCompra na correria sai cara. Defina o teto antes de abrir o aplicativo.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-7",
+    "publishAt": "2026-12-20T16:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: DÓLAR CAI 1,58% NA SEMANA E FECHA PERTO DE R$ 5,66\n\nNa sexta (18/12), o dólar comercial recuou 0,31%, a R$ 5,659. No ano, ainda sobe 3,1% (Agência Brasil, com Reuters).\n\nVai viajar ou tem conta em dólar? Compre aos poucos, sem tentar acertar o dia.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-8",
+    "publishAt": "2026-12-20T18:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: SEC DÁ AVAL PARA AÇÃO VIRAR TOKEN EM BLOCKCHAIN\n\nNa sexta (18/12), a SEC liberou Bullish e Equiniti a converter ações comuns em digitais sem novo registro. A troca deve rodar 24 horas por dia em 2027 (CoinDesk).\n\nMudou o formato, não o risco da ação.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-9",
+    "publishAt": "2026-12-20T19:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ETHEREUM MARCA PARA 2027 PROTEÇÃO CONTRA COMPUTADOR QUÂNTICO\n\nNa quinta (17/12), duas mudanças entraram no upgrade Hegotá: carteira protegida sem trocar de endereço. Ainda sem data (Cointelegraph).\n\nCripto é tecnologia em obra. Entenda antes de investir.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-20-x-noticia-10",
+    "publishAt": "2026-12-20T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: RECEITA ABRE CONCURSO COM 146 VAGAS E SALÁRIO DE ATÉ R$ 22,9 MIL\n\nSão 30 vagas de auditor-fiscal e 116 de analista-tributário. Inscrições na FGV de amanhã (21/12) até 4/2 (Diário Oficial, 18/12).\n\nSalário alto ajuda, mas sem controle de gasto a dívida cresce junto.",
+    "image": "automation/x/imagens/2026-12-20-x-noticia-10.jpg"
+  },
+  {
     "id": "2026-12-23-x-fio-john-law-mississippi",
     "publishAt": "2026-12-23T09:00:00-03:00",
     "type": "thread",
