@@ -1,0 +1,110 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "../../fotos-noticias/hq-reais.jpg",
+  "../../fotos-noticias/hq-contrato.jpg",
+  "../../fotos-noticias/hq-pagando-cartao.jpg",
+  "../../fotos-noticias/hq-cofrinho.jpg",
+  "../../fotos-noticias/hq-aperto-mao.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "IPVA 2027",
+   "titulo": "Desconto à vista ou parcelar? *Depende do seu estado e do seu caixa.*",
+   "fs": 76,
+   "foto": "hq-reais.jpg",
+   "pos": "center center",
+   "h": 1350,
+   "brilho": 0.8,
+   "credito": "Foto: Oleg Yunakov (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "OS DESCONTOS",
+   "titulo": "Quanto cada estado *dá à vista*",
+   "lista": [
+    "SP e RJ: 3%",
+    "PR: 6%",
+    "GO: 8%",
+    "MA, PB, SE e DF: 10%",
+    "ES e MS: 15%"
+   ],
+   "fonte": "Fontes: secretarias da Fazenda estaduais; SP, Decreto 70.960/2026. Confira o calendário do seu estado. Foto: Blogtrepreneur (CC BY 2.0).",
+   "foto": "hq-contrato.jpg",
+   "pos": "center center",
+   "fade": 22
+  },
+  {
+   "tipo": "texto",
+   "escuro": true,
+   "kicker": "A CONTA",
+   "titulo": "Desconto de 3% *vale a pena?*",
+   "paragrafos": [
+    "Em SP, quem paga em 5 vezes deixa o dinheiro aplicado por, em média, 2 meses. Com a Selic a 13,75%, isso rende perto de 2% antes do IR.",
+    "Ou seja: o desconto de 3% ganha da aplicação. Nos estados com 10% ou 15%, a diferença é ainda maior."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "escuro": true,
+   "kicker": "A REGRA",
+   "titulo": "Pague à vista *se o dinheiro já existe*",
+   "paragrafos": [
+    "Se você tem o valor separado e não vai zerar a sua reserva de emergência, à vista é a melhor escolha.",
+    "Se pagar à vista deixa a conta zerada em janeiro, parcele sem juros no próprio governo. Desconto não compensa ficar sem caixa."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O ERRO CARO",
+   "titulo": "Nunca pague IPVA *com juros*",
+   "paragrafos": [
+    "Pagar à vista no cartão e depois cair no rotativo, que estava em 446% ao ano em outubro, transforma 3% de desconto em prejuízo enorme.",
+    "Cheque especial e empréstimo caro para pegar desconto também não fecham a conta."
+   ],
+   "fonte": "Fonte: Banco Central (27/11/2026). Foto: Hloom Templates (CC BY 2.0).",
+   "foto": "hq-pagando-cartao.jpg",
+   "pos": "center center",
+   "fade": 26
+  },
+  {
+   "tipo": "texto",
+   "escuro": true,
+   "kicker": "E SE ATRASAR",
+   "titulo": "IPVA atrasado *fica mais caro*",
+   "lista": [
+    "Multa e juros por dia de atraso",
+    "Inscrição em dívida ativa e protesto",
+    "Sem licenciamento, o carro não pode circular"
+   ],
+   "paragrafos": [
+    "Não vai conseguir pagar? Procure o parcelamento oficial do seu estado antes do vencimento."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "PARA 2028",
+   "titulo": "Guarde *1/12 por mês*",
+   "paragrafos": [
+    "Pegue o valor do IPVA deste ano, divida por 12 e separe todo mês numa aplicação com liquidez diária.",
+    "Em janeiro de 2028 o desconto à vista já está garantido, e o dinheiro ainda rendeu."
+   ],
+   "fonte": "Foto: Ken Teegardin (CC BY-SA 2.0).",
+   "foto": "hq-cofrinho.jpg",
+   "pos": "center center",
+   "fade": 22
+  },
+  {
+   "tipo": "cta",
+   "kicker": "ORGANIZE JANEIRO",
+   "titulo": "Quer a planilha que a gente usa para encaixar IPVA, IPTU e todas as contas do mês?",
+   "palavra": "PLANILHA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho",
+   "foto": "hq-aperto-mao.jpg",
+   "pos": "center 40%"
+  }
+ ]
+}

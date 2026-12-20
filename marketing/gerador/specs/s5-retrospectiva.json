@@ -1,0 +1,105 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "../../fotos-noticias/hq-reais.jpg",
+  "../../fotos-noticias/hq-bc-sede.jpg",
+  "../../fotos-noticias/hq-cartoes.jpg",
+  "../../fotos-noticias/hq-maquininha.jpg",
+  "../../fotos-noticias/hq-aperto-mao.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "RETROSPECTIVA",
+   "titulo": "2026 em números: *o ano do seu bolso* em 6 dados.",
+   "fs": 80,
+   "foto": "hq-reais.jpg",
+   "pos": "center center",
+   "h": 1350,
+   "brilho": 0.8,
+   "credito": "Foto: Oleg Yunakov (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "1 · JUROS",
+   "titulo": "Selic: *de 15% para 13,75%*",
+   "paragrafos": [
+    "O Banco Central cortou 1,25 ponto no ano e parou nas duas últimas reuniões.",
+    "Ainda é um dos maiores juros reais do mundo."
+   ],
+   "fonte": "Fonte: Banco Central, Copom (09/12/2026). Foto: Senado Federal (CC BY 2.0).",
+   "foto": "hq-bc-sede.jpg",
+   "pos": "center center",
+   "fade": 24
+  },
+  {
+   "tipo": "texto",
+   "escuro": true,
+   "kicker": "2 · INFLAÇÃO",
+   "titulo": "IPCA: *4,47% até novembro*",
+   "paragrafos": [
+    "Em 12 meses, 4,82%. Acima do teto da meta, por isso os juros pararam de cair.",
+    "O número fechado do ano sai em 12 de janeiro."
+   ],
+   "fonte": "Fonte: IBGE (11/12/2026)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "3 · CARTÃO",
+   "titulo": "Rotativo: *446% ao ano*",
+   "paragrafos": [
+    "Foi a taxa média de outubro: mais de 15% ao mês. É a dívida mais cara do país.",
+    "Desde 2024, juros e encargos não podem passar de 100% do valor original. Mesmo com o teto, uma fatura de R$ 1.000 pode virar R$ 2.000."
+   ],
+   "fonte": "Fonte: Banco Central (27/11/2026); Lei 14.690/2023. Foto: $5000 (CC BY-SA 4.0).",
+   "foto": "hq-cartoes.jpg",
+   "pos": "center center",
+   "fade": 24
+  },
+  {
+   "tipo": "texto",
+   "escuro": true,
+   "kicker": "4 · INADIMPLÊNCIA",
+   "titulo": "84,6 milhões *de negativados*",
+   "paragrafos": [
+    "Recorde em outubro: 51,1% dos adultos, somando R$ 597,4 bilhões em dívidas.",
+    "Pela primeira vez, as dívidas com financeiras passaram as contas básicas, como luz e água."
+   ],
+   "fonte": "Fonte: Serasa, Mapa da Inadimplência (outubro de 2026)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "5 · EMPRESAS",
+   "titulo": "9,4 milhões *de empresas no vermelho*",
+   "paragrafos": [
+    "Não é só a pessoa física. Pequenos negócios também fecham 2026 com o caixa apertado.",
+    "Juro alto pesa duas vezes: no empréstimo e na venda que não acontece."
+   ],
+   "fonte": "Fonte: Serasa (outubro de 2026). Foto: Basile Morin (CC BY-SA 4.0).",
+   "foto": "hq-maquininha.jpg",
+   "pos": "center center",
+   "fade": 24
+  },
+  {
+   "tipo": "texto",
+   "escuro": true,
+   "kicker": "6 · O QUE FICA",
+   "titulo": "A lição *de 2026*",
+   "paragrafos": [
+    "Os juros caíram, mas o crédito caro não acompanhou. Quem esperou o cenário melhorar viu a dívida crescer.",
+    "Em 2027, a decisão que muda o jogo é a sua, não a do Copom."
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "2027 COMEÇA AGORA",
+   "titulo": "Quer conversar com um especialista e montar o plano para sair das dívidas em 2027?",
+   "palavra": "AGENDA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho",
+   "foto": "hq-aperto-mao.jpg",
+   "pos": "center 40%"
+  }
+ ]
+}

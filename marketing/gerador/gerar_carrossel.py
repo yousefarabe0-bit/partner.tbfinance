@@ -12,6 +12,7 @@ CTA_TXT = {
     'DESTRAVA': 'e receba a aula gratuita: como organizar as finanças e negociar dívidas com até 90% de desconto.',
     'EBOOK': 'e receba o e-book de organização financeira e liquidação de dívidas.',
     'PLANILHA': 'e receba a planilha de organização financeira e negociação de dívidas.',
+    'AGENDA': 'e receba o link para agendar o seu diagnóstico gratuito.',
 }
 
 
