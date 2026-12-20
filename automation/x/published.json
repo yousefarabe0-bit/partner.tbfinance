@@ -1477,5 +1477,10 @@
     "url": "https://x.com/i/status/2134417406587981891",
     "publishedAt": "2026-12-19T22:35:40.209Z",
     "image": "ok"
+  },
+  "2026-12-19-x-noticia-10": {
+    "attempts": 1,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-20T01:29:00.309Z"
   }
 }
