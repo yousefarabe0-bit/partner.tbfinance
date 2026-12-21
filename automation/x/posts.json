@@ -1595,5 +1595,11 @@
     "type": "post",
     "text": "ATENÇÃO: PRÉVIA DA INFLAÇÃO DE DEZEMBRO SAI NA QUARTA\n\nO IPCA-15 sai na quarta (23/12), numa semana curta: a B3 não abre na quinta (24) nem na sexta (25) (Exame).\n\nInflação acima da meta segura o juro alto, e é esse juro que pesa no cartão e no empréstimo.",
     "image": "automation/x/imagens/2026-12-21-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-21-x-opiniao",
+    "publishAt": "2026-12-21T13:00:00-03:00",
+    "type": "post",
+    "text": "O mercado vê 2027 com inflação de 5,38%, acima do teto da meta, e PIB de só 0,6%, décima semana seguida de corte, diz o Focus de hoje. Juro alto com economia parada é sintoma; a causa é gasto sem âncora. Que despesa você cortaria primeiro?"
   }
 ]
