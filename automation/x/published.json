@@ -1544,18 +1544,23 @@
     "lastAttemptAt": "2026-12-21T10:31:01.265Z"
   },
   "2026-12-21-x-fio-franklin-200-anos": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-21T13:02:56.490Z"
+    "lastAttemptAt": "2026-12-21T14:06:01.641Z"
   },
   "2026-12-21-x-noticia-1": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-21T13:02:56.865Z"
+    "lastAttemptAt": "2026-12-21T14:06:02.077Z"
   },
   "2026-12-21-x-noticia-2": {
+    "attempts": 2,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-21T14:06:02.475Z"
+  },
+  "2026-12-21-x-noticia-3": {
     "attempts": 1,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-21T13:02:57.248Z"
+    "lastAttemptAt": "2026-12-21T14:06:02.854Z"
   }
 }
