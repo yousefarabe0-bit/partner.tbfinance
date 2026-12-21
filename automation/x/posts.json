@@ -1601,5 +1601,40 @@
     "publishAt": "2026-12-21T13:00:00-03:00",
     "type": "post",
     "text": "O mercado vê 2027 com inflação de 5,38%, acima do teto da meta, e PIB de só 0,6%, décima semana seguida de corte, diz o Focus de hoje. Juro alto com economia parada é sintoma; a causa é gasto sem âncora. Que despesa você cortaria primeiro?"
+  },
+  {
+    "id": "2026-12-21-x-noticia-6",
+    "publishAt": "2026-12-21T15:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: IBOVESPA SOBE COM PETROBRAS E BANCOS; MINÉRIO SEGURA A ALTA\n\nÀs 11h17 desta segunda (21/12), a bolsa subia 0,69%, aos 166.216 pontos. Até sexta, perdia 7,45% em dezembro (Estadão Conteúdo, B3).\n\nUm dia bom não muda o mês. Quem investe olha o prazo, não o pregão.",
+    "image": "automation/x/imagens/2026-12-21-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-21-x-noticia-7",
+    "publishAt": "2026-12-21T16:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: STF CONFIRMA: NOVOS IMPOSTOS DA REFORMA SÓ EM MARÇO\n\nToffoli homologou hoje (21/12) o adiamento de CBS e IBS para 1º/3/2027. Ainda vai ao plenário. Impacto de até R$ 11,3 bi para a União (InfoMoney, CNN Brasil).\n\nMudar a regra a 10 dias da largada custa caro.",
+    "image": "automation/x/imagens/2026-12-21-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-21-x-noticia-8",
+    "publishAt": "2026-12-21T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: JURO DO TÍTULO DE 10 ANOS DOS EUA PASSA DE 5%\n\nChegou a 5,02% nesta segunda (21/12), contra 4,98% na sexta (AP). O mercado vê cerca de 83% de chance de o Fed subir o juro no mês que vem (CNBC).\n\nJuro alto lá puxa o dólar e encarece o crédito aqui.",
+    "image": "automation/x/imagens/2026-12-21-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-21-x-noticia-9",
+    "publishAt": "2026-12-21T19:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: STRATEGY COMPRA MAIS 1.500 BITCOINS E JÁ TEM 855 MIL\n\nA empresa de Saylor pagou US$ 68,3 milhões, média de US$ 45.551 por moeda. O custo médio da carteira é de US$ 75.340 (Yahoo Finance, 21/12).\n\nNem quem compra bilhões acerta o preço. Só entra o que aguenta anos parado.",
+    "image": "automation/x/imagens/2026-12-21-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-21-x-noticia-10",
+    "publishAt": "2026-12-21T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: PÉ-DE-MEIA PAGA PARCELA DE R$ 200 ATÉ 28 DE DEZEMBRO\n\nO pagamento começou hoje (21/12), por mês de nascimento. Na EJA, a parcela é de R$ 225. Vale para quem cumpriu a frequência de outubro (O Tempo, MEC).\n\nBoa hora de ensinar o jovem a guardar uma parte antes de gastar.",
+    "image": "automation/x/imagens/2026-12-21-x-noticia-10.jpg"
   }
 ]
