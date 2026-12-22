@@ -1677,5 +1677,40 @@
     "publishAt": "2026-12-22T13:00:00-03:00",
     "type": "post",
     "text": "Sem corte de gasto, a dívida só sobe. Para estabilizá-la, a IFI do Senado calcula superávit de 2,7% do PIB ao ano; para 2027, projeta déficit de 0,2%. A dívida bruta vai de 82,8% do PIB em 2026 a 98,5% em 2032. Dá para fechar a conta sem mexer na despesa obrigatória?"
+  },
+  {
+    "id": "2026-12-22-x-noticia-6",
+    "publishAt": "2026-12-22T15:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: PETRÓLEO SALTA MAIS DE 3% COM NOVOS ATAQUES A NAVIOS EM ORMUZ\n\nÀs 11h12 desta terça (22/12), o Brent para fevereiro subia 3,34%, a US$ 93,64. O mercado teme falta de oferta (Estadão Conteúdo).\n\nPetróleo caro chega na bomba e no frete. E o frete chega em tudo.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-7",
+    "publishAt": "2026-12-22T16:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: CONFIANÇA DO CONSUMIDOR AMERICANO CAI 10 PONTOS EM DEZEMBRO\n\nO índice do Conference Board foi a 92,2, de 102,4 em novembro, abaixo dos 102 previstos (Reuters). A parte de expectativas caiu a 73,8.\n\nLá ou aqui, a lição é a mesma: reserva se faz antes do aperto.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-8",
+    "publishAt": "2026-12-22T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: FUNDOS DE BITCOIN NOS EUA PERDEM US$ 216,6 MILHÕES EM UM DIA\n\nFoi a saída de segunda (21/12), a 7ª em 8 pregões. Só o da BlackRock perdeu US$ 102 milhões (Farside, crypto.news). O bitcoin segue perto de US$ 45 mil.\n\nCripto não é lugar de reserva de emergência.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-9",
+    "publishAt": "2026-12-22T19:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: PERDÃO DE DÍVIDAS DO MEI SERÁ AUTOMÁTICO A PARTIR DE 1º DE JANEIRO\n\nVale para o INSS vencido até 13/10/2026, cerca de 4 milhões de MEIs. Quem seguir ativo precisa pagar o DAS de janeiro a junho de 2027 em dia (PGFN).\n\nAtrasou o DAS, a dívida volta. Perdão não é folga.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-10",
+    "publishAt": "2026-12-22T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: IBOVESPA DEVOLVE PARTE DA ALTA COM VALE E BANCOS EM QUEDA\n\nÀs 10h58 desta terça (22/12), caía 1,31%, a 165.198 pontos. A Vale recuava 2,53% e o dólar subia a R$ 5,6561 às 11h13 (Estadão Conteúdo).\n\nBolsa sobe num dia e cai no outro. Quem investe precisa de prazo.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-10.jpg"
   }
 ]
