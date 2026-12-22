@@ -1636,5 +1636,40 @@
     "type": "post",
     "text": "ATENÇÃO: PÉ-DE-MEIA PAGA PARCELA DE R$ 200 ATÉ 28 DE DEZEMBRO\n\nO pagamento começou hoje (21/12), por mês de nascimento. Na EJA, a parcela é de R$ 225. Vale para quem cumpriu a frequência de outubro (O Tempo, MEC).\n\nBoa hora de ensinar o jovem a guardar uma parte antes de gastar.",
     "image": "automation/x/imagens/2026-12-21-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-1",
+    "publishAt": "2026-12-22T08:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: EUA APROVAM TRAVA A CHIPS PARA A CHINA; PEQUIM AMEAÇA REAGIR\n\nA Câmara americana aprovou por unanimidade na segunda (21/12). Vai para Trump, que pode vetar. A China fala em contramedidas (UPI, Nikkei Asia).\n\nGuerra comercial respinga no dólar e no preço do eletrônico.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-2",
+    "publishAt": "2026-12-22T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: WALL STREET SOBE 4 DIAS SEGUIDOS, MELHOR SEQUÊNCIA DESDE OUTUBRO\n\nO S&P 500 subiu 0,7% na segunda (21/12), a 7.349 pontos, mesmo com o juro de 10 anos acima de 5% (AP).\n\nSemana de Natal tem pouco pregão. Não decida investimento no embalo.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-3",
+    "publishAt": "2026-12-22T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ETHEREUM PERDE OS US$ 1.500\n\nNa segunda (21/12), a segunda maior cripto caiu para perto de US$ 1.490 e voltou a ficar abaixo do piso de US$ 1.500 (FXStreet, Cryptoticker).\n\nO que cai assim não é lugar para a reserva de emergência.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-4",
+    "publishAt": "2026-12-22T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: RECEITA DEFINE QUEM SERÁ GRANDE CONTRIBUINTE EM 2027\n\nPessoa física com rendimentos a partir de R$ 20 milhões ou bens a partir de R$ 40 milhões entra no acompanhamento diferenciado em 1º/1. Portaria de 21/12 (Fenacon).\n\nA Receita cruza tudo. Declare em dia.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-22-x-noticia-5",
+    "publishAt": "2026-12-22T12:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: IBOVESPA FECHA EM ALTA DE 1,41% E VOLTA AOS 167 MIL PONTOS\n\nFechou a segunda (21/12) aos 167.388 pontos, puxado pelo exterior. O dólar terminou perto de R$ 5,65 (CNN Brasil, SpaceMoney).\n\nDia bom na bolsa não muda o plano. Quem investe olha o ano.",
+    "image": "automation/x/imagens/2026-12-22-x-noticia-5.jpg"
   }
 ]
