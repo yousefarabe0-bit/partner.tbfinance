@@ -1671,5 +1671,11 @@
     "type": "post",
     "text": "ALERTA: IBOVESPA FECHA EM ALTA DE 1,41% E VOLTA AOS 167 MIL PONTOS\n\nFechou a segunda (21/12) aos 167.388 pontos, puxado pelo exterior. O dólar terminou perto de R$ 5,65 (CNN Brasil, SpaceMoney).\n\nDia bom na bolsa não muda o plano. Quem investe olha o ano.",
     "image": "automation/x/imagens/2026-12-22-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-22-x-opiniao",
+    "publishAt": "2026-12-22T13:00:00-03:00",
+    "type": "post",
+    "text": "Sem corte de gasto, a dívida só sobe. Para estabilizá-la, a IFI do Senado calcula superávit de 2,7% do PIB ao ano; para 2027, projeta déficit de 0,2%. A dívida bruta vai de 82,8% do PIB em 2026 a 98,5% em 2032. Dá para fechar a conta sem mexer na despesa obrigatória?"
   }
 ]
