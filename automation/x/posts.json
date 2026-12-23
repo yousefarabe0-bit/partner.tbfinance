@@ -1747,5 +1747,11 @@
     "type": "post",
     "text": "ALERTA: IBOVESPA CAI 0,86% E INTERROMPE 4 ALTAS SEGUIDAS\n\nFechou a terça (22/12) aos 165.944 pontos, com Vale e bancos em queda. O dólar terminou em R$ 5,65 (Money Times).\n\nBolsa sobe quatro dias e cai no quinto. Quem investe com prazo não se assusta com um pregão.",
     "image": "automation/x/imagens/2026-12-23-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-23-x-opiniao",
+    "publishAt": "2026-12-23T13:00:00-03:00",
+    "type": "post",
+    "text": "Inflação acima do teto não se resolve só com juro. A prévia de dezembro (IPCA-15) subiu 0,67% e fechou 2026 em 5,08% em 12 meses, acima do teto de 4,5% (IBGE). Com o gasto público em alta, o Banco Central freia sozinho. Quem divide essa conta com ele em 2027?"
   }
 ]
