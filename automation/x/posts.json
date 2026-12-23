@@ -1712,5 +1712,40 @@
     "type": "post",
     "text": "ATENÇÃO: IBOVESPA DEVOLVE PARTE DA ALTA COM VALE E BANCOS EM QUEDA\n\nÀs 10h58 desta terça (22/12), caía 1,31%, a 165.198 pontos. A Vale recuava 2,53% e o dólar subia a R$ 5,6561 às 11h13 (Estadão Conteúdo).\n\nBolsa sobe num dia e cai no outro. Quem investe precisa de prazo.",
     "image": "automation/x/imagens/2026-12-22-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-1",
+    "publishAt": "2026-12-23T08:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: PRÉVIA DA INFLAÇÃO SAI ÀS 9H; MERCADO ESPERA MAIS DE 5% EM 12 MESES\n\nA XP projeta IPCA-15 de 0,72% em dezembro e 5,13% em 12 meses. Em novembro, eram 4,64% (InfoMoney).\n\nInflação acima de 5% come salário em silêncio. Revise o orçamento de janeiro.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-2",
+    "publishAt": "2026-12-23T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: NVIDIA CAI 4,6% COM CORTE DE NOTA DA S&P E TRAVA A CHIPS PARA A CHINA\n\nNa terça (22/12), a S&P Global cortou a nota de crédito e o Congresso dos EUA aprovou o limite a chips. Nasdaq caiu 1,08% (Bloomberg, CNBC).\n\nQuem concentra tudo num lugar sente a queda inteira.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-3",
+    "publishAt": "2026-12-23T10:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: BITCOIN SOBE 5% EM 24 HORAS E VOLTA AOS US$ 47 MIL\n\nChegou perto de US$ 49 mil na madrugada desta quarta (23/12) e recuou. O índice de medo e ganância segue em 10, medo extremo (CoinMarketCap).\n\nUm dia de alta não muda o risco. Reserva de emergência não mora em cripto.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-4",
+    "publishAt": "2026-12-23T11:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: PETRÓLEO RECUA DEPOIS QUE TRUMP DIZ NÃO TER PLANO IMEDIATO DE ATACAR O IRÃ\n\nO Brent caía 0,5%, a US$ 93,42, hoje (23/12), após subir 3,6% na terça com ataques a petroleiros em Ormuz (Reuters).\n\nUma frase mexe no barril. Seu orçamento precisa aguentar gasolina cara.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-5",
+    "publishAt": "2026-12-23T12:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: IBOVESPA CAI 0,86% E INTERROMPE 4 ALTAS SEGUIDAS\n\nFechou a terça (22/12) aos 165.944 pontos, com Vale e bancos em queda. O dólar terminou em R$ 5,65 (Money Times).\n\nBolsa sobe quatro dias e cai no quinto. Quem investe com prazo não se assusta com um pregão.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-5.jpg"
   }
 ]
