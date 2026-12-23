@@ -1753,5 +1753,40 @@
     "publishAt": "2026-12-23T13:00:00-03:00",
     "type": "post",
     "text": "Inflação acima do teto não se resolve só com juro. A prévia de dezembro (IPCA-15) subiu 0,67% e fechou 2026 em 5,08% em 12 meses, acima do teto de 4,5% (IBGE). Com o gasto público em alta, o Banco Central freia sozinho. Quem divide essa conta com ele em 2027?"
+  },
+  {
+    "id": "2026-12-23-x-noticia-6",
+    "publishAt": "2026-12-23T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: INFLAÇÃO DOS EUA FICA EM 3,8% E NÚCLEO BATE O MAIOR NÍVEL EM 3 ANOS\n\nO PCE de novembro, índice que o Fed acompanha, saiu hoje (23/12). O núcleo foi a 3,4% em 12 meses (CNBC, CoinDesk).\n\nJuro alto lá segura o dólar caro aqui. Planeje 2027 com isso na conta.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-7",
+    "publishAt": "2026-12-23T16:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: TRABUCO ANUNCIA EQUIPE DA FAZENDA; FELIPE SALTO VAI PARA O TESOURO\n\nGeorge Santoro será o secretário-executivo, Samuel Pessôa fica com Política Econômica e Laura Carvalho com Reformas. Posse em 5/1 (Exame).\n\nQuem cuida do gasto público mexe no juro que você paga.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-8",
+    "publishAt": "2026-12-23T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: BITCOIN VOLTA A CAIR, A US$ 46,8 MIL, DEPOIS DA INFLAÇÃO AMERICANA\n\nRecuou cerca de 1% após o PCE desta quarta (23/12). O dado mantém o Fed no caminho de subir juros; a chance de alta em janeiro foi a 85% (CoinDesk).\n\nEm cripto, só o risco que cabe no bolso.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-9",
+    "publishAt": "2026-12-23T19:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: RECEITA DIZ QUE A CBS NÃO PODE SER PAGA COM CRÉDITO DE OUTROS TRIBUTOS\n\nO Parecer Cosit 23/2026, publicado em 16/12, só aceita créditos de PIS e Cofins para abater o imposto novo (Demarest, Contadores.cnt.br).\n\nTem empresa? Revise o caixa de 2027 com o contador.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-23-x-noticia-10",
+    "publishAt": "2026-12-23T21:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: PIB DOS EUA CRESCE 4,3% NO 3º TRIMESTRE, O RITMO MAIS FORTE EM 3 ANOS\n\nA terceira estimativa saiu hoje (23/12) sem revisão, em taxa anualizada (BEA, Reuters).\n\nEconomia aquecida e inflação alta deixam o Fed sem motivo para aliviar o juro.",
+    "image": "automation/x/imagens/2026-12-23-x-noticia-10.jpg"
   }
 ]
