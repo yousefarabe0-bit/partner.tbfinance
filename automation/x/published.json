@@ -1724,13 +1724,18 @@
     "lastAttemptAt": "2026-12-24T10:32:59.871Z"
   },
   "2026-12-24-x-fio-buffett-berkshire": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-24T12:02:30.813Z"
+    "lastAttemptAt": "2026-12-24T13:03:01.943Z"
   },
   "2026-12-24-x-noticia-1": {
+    "attempts": 2,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-24T13:03:02.310Z"
+  },
+  "2026-12-24-x-noticia-2": {
     "attempts": 1,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-24T12:02:31.262Z"
+    "lastAttemptAt": "2026-12-24T13:03:02.654Z"
   }
 }
