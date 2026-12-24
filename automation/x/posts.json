@@ -1829,5 +1829,33 @@
     "publishAt": "2026-12-24T13:00:00-03:00",
     "type": "post",
     "text": "O rombo das contas públicas não está no primário, está nos juros. O mercado prevê déficit primário de R$ 52,8 bilhões em 2026 e nominal de R$ 1,17 trilhão (Prisma Fiscal da Fazenda): mais de R$ 1,1 trilhão é juro. Sem gasto sob controle, como o juro cai?"
+  },
+  {
+    "id": "2026-12-24-x-noticia-6",
+    "publishAt": "2026-12-24T15:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: BITCOIN CHEGA A US$ 49,8 MIL E ENCOSTA NOS US$ 50 MIL\n\nFoi a máxima desta quinta (24/12), com alta de 5,8% em 24 horas; o índice de medo e ganância segue em medo extremo (CoinMarketCap).\n\nSobe 5% num dia, cai 5% no outro: cripto não é reserva de emergência.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-7",
+    "publishAt": "2026-12-24T16:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: SALÁRIO MÍNIMO DE 2027 É OFICIALIZADO EM R$ 1.743\n\nO decreto saiu em edição extra do Diário Oficial na quarta (23/12) e vale a partir de 1º de janeiro: são R$ 122 a mais, alta de 7,5% (Agência Brasil).\n\nAumento que chega já comprometido em parcela nova não vira folga.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-9",
+    "publishAt": "2026-12-24T19:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: IMPOSTO DE 12% SOBRE PETRÓLEO EXPORTADO SEGUE POR MAIS 60 DIAS\n\nA Resolução Gecex 1.012 saiu no Diário Oficial de hoje (24/12). A cobrança venceria em 31/12 e segue em janeiro (DGABC, Agência Brasil).\n\nImposto temporário renovado a cada 60 dias deixa de ser temporário.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-10",
+    "publishAt": "2026-12-24T21:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: PETRÓLEO BRENT CAI A US$ 87,81, LONGE DOS QUASE US$ 94 DE TERÇA\n\nRecuou 0,7% nesta quinta (24/12). Antes dos ataques ao Irã, em fevereiro, o barril estava perto de US$ 72 (AP).\n\nPetróleo mais barato só alivia a bomba se a queda durar semanas.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-10.jpg"
   }
 ]
