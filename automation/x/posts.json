@@ -1788,5 +1788,40 @@
     "type": "post",
     "text": "URGENTE: PIB DOS EUA CRESCE 4,3% NO 3º TRIMESTRE, O RITMO MAIS FORTE EM 3 ANOS\n\nA terceira estimativa saiu hoje (23/12) sem revisão, em taxa anualizada (BEA, Reuters).\n\nEconomia aquecida e inflação alta deixam o Fed sem motivo para aliviar o juro.",
     "image": "automation/x/imagens/2026-12-23-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-1",
+    "publishAt": "2026-12-24T08:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: DOW JONES VOLTA A FECHAR ACIMA DE 50 MIL PONTOS\n\nSubiu 0,65% na quarta (23/12), a 50.106 pontos, com a Nvidia em alta de 4,4%. Hoje Nova York fecha às 15h de Brasília e amanhã não abre (AP).\n\nBolsa em alta não é sinal para pôr ali o dinheiro das contas de janeiro.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-2",
+    "publishAt": "2026-12-24T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: EUA E CHINA ESTENDEM TRÉGUA COMERCIAL ATÉ JULHO DE 2027\n\nA trégua venceria em 10 de janeiro e foi prorrogada por 6 meses, até 10/7/2027, anunciaram Bessent e Greer na quarta (23/12) (Washington Post).\n\nMenos briga de tarifa, menos pressão no dólar e no preço do importado.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-3",
+    "publishAt": "2026-12-24T10:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: BITCOIN EM US$ 47 MIL NA VÉSPERA DE VENCIMENTO DE US$ 10 BI EM OPÇÕES\n\nSão opções de bitcoin que vencem amanhã (25/12), às 5h de Brasília, na Deribit, em pleno feriado (CryptoSlate, CoinGecko).\n\nEm cripto, só o dinheiro que pode sumir sem estragar janeiro.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-4",
+    "publishAt": "2026-12-24T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: B3 FECHADA HOJE E AMANHÃ; IBOVESPA SAIU DA QUARTA EM ALTA DE 0,63%\n\nFechou a 166.987 pontos, com o mercado reagindo à nova equipe da Fazenda; o dólar ficou em R$ 5,64. Os pregões voltam na segunda (28/12) (CNN Brasil).\n\nA bolsa para no feriado. Os juros do cartão, não.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-24-x-noticia-5",
+    "publishAt": "2026-12-24T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: NOVA REGRA DE RETENÇÃO DE IR E CSLL ENTRE EMPRESAS VALE EM 1º DE JANEIRO\n\nA Instrução Normativa 2.356 da Receita, de 16/12, reúne as regras de retenção na fonte nos pagamentos entre empresas.\n\nTem empresa? Fale com o contador antes da primeira nota de janeiro.",
+    "image": "automation/x/imagens/2026-12-24-x-noticia-5.jpg"
   }
 ]
