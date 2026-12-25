@@ -1784,18 +1784,23 @@
     "lastAttemptAt": "2026-12-25T10:32:07.867Z"
   },
   "2026-12-25-x-fio-sam-walton": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-25T13:02:41.967Z"
+    "lastAttemptAt": "2026-12-25T14:02:07.160Z"
   },
   "2026-12-25-x-noticia-1": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-25T13:02:42.380Z"
+    "lastAttemptAt": "2026-12-25T14:02:07.567Z"
   },
   "2026-12-25-x-noticia-2": {
+    "attempts": 2,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-25T14:02:07.915Z"
+  },
+  "2026-12-25-x-noticia-3": {
     "attempts": 1,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-25T13:02:42.704Z"
+    "lastAttemptAt": "2026-12-25T14:02:08.288Z"
   }
 }
