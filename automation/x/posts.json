@@ -1899,5 +1899,11 @@
     "type": "post",
     "text": "ATENÇÃO: IBOVESPA SOBE SÓ 3,6% EM 2026 E CAI 6,4% EM DEZEMBRO\n\nFechou a quarta (23/12) em 166.987 pontos, com alta de 3,64% no ano e queda de 6,37% no mês. A B3 volta na segunda (28/12).\n\nCom a Selic em 13,75%, a renda fixa rendeu bem mais que isso no ano.",
     "image": "automation/x/imagens/2026-12-25-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-25-x-opiniao",
+    "publishAt": "2026-12-25T13:00:00-03:00",
+    "type": "post",
+    "text": "Imposto novo sobre o capital arrecada menos do que promete. A previsão do IR de 10% sobre dividendos em 2026 caiu de R$ 29 bilhões para R$ 10,5 bilhões (Fazenda). As empresas se anteciparam à regra. Quem vai cobrir o buraco da isenção até R$ 5 mil?"
   }
 ]
