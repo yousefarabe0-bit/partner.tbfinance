@@ -1905,5 +1905,40 @@
     "publishAt": "2026-12-25T13:00:00-03:00",
     "type": "post",
     "text": "Imposto novo sobre o capital arrecada menos do que promete. A previsão do IR de 10% sobre dividendos em 2026 caiu de R$ 29 bilhões para R$ 10,5 bilhões (Fazenda). As empresas se anteciparam à regra. Quem vai cobrir o buraco da isenção até R$ 5 mil?"
+  },
+  {
+    "id": "2026-12-25-x-noticia-6",
+    "publishAt": "2026-12-25T15:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: PEDIDOS DE SEGURO-DESEMPREGO NOS EUA FICAM EM 181 MIL\n\nMédia de 4 semanas em 184,5 mil, a menor desde junho de 1969 (Departamento do Trabalho, 23/12). Previsão: 190 mil.\n\nEmprego forte tira do Fed motivo para cortar juro, e juro alto lá fora segura o dólar caro aqui.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-7",
+    "publishAt": "2026-12-25T16:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: AÇÕES DA STRATEGY CAEM 63% EM 2026\n\nA empresa de Saylor tem mais de 850 mil bitcoins, mas em meados de dezembro valia na bolsa só 0,61 vez o valor deles (The Block).\n\nComprar com dívida um ativo que oscila é aposta dobrada: na queda, a perda vem em dobro.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-8",
+    "publishAt": "2026-12-25T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: FAZENDA TIRA R$ 500 MILHÕES DA SAÚDE E DÁ R$ 897 MILHÕES À CULTURA\n\nMudança no limite de pagamento até dezembro, na Portaria MF 3.835 (Diário Oficial, 24/12). A Previdência ganhou R$ 180 milhões.\n\nOrçamento é escolha: o que vai para um gasto falta no outro.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-9",
+    "publishAt": "2026-12-25T19:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: OURO CAI 20% EM UM ANO E PRATA PERDE 41%\n\nNa véspera de Natal (24/12), o ouro saiu a US$ 3.643 a onça em Londres e a prata a US$ 42,40 (BullionVault). Em janeiro, o ouro bateu recorde.\n\nNem porto seguro sobe sempre: quem compra no topo pode esperar anos para recuperar.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-10",
+    "publishAt": "2026-12-25T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: SIMPLES NACIONAL ACABA COM O REGIME DE CAIXA EM 1º DE JANEIRO\n\nA receita passa a contar na emissão da nota. O que não foi recebido até 31/12 entra no DAS de dezembro, que vence em 20/1 (CGSN, InvestNews).\n\nQuem vende a prazo paga imposto antes de receber: separe o caixa.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-10.jpg"
   }
 ]
