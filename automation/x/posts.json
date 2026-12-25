@@ -1864,5 +1864,40 @@
     "type": "post",
     "text": "AGORA: WALL STREET FECHA A VÉSPERA DE NATAL EM ALTA; DOW PASSA DE 50,5 MIL\n\nNo pregão curto de quinta (24/12), o Dow subiu mais de 0,8%, o S&P 500 0,7% e a Nasdaq 0,6%, segunda semana seguida de alta (Yahoo Finance).\n\nAlta de fim de ano anima, mas carteira se monta pelo prazo.",
     "image": "automation/x/imagens/2026-12-24-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-1",
+    "publishAt": "2026-12-25T08:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: BITCOIN VOLTA AOS US$ 50 MIL NO NATAL\n\nChegou a US$ 50,2 mil nesta sexta (25/12), no dia em que venceram cerca de US$ 9,5 bilhões em opções na Deribit (Bloomberg, EconoTimes).\n\nNo ano, ainda cai cerca de 45%. Cripto é só para dinheiro que pode sumir.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-2",
+    "publishAt": "2026-12-25T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: PROGRAMA DE TROCA DA CHINA MOVIMENTA 2,4 TRILHÕES DE YUANS EM 2026\n\nCerca de US$ 358 bi em vendas com subsídio para trocar carro e eletrodoméstico, em mais de 300 milhões de usos até 22/12. Pequim vai ajustar o programa em 2027 (Caixin).\n\nSubsídio vende enquanto dura.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-3",
+    "publishAt": "2026-12-25T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: GOVERNO ABRE CRÉDITO EXTRA DE R$ 3 BI PARA ANTECIPAR PRECATÓRIOS DO FUNDEF\n\nA MP 1.409, em edição extra do Diário Oficial de 24/12, paga o acordo com 7 estados do Norte e Nordeste homologado por Fux no STF (O Tempo).\n\nGasto fora do orçamento é dívida a mais.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-4",
+    "publishAt": "2026-12-25T11:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: TRUMP IMPÕE TARIFA DE 100% SOBRE CARVÃO ANTRACITO IMPORTADO\n\nVale a partir de 11/1/2027. União Europeia, Japão e Coreia do Sul pagam 15%, e o Reino Unido, 10%. O antracito é usado na siderurgia (Casa Branca).\n\nTarifa em insumo do aço costuma chegar ao preço final.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-25-x-noticia-5",
+    "publishAt": "2026-12-25T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: IBOVESPA SOBE SÓ 3,6% EM 2026 E CAI 6,4% EM DEZEMBRO\n\nFechou a quarta (23/12) em 166.987 pontos, com alta de 3,64% no ano e queda de 6,37% no mês. A B3 volta na segunda (28/12).\n\nCom a Selic em 13,75%, a renda fixa rendeu bem mais que isso no ano.",
+    "image": "automation/x/imagens/2026-12-25-x-noticia-5.jpg"
   }
 ]
