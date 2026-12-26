@@ -1940,5 +1940,40 @@
     "type": "post",
     "text": "ATENÇÃO: SIMPLES NACIONAL ACABA COM O REGIME DE CAIXA EM 1º DE JANEIRO\n\nA receita passa a contar na emissão da nota. O que não foi recebido até 31/12 entra no DAS de dezembro, que vence em 20/1 (CGSN, InvestNews).\n\nQuem vende a prazo paga imposto antes de receber: separe o caixa.",
     "image": "automation/x/imagens/2026-12-25-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-26-x-noticia-1",
+    "publishAt": "2026-12-26T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BITCOIN PERDE OS US$ 50 MIL DE NOVO E CAI 3% EM 24 HORAS\n\nNeste sábado (26/12) de manhã, estava perto de US$ 48,9 mil, um dia depois de passar dos US$ 50 mil no Natal (Coinbase, CoinGecko).\n\nO que sobe num feriado cai no outro. Conta de janeiro não se paga com cripto.",
+    "image": "automation/x/imagens/2026-12-26-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-26-x-noticia-2",
+    "publishAt": "2026-12-26T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: INADIMPLÊNCIA BATE RECORDE: 85,3 MILHÕES DE NEGATIVADOS\n\nÉ o maior número da série e o 22º mês seguido de alta, mostra o Mapa da Inadimplência mais recente da Serasa.\n\nJaneiro chega com IPVA, IPTU e material escolar. Quem está no vermelho precisa negociar antes.",
+    "image": "automation/x/imagens/2026-12-26-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-26-x-noticia-3",
+    "publishAt": "2026-12-26T10:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: DÓLAR SOBE 3,2% EM 2026 E CHEGA AO NATAL A R$ 5,68\n\nA Ptax do Banco Central fechou 2025 em R$ 5,50 e marcou R$ 5,68 na quinta (24/12), última cotação antes do feriado.\n\nViagem, eletrônico e importado ficaram mais caros. Planeje 2027 com o dólar nesse nível.",
+    "image": "automation/x/imagens/2026-12-26-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-26-x-noticia-4",
+    "publishAt": "2026-12-26T11:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: BOLSAS DE TÓQUIO E XANGAI CAEM NO NATAL\n\nO Nikkei recuou 0,6%, a 60.247 pontos, e Xangai 0,4% na sexta (25/12). Trump disse que vai assinar a lei que trava o acesso da China a chips, e Pequim protestou (AP).\n\nBriga de gigantes chega ao preço do eletrônico aqui.",
+    "image": "automation/x/imagens/2026-12-26-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-26-x-noticia-5",
+    "publishAt": "2026-12-26T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: TESOURO IPCA+ 2032 PAGA INFLAÇÃO MAIS 7,39% AO ANO\n\nFoi a taxa de compra na quarta (23/12), última atualização antes do Natal, com a Selic em 13,75% (Tesouro Direto).\n\nJuro real assim mostra quanto custa o dinheiro no Brasil. Quem tem dívida paga esse preço.",
+    "image": "automation/x/imagens/2026-12-26-x-noticia-5.jpg"
   }
 ]
