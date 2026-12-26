@@ -1975,5 +1975,11 @@
     "type": "post",
     "text": "ATENÇÃO: TESOURO IPCA+ 2032 PAGA INFLAÇÃO MAIS 7,39% AO ANO\n\nFoi a taxa de compra na quarta (23/12), última atualização antes do Natal, com a Selic em 13,75% (Tesouro Direto).\n\nJuro real assim mostra quanto custa o dinheiro no Brasil. Quem tem dívida paga esse preço.",
     "image": "automation/x/imagens/2026-12-26-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-26-x-opiniao",
+    "publishAt": "2026-12-26T13:00:00-03:00",
+    "type": "post",
+    "text": "Juro alto no Brasil tem endereço: o gasto público. A dívida bruta chegou a 83,7% do PIB em outubro, maior nível desde a pandemia, e o setor público já pagou mais de R$ 1 trilhão de juros no ano (Banco Central). Sem cortar despesa, a Selic não cai. Por onde começar?"
   }
 ]
