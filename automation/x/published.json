@@ -1844,18 +1844,23 @@
     "lastAttemptAt": "2026-12-26T10:32:34.576Z"
   },
   "2026-12-26-x-fio-zimbabue-100-trilhoes": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-26T13:02:12.720Z"
+    "lastAttemptAt": "2026-12-26T14:02:09.706Z"
   },
   "2026-12-26-x-noticia-1": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-26T13:02:13.122Z"
+    "lastAttemptAt": "2026-12-26T14:02:10.074Z"
   },
   "2026-12-26-x-noticia-2": {
+    "attempts": 2,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-26T14:02:10.418Z"
+  },
+  "2026-12-26-x-noticia-3": {
     "attempts": 1,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-26T13:02:13.512Z"
+    "lastAttemptAt": "2026-12-26T14:02:10.717Z"
   }
 }
