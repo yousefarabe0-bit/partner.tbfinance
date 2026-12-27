@@ -1,0 +1,94 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "JAN · 2027",
+ "cheia": true,
+ "copiar": [
+  "../../fotos-noticias/hq-aperto-mao.jpg",
+  "../../fotos-noticias/hq-carteira.jpg",
+  "../../fotos-noticias/hq-esplanada.jpg",
+  "../../fotos-noticias/hq-pagando-cartao.jpg",
+  "../../fotos-noticias/hq-reais.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "A NOTÍCIA DA SEMANA",
+   "titulo": "O salário mínimo de 2027 é *R$ 1.743.* Mais R$ 122 por mês.",
+   "fs": 76,
+   "foto": "hq-carteira.jpg",
+   "pos": "center center",
+   "h": 1350,
+   "brilho": 0.8,
+   "credito": "Foto: Marcello Casal Jr/Agência Brasil (CC BY 3.0 BR)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O NÚMERO",
+   "titulo": "De R$ 1.621 para *R$ 1.743*",
+   "paragrafos": [
+    "Reajuste de cerca de 7,5%, em vigor desde 1º de janeiro.",
+    "Ganho real de 2,5% acima da inflação."
+   ],
+   "foto": "hq-reais.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Fonte: decreto publicado no Diário Oficial (dez/2026). Foto: Oleg Yunakov (CC BY-SA 4.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "QUEM SENTE",
+   "titulo": "Não é só *quem ganha o mínimo*",
+   "paragrafos": [
+    "O mínimo é a base de aposentadorias do INSS, do BPC, do seguro-desemprego e da contribuição do MEI.",
+    "Milhões de pessoas têm a renda ligada a ele."
+   ],
+   "foto": "hq-esplanada.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Fonte: decreto do salário mínimo 2027. Foto: Senado Federal (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A ARMADILHA",
+   "titulo": "O aumento *some* rápido",
+   "paragrafos": [
+    "Quem ganha mais costuma gastar mais no mesmo mês. É natural, e é por isso que o dinheiro nunca sobra.",
+    "Aumento sem plano vira parcela nova."
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A ANALOGIA",
+   "titulo": "Aumento é *munição*, não prêmio",
+   "paragrafos": [
+    "Os R$ 122 a mais por mês viram R$ 1.464 no ano.",
+    "Usados para adiantar um acordo ou formar reserva, valem muito mais do que espalhados no consumo."
+   ],
+   "foto": "hq-pagando-cartao.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Hloom Templates (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE FAZER",
+   "titulo": "Dê *destino* ao aumento",
+   "lista": [
+    "Antes do primeiro salário novo, decida para onde vai a diferença",
+    "Metade para dívida ou reserva já muda o ano",
+    "Não suba o padrão de gastos junto com o salário"
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "cta",
+   "kicker": "APROVEITE O AUMENTO",
+   "titulo": "Agende um diagnóstico gratuito e veja como usar a renda nova para sair das dívidas.",
+   "palavra": "AGENDA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho",
+   "foto": "hq-aperto-mao.jpg",
+   "pos": "center 40%"
+  }
+ ]
+}

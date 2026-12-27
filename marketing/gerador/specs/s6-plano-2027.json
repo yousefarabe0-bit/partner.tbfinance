@@ -1,0 +1,106 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "JAN · 2027",
+ "cheia": true,
+ "copiar": [
+  "../../fotos-noticias/hq-aperto-mao.jpg",
+  "../../fotos-noticias/hq-cofrinho.jpg",
+  "../../fotos-noticias/hq-contrato.jpg",
+  "../../fotos-noticias/hq-pagando-cartao.jpg",
+  "../../fotos-noticias/hq-reais.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "FELIZ 2027",
+   "titulo": "O plano de *12 meses* para sair das dívidas em 2027",
+   "fs": 78,
+   "foto": "hq-cofrinho.jpg",
+   "pos": "center center",
+   "h": 1350,
+   "brilho": 0.8,
+   "credito": "Foto: Ken Teegardin (CC BY-SA 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "JANEIRO",
+   "titulo": "*Raio-x* do dinheiro",
+   "paragrafos": [
+    "Quanto entra, quanto sai e para onde vai. Três meses de extrato e fatura na mesa.",
+    "Sem esse número, qualquer meta é chute."
+   ],
+   "foto": "hq-pagando-cartao.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Hloom Templates (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "FEVEREIRO E MARÇO",
+   "titulo": "Corte o que *vaza*",
+   "paragrafos": [
+    "Assinaturas esquecidas, tarifas, delivery no automático.",
+    "A meta é abrir uma folga todo mês, mesmo que pequena."
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ABRIL",
+   "titulo": "Reserva *mínima*",
+   "paragrafos": [
+    "Antes de quitar tudo, um pequeno colchão para imprevistos.",
+    "Sem ele, o primeiro pneu furado vira dívida nova no cartão."
+   ],
+   "foto": "hq-reais.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Oleg Yunakov (CC BY-SA 4.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "MAIO A OUTUBRO",
+   "titulo": "Negocie *uma dívida por vez*",
+   "paragrafos": [
+    "Comece pelas de juros mais altos: rotativo e cheque especial.",
+    "Cada acordo fechado libera parcela para atacar a próxima."
+   ],
+   "foto": "hq-contrato.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Blogtrepreneur (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "NOVEMBRO E DEZEMBRO",
+   "titulo": "*13º* com destino certo",
+   "paragrafos": [
+    "Uma parte para quitar ou adiantar acordos, outra para a reserva e para as contas de janeiro de 2028.",
+    "O ano termina com menos dívida e mais caixa."
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O SEGREDO",
+   "titulo": "Constância, *não velocidade*",
+   "paragrafos": [
+    "Ninguém sai das dívidas em um mês. Sai em um ano bem feito.",
+    "Com acompanhamento, a ordem certa fica mais fácil de seguir."
+   ],
+   "foto": "hq-aperto-mao.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: rawpixel.com (CC0)."
+  },
+  {
+   "tipo": "cta",
+   "kicker": "COMECE 2027 PELO PLANO",
+   "titulo": "Assista à aula gratuita: como organizar as finanças e negociar dívidas com até 90% de desconto.",
+   "palavra": "DESTRAVA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho",
+   "foto": "hq-cofrinho.jpg",
+   "pos": "center 40%"
+  }
+ ]
+}

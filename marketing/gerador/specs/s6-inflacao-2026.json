@@ -1,0 +1,95 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "JAN · 2027",
+ "cheia": true,
+ "copiar": [
+  "../../fotos-noticias/hq-aperto-mao.jpg",
+  "../../fotos-noticias/hq-bc-sede.jpg",
+  "../../fotos-noticias/hq-compra-online.jpg",
+  "../../fotos-noticias/hq-maquininha.jpg",
+  "../../fotos-noticias/hq-reais.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "A NOTÍCIA DA SEMANA",
+   "titulo": "A prévia da inflação fechou 2026 em *5,08%.* Acima do teto da meta.",
+   "fs": 76,
+   "foto": "hq-maquininha.jpg",
+   "pos": "center center",
+   "h": 1350,
+   "brilho": 0.8,
+   "credito": "Foto: Basile Morin (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O NÚMERO",
+   "titulo": "*0,67%* só em dezembro",
+   "paragrafos": [
+    "É a prévia da inflação oficial (IPCA-15), divulgada pelo IBGE em 23/12.",
+    "Em 12 meses, a alta chegou a 5,08%."
+   ],
+   "foto": "hq-compra-online.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Fonte: IBGE, IPCA-15 (23/12/2026). Foto: Shixart1985 (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A META",
+   "titulo": "O teto era *4,5%*",
+   "paragrafos": [
+    "A meta de inflação é 3%, com tolerância até 4,5%. A prévia de 2026 passou do teto.",
+    "Com inflação alta, o Banco Central tende a segurar os juros por mais tempo. A Selic está em 13,75%."
+   ],
+   "foto": "hq-bc-sede.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Fontes: IBGE (23/12/2026); Copom (dez/2026). Foto: Senado Federal (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE PESOU",
+   "titulo": "Comida e *passagem aérea*",
+   "paragrafos": [
+    "Alimentação e bebidas subiram 1,34% em dezembro.",
+    "Passagens aéreas, 12,47%. Energia elétrica também subiu em algumas regiões."
+   ],
+   "escuro": true,
+   "fonte": "Fonte: IBGE, IPCA-15 (23/12/2026)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A ANALOGIA",
+   "titulo": "A sua *inflação pessoal*",
+   "paragrafos": [
+    "Se o salário não sobe e as contas sobem 5%, você ficou mais pobre sem perceber.",
+    "Com dívida no cartão, é pior: os juros correm bem acima da inflação."
+   ],
+   "foto": "hq-reais.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Oleg Yunakov (CC BY-SA 4.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O QUE FAZER",
+   "titulo": "Três ajustes para *2027*",
+   "lista": [
+    "Revise as contas fixas: o que subiu e pode ser trocado",
+    "Dívida cara primeiro: ela cresce mais rápido que tudo",
+    "Dinheiro parado em conta perde para a inflação"
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "cta",
+   "kicker": "PROTEJA O SEU BOLSO",
+   "titulo": "O passo a passo para organizar as contas e sair das dívidas está no nosso e-book.",
+   "palavra": "EBOOK",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho",
+   "foto": "hq-aperto-mao.jpg",
+   "pos": "center 40%"
+  }
+ ]
+}

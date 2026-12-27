@@ -1,0 +1,107 @@
+{
+ "tag": "@TBFINANCE_",
+ "data": "DEZ · 2026",
+ "cheia": true,
+ "copiar": [
+  "../../fotos-noticias/hq-aperto-mao.jpg",
+  "../../fotos-noticias/hq-cartoes.jpg",
+  "../../fotos-noticias/hq-cofrinho.jpg",
+  "../../fotos-noticias/hq-contrato.jpg",
+  "../../fotos-noticias/hq-maquininha.jpg",
+  "../../fotos-noticias/hq-pagando-cartao.jpg"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "kicker": "COMO FUNCIONA A NEGOCIAÇÃO",
+   "titulo": "5 erros de quem tenta *negociar a dívida sozinho*",
+   "fs": 78,
+   "foto": "hq-contrato.jpg",
+   "pos": "center center",
+   "h": 1350,
+   "brilho": 0.8,
+   "credito": "Foto: Blogtrepreneur (CC BY 2.0)"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ERRO 1",
+   "titulo": "Aceitar a *primeira proposta*",
+   "paragrafos": [
+    "A primeira oferta do banco quase nunca é a melhor. Ela é o ponto de partida.",
+    "Com o tempo e com a conversa certa, o desconto costuma aumentar."
+   ],
+   "foto": "hq-pagando-cartao.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Hloom Templates (CC BY 2.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ERRO 2",
+   "titulo": "Fechar uma parcela que *não cabe no bolso*",
+   "paragrafos": [
+    "Acordo com parcela alta demais quebra no terceiro mês. E aí a dívida volta, muitas vezes sem o desconto.",
+    "Antes de aceitar, faça a conta: quanto sobra depois das contas fixas?"
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ERRO 3",
+   "titulo": "Negociar *sem saber quanto deve*",
+   "paragrafos": [
+    "Credor, saldo, juros e atraso de cada dívida. Sem essa lista, você negocia no escuro.",
+    "E acaba pagando primeiro a que grita mais, não a que custa mais."
+   ],
+   "foto": "hq-cartoes.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: $5000 (CC BY-SA 4.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ERRO 4",
+   "titulo": "Usar o dinheiro da reserva *todo de uma vez*",
+   "paragrafos": [
+    "Quitar e ficar sem nenhum dinheiro guardado é o caminho para a próxima dívida.",
+    "Um bom acordo às vezes é entrada menor mais parcelas, mantendo um caixa para imprevistos."
+   ],
+   "escuro": true
+  },
+  {
+   "tipo": "texto",
+   "kicker": "ERRO 5",
+   "titulo": "Pegar *empréstimo caro* para pagar dívida",
+   "paragrafos": [
+    "Trocar uma dívida por outra só faz sentido se os juros forem bem menores.",
+    "Trocar cartão por empréstimo pessoal caro só muda o nome do problema."
+   ],
+   "foto": "hq-maquininha.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Basile Morin (CC BY-SA 4.0)."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O CAMINHO",
+   "titulo": "Organizar *antes* de negociar",
+   "paragrafos": [
+    "Primeiro o orçamento, depois a lista de dívidas, depois a negociação, uma por uma, no momento certo.",
+    "É assim que um acordo para de pé até a última parcela."
+   ],
+   "foto": "hq-cofrinho.jpg",
+   "pos": "center center",
+   "fade": 22,
+   "fonte": "Foto: Ken Teegardin (CC BY-SA 2.0)."
+  },
+  {
+   "tipo": "cta",
+   "kicker": "ORGANIZE ANTES DE NEGOCIAR",
+   "titulo": "Baixe a planilha para listar suas dívidas e montar o orçamento antes de falar com o banco.",
+   "palavra": "PLANILHA",
+   "assinatura": "TB Finance · desde 2019 tirando brasileiros do vermelho",
+   "foto": "hq-aperto-mao.jpg",
+   "pos": "center 40%"
+  }
+ ]
+}
