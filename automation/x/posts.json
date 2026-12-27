@@ -2016,5 +2016,40 @@
     "type": "post",
     "text": "ATENÇÃO: QUEM ENTRA NO SIMPLES EM JANEIRO TEM ATÉ 20/1 PARA INFORMAR RECEITA DE DEZEMBRO\n\nVale para empresa fora do regime em 2026 ou que saiu do MEI. Sem conferir, o sistema usa o valor pré-preenchido (Receita Federal).\n\nNúmero errado ali vira alíquota errada no DAS.",
     "image": "automation/x/imagens/2026-12-26-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-27-x-noticia-1",
+    "publishAt": "2026-12-27T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: LUCRO DA INDÚSTRIA DA CHINA DESACELERA PARA 4,9% EM NOVEMBRO\n\nEm outubro, a alta tinha sido de 20,1%. No ano, os lucros sobem 14,8%, mas as montadoras perdem 28,5% (Reuters).\n\nIndústria chinesa mais fraca é sinal de alerta para o minério e a soja que o Brasil vende.",
+    "image": "automation/x/imagens/2026-12-27-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-27-x-noticia-2",
+    "publishAt": "2026-12-27T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: FUNDOS DE BITCOIN NOS EUA RECEBEM US$ 281,7 MILHÕES NA VÉSPERA DE NATAL\n\nFidelity e BlackRock levaram quase tudo na quinta (24/12). Mesmo assim, dezembro ainda soma saída de US$ 1,7 bilhão (Farside).\n\nUm dia bom não apaga um mês de saques: olhe a tendência, não o dia.",
+    "image": "automation/x/imagens/2026-12-27-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-27-x-noticia-3",
+    "publishAt": "2026-12-27T10:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: TRUMP TEM ATÉ 1º DE JANEIRO PARA DECIDIR TARIFA DE 50% SOBRE CARRO E AÇO DO CANADÁ\n\nA ameaça é de agosto e ainda não virou ordem formal. As conversas sobre o aço travaram (Politico).\n\nBriga de tarifa entre vizinhos costuma respingar no dólar aqui.",
+    "image": "automation/x/imagens/2026-12-27-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-27-x-noticia-4",
+    "publishAt": "2026-12-27T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: RECEITA FEDERAL MUDA DE ESTRUTURA EM 30 DE DEZEMBRO\n\nO novo regimento cria delegacias contra contrabando e especializa outras em fiscalização e cobrança (Ministério da Fazenda).\n\nFiscalização mais especializada pede a contabilidade da empresa em dia.",
+    "image": "automation/x/imagens/2026-12-27-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-27-x-noticia-5",
+    "publishAt": "2026-12-27T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: JAPÃO APROVA ORÇAMENTO RECORDE DE US$ 936 BILHÕES PARA 2027\n\nO governo aprovou na sexta (25/12) 151,66 trilhões de ienes, com defesa quase 50% maior. Os juros da dívida também batem recorde (Kyodo).\n\nDívida cara cobra a conta de qualquer país, rico ou não.",
+    "image": "automation/x/imagens/2026-12-27-x-noticia-5.jpg"
   }
 ]
