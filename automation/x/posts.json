@@ -2214,5 +2214,40 @@
     "publishAt": "2026-12-28T13:00:00-03:00",
     "type": "post",
     "text": "Quando sobe a inflação esperada para daqui a dois anos, o problema não é só de juro. O último Focus de 2026 vê IPCA de 5,21% neste ano, 5,38% em 2027 e 4,10% em 2028, longe da meta de 3%. Sem gasto público sob controle, até quando o juro vai segurar isso sozinho?"
+  },
+  {
+    "id": "2026-12-28-x-noticia-6",
+    "publishAt": "2026-12-28T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: INADIMPLÊNCIA BATE RECORDE: 5,2% DO CRÉDITO EM ATRASO\n\nFoi a taxa de novembro, a maior da série iniciada em 2011, mostram os dados do Banco Central de hoje (28/12). Nas pessoas físicas, 6,3% (Reuters).\n\nAtraso vira juro sobre juro. Negociar cedo sai mais barato.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-7",
+    "publishAt": "2026-12-28T16:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: JURO DO ROTATIVO DO CARTÃO CHEGA A 452,4% AO ANO\n\nEm outubro era 446%, diz o Banco Central hoje (28/12). O juro do crédito livre passou de 50% ao ano pela primeira vez desde 2017 (Reuters).\n\nRotativo é a dívida mais cara do país. É a primeira a sair da sua vida.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-8",
+    "publishAt": "2026-12-28T18:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: IBOVESPA CAI 0,71% COM 70 DAS 76 AÇÕES NO VERMELHO\n\nPor volta das 11h desta segunda (28/12), estava aos 165.794 pontos. Magalu caía 3,68%; a Prio subia 2,16% com dividendos (Exame).\n\nEm dezembro, a bolsa já perde 6,37%. Investimento de longo prazo não se decide no susto.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-9",
+    "publishAt": "2026-12-28T19:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: AÇÕES DE CRUZEIROS DESABAM APÓS ATAQUE DOS EUA A CUBA\n\nÀs 12h de Brasília desta segunda (28/12), Norwegian caía 5,1%, Royal Caribbean 2,9% e Carnival 2,3%. A Nasdaq recuava 0,9% (AP).\n\nConflito encarece viagem e seguro. Férias fora do país pedem folga no orçamento.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-10",
+    "publishAt": "2026-12-28T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: ETHEREUM CAI 4% E VOLTA PARA BAIXO DE US$ 1.550\n\nA segunda maior cripto recuou cerca de 4% em 24 horas nesta segunda (28/12), junto com o bitcoin (CoinDesk). No domingo, encostava em US$ 1.600.\n\nCripto balança 4% num dia comum. Só entra o dinheiro que pode esperar.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-10.jpg"
   }
 ]
