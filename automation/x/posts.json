@@ -2173,5 +2173,40 @@
     "type": "post",
     "text": "ATENÇÃO: DESEMPREGO SAI NA TERÇA; ÚLTIMO DADO FOI 5,1%, O MENOR DA SÉRIE\n\nO IBGE divulga dia 29 o trimestre até novembro. O de agosto a outubro igualou a mínima histórica (Agência Brasil).\n\nEmprego firme é hora de arrumar as contas, não de aumentar a parcela.",
     "image": "automation/x/imagens/2026-12-27-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-1",
+    "publishAt": "2026-12-28T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: EUA ATACAM CUBA E FUTUROS DE NOVA YORK CAEM 0,6%\n\nTrump diz que destruiu instalações militares e um estaleiro no porto de Havana. Cuba não confirmou. Os futuros do S&P 500 recuavam 0,6% (AP).\n\nTensão assim costuma chegar rápido ao dólar e à bolsa daqui.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-2",
+    "publishAt": "2026-12-28T09:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BITCOIN CAI 3% E VAI A US$ 47,7 MIL DEPOIS DO ATAQUE A CUBA\n\nÀs 4h46 (Brasília), era negociado a US$ 47.720, queda de 3% desde as 21h de domingo (CoinDesk).\n\nQuem via cripto como porto seguro em crise viu de novo que ele balança junto com o resto.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-3",
+    "publishAt": "2026-12-28T10:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BOLSA DA COREIA CAI 2,05% COM MEDO DE NOVA TRAVA DOS EUA A CHIPS PARA A CHINA\n\nSamsung caiu 2,72% e SK hynix, 3,74%. Trump disse que vai deixar o projeto virar lei sem assinar (JoongAng Daily).\n\nBriga por chip mexe no preço do celular e do computador.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-4",
+    "publishAt": "2026-12-28T11:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: OURO CAI 1%, A US$ 3.594, MESMO COM O ATAQUE A CUBA\n\nO metal, visto como proteção em crise, recuava junto com o bitcoin na madrugada desta segunda (CoinDesk).\n\nNenhum ativo protege sempre. Reserva de emergência é dinheiro que você saca no dia, sem susto.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-28-x-noticia-5",
+    "publishAt": "2026-12-28T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: PGBL SÓ ABATE NO IR 2027 SE O APORTE SAIR ATÉ 31/12\n\nA dedução vai até 12% da renda bruta tributável de 2026, só na declaração completa e para quem contribui ao INSS ou a regime próprio (Lei 9.532/1997).\n\nFaça a conta com o contador antes de quinta, não depois.",
+    "image": "automation/x/imagens/2026-12-28-x-noticia-5.jpg"
   }
 ]
