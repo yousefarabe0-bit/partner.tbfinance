@@ -2208,5 +2208,11 @@
     "type": "post",
     "text": "ATENÇÃO: PGBL SÓ ABATE NO IR 2027 SE O APORTE SAIR ATÉ 31/12\n\nA dedução vai até 12% da renda bruta tributável de 2026, só na declaração completa e para quem contribui ao INSS ou a regime próprio (Lei 9.532/1997).\n\nFaça a conta com o contador antes de quinta, não depois.",
     "image": "automation/x/imagens/2026-12-28-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-28-x-opiniao",
+    "publishAt": "2026-12-28T13:00:00-03:00",
+    "type": "post",
+    "text": "Quando sobe a inflação esperada para daqui a dois anos, o problema não é só de juro. O último Focus de 2026 vê IPCA de 5,21% neste ano, 5,38% em 2027 e 4,10% em 2028, longe da meta de 3%. Sem gasto público sob controle, até quando o juro vai segurar isso sozinho?"
   }
 ]
