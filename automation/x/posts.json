@@ -2249,5 +2249,40 @@
     "type": "post",
     "text": "ATENÇÃO: ETHEREUM CAI 4% E VOLTA PARA BAIXO DE US$ 1.550\n\nA segunda maior cripto recuou cerca de 4% em 24 horas nesta segunda (28/12), junto com o bitcoin (CoinDesk). No domingo, encostava em US$ 1.600.\n\nCripto balança 4% num dia comum. Só entra o dinheiro que pode esperar.",
     "image": "automation/x/imagens/2026-12-28-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-29-x-noticia-1",
+    "publishAt": "2026-12-29T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BITCOIN SOBE 3% DESDE A MÍNIMA E VOLTA A US$ 49 MIL\n\nEra negociado perto de US$ 49.200 nesta terça (29/12), depois de cair a US$ 47.646 com o ataque dos EUA a Cuba (CoinDesk).\n\nEm cripto, 3% vai e volta em horas. Decidir no susto custa caro.",
+    "image": "automation/x/imagens/2026-12-29-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-29-x-noticia-2",
+    "publishAt": "2026-12-29T09:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: JURO DE 10 ANOS DOS EUA RUMA AO 1º FIM DE ANO ACIMA DE 5% DESDE 2001\n\nO título rendia 5,07% nesta madrugada (29/12), cerca de 0,9 ponto a mais que no início do ano (CoinDesk).\n\nJuro alto lá pressiona o dólar e o crédito aqui.",
+    "image": "automation/x/imagens/2026-12-29-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-29-x-noticia-3",
+    "publishAt": "2026-12-29T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: MAGALU DISPARA 12,39% COM NEGOCIAÇÃO DA CHINESA JD\n\nA ação fechou a R$ 10,07 na segunda (28/12), depois de o Valor noticiar que a JD negocia uma fatia minoritária na varejista (Exame).\n\nNotícia move a ação num dia. O lucro é que segura nos anos seguintes.",
+    "image": "automation/x/imagens/2026-12-29-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-29-x-noticia-4",
+    "publishAt": "2026-12-29T11:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: 88,4% DOS BENEFÍCIOS FISCAIS DO GOVERNO NÃO TINHAM MONITORAMENTO\n\nÉ o que diz levantamento da Fazenda e do Planejamento divulgado na segunda (28/12). As renúncias somam R$ 547 bilhões por ano.\n\nIsenção sem controle também é gasto. E quem paga é quem não tem benefício.",
+    "image": "automation/x/imagens/2026-12-29-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-29-x-noticia-5",
+    "publishAt": "2026-12-29T12:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: 80,3% DAS NOTAS JÁ DESTACAM A CBS, MESMO COM A REFORMA ADIADA PARA MARÇO\n\nForam 6,03 bilhões de notas em 30 dias, diz a Receita (Agência Brasil). Erro no destaque não gera multa até 28/02.\n\nQuem deixar para fevereiro vai acertar o sistema na correria.",
+    "image": "automation/x/imagens/2026-12-29-x-noticia-5.jpg"
   }
 ]
