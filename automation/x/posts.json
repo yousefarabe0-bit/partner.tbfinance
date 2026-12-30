@@ -2360,5 +2360,11 @@
     "type": "post",
     "text": "ALERTA: ROMBO DO GOVERNO CAI 55% EM NOVEMBRO, PARA R$ 9,1 BILHÕES\n\nUm ano antes, tinha sido R$ 20,1 bilhões. No ano, soma R$ 47 bilhões (Tesouro, 29/12).\n\nA receita subiu mais que a despesa. Mas o gasto segue acima da inflação: conta só fecha com gasto sob controle.",
     "image": "automation/x/imagens/2026-12-30-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-30-x-opiniao",
+    "publishAt": "2026-12-30T13:00:00-03:00",
+    "type": "post",
+    "text": "Déficit pequeno não basta quando o juro corre por fora. Em novembro o setor público teve rombo de R$ 12,4 bilhões e a dívida bruta subiu para 83,6% do PIB (Banco Central). Sem cortar gasto, como o juro vai cair de verdade?"
   }
 ]
