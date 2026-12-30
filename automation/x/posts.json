@@ -2325,5 +2325,40 @@
     "type": "post",
     "text": "ATENÇÃO: PETRÓLEO A US$ 90 ESTÁ 46% MAIS CARO QUE HÁ UM ANO\n\nO Brent era negociado a US$ 90,42 na manhã desta terça (29/12), contra US$ 61,73 um ano atrás (Fortune).\n\nPetróleo caro chega no combustível, no frete e no preço do mercado. Sobra menos no orçamento de 2027.",
     "image": "automation/x/imagens/2026-12-29-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-1",
+    "publishAt": "2026-12-30T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BITCOIN CAI 2% E PERDE OS US$ 48 MIL\n\nA queda veio na madrugada desta quarta (30/12), com o juro de 10 anos dos EUA acima de 5% (Cryptowisser). O índice de medo e ganância está em 10, medo extremo.\n\nJuro alto lá fora tira dinheiro do risco. Cripto sente primeiro.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-2",
+    "publishAt": "2026-12-30T09:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: JURO DE 10 ANOS DOS EUA BATE 5,105%, MAIOR NÍVEL DESDE 4/12\n\nO Fed subiu o juro para 4,00% a 4,25% em dezembro, e a ata da reunião sai hoje, às 16h de Brasília (Investing.com).\n\nQuando o dinheiro fica caro nos EUA, o crédito fica caro no mundo todo. Inclusive aqui.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-3",
+    "publishAt": "2026-12-30T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: IBOVESPA SOBE 0,74%, MAS DEZEMBRO AINDA ACUMULA QUEDA DE 5,68%\n\nO índice fechou a terça (29/12) aos 168.225 pontos. Hoje é o último pregão de 2026 na B3.\n\nUm dia bom não apaga um mês ruim. Quem investe olha o prazo longo, não o pregão.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-4",
+    "publishAt": "2026-12-30T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: RECEITA DÁ ATÉ 28 DE FEVEREIRO PARA REGULARIZAR O CNPJ TÉCNICO SEM MULTA\n\nO prazo era 31/12. CBS, IBS e Imposto Seletivo passam a ser cobrados em 1º/3/2027 (Receita e Comitê Gestor do IBS).\n\nPrazo maior não é motivo para deixar para a última semana.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-5",
+    "publishAt": "2026-12-30T12:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ROMBO DO GOVERNO CAI 55% EM NOVEMBRO, PARA R$ 9,1 BILHÕES\n\nUm ano antes, tinha sido R$ 20,1 bilhões. No ano, soma R$ 47 bilhões (Tesouro, 29/12).\n\nA receita subiu mais que a despesa. Mas o gasto segue acima da inflação: conta só fecha com gasto sob controle.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-5.jpg"
   }
 ]
