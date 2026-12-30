@@ -2366,5 +2366,40 @@
     "publishAt": "2026-12-30T13:00:00-03:00",
     "type": "post",
     "text": "Déficit pequeno não basta quando o juro corre por fora. Em novembro o setor público teve rombo de R$ 12,4 bilhões e a dívida bruta subiu para 83,6% do PIB (Banco Central). Sem cortar gasto, como o juro vai cair de verdade?"
+  },
+  {
+    "id": "2026-12-30-x-noticia-6",
+    "publishAt": "2026-12-30T15:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BRASIL FECHA 12.751 VAGAS COM CARTEIRA EM NOVEMBRO\n\nPior novembro da série do Novo Caged, iniciada em 2020. O mercado esperava abertura de 27.500 vagas (Ministério do Trabalho, hoje).\n\nEmprego esfriando: hora de segurar parcela nova e montar reserva.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-6.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-7",
+    "publishAt": "2026-12-30T16:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: BOLSAS DOS EUA CAEM NO PENÚLTIMO PREGÃO DE 2026\n\nO S&P 500 recuava 0,5%, o Dow Jones 0,6% e o Nasdaq quase 0,7% nesta quarta (30/12), com a ata do Fed no radar (Yahoo Finance).\n\nJuro alto lá fora encarece o dinheiro no mundo todo, inclusive o crédito aqui.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-7.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-8",
+    "publishAt": "2026-12-30T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: BITCOIN CAMINHA PARA FECHAR 2026 COM QUEDA DE 44%\n\nEra negociado perto de US$ 48.600 nesta quarta (30/12). Fechou 2025 a US$ 87.498 e só em dezembro cai cerca de 18% (Coinbase).\n\nCripto pode cair metade em um ano. Só entra dinheiro que não vai fazer falta.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-8.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-9",
+    "publishAt": "2026-12-30T19:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: ROMBO DAS ESTATAIS FEDERAIS BATE RECORDE DE R$ 11,8 BILHÕES\n\nDéficit de janeiro a novembro, o maior da série iniciada em 2002. Não inclui Petrobras, Eletrobras e bancos públicos (Banco Central, hoje).\n\nEstatal no vermelho pesa na conta pública, e ela pesa no juro.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-9.jpg"
+  },
+  {
+    "id": "2026-12-30-x-noticia-10",
+    "publishAt": "2026-12-30T21:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: PETRÓLEO CHEGA A CAIR 2% E O BRENT VAI A US$ 85\n\nO barril do Brent recuou a US$ 85 na manhã desta quarta (30/12), no penúltimo dia de negócios do ano (Yahoo Finance).\n\nPetróleo mais barato demora a chegar na bomba, mas é o primeiro passo para aliviar o combustível.",
+    "image": "automation/x/imagens/2026-12-30-x-noticia-10.jpg"
   }
 ]
