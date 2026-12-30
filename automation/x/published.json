@@ -2084,8 +2084,13 @@
     "lastAttemptAt": "2026-12-30T11:42:07.714Z"
   },
   "2026-12-30-x-noticia-1": {
+    "attempts": 2,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-30T12:03:14.313Z"
+  },
+  "2026-12-30-x-fio-coca-cola-5-centavos": {
     "attempts": 1,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-30T11:42:08.046Z"
+    "lastAttemptAt": "2026-12-30T12:03:13.918Z"
   }
 }
