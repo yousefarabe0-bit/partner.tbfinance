@@ -2164,8 +2164,8 @@
     "lastAttemptAt": "2026-12-31T14:56:11.581Z"
   },
   "2026-12-31-x-noticia-4": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2026-12-31T14:56:11.952Z"
+    "lastAttemptAt": "2026-12-31T15:03:13.995Z"
   }
 }
