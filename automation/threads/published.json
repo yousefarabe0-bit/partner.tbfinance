@@ -746,5 +746,10 @@
     "attempts": 3,
     "lastError": "me/threads: API access blocked.",
     "lastAttemptAt": "2026-12-31T06:33:10.007Z"
+  },
+  "2026-12-31-th-noticia-1": {
+    "attempts": 1,
+    "lastError": "me/threads: API access blocked.",
+    "lastAttemptAt": "2026-12-31T14:02:02.037Z"
   }
 }
