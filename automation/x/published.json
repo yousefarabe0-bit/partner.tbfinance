@@ -2142,5 +2142,15 @@
     "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "lastAttemptAt": "2026-12-31T10:31:54.071Z"
+  },
+  "2026-12-31-x-fio-janeiro-mes-mais-caro": {
+    "attempts": 1,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-31T12:03:09.961Z"
+  },
+  "2026-12-31-x-noticia-1": {
+    "attempts": 1,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2026-12-31T12:03:10.317Z"
   }
 }
