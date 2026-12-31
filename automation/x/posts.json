@@ -2401,5 +2401,40 @@
     "type": "post",
     "text": "AGORA: PETRÓLEO CHEGA A CAIR 2% E O BRENT VAI A US$ 85\n\nO barril do Brent recuou a US$ 85 na manhã desta quarta (30/12), no penúltimo dia de negócios do ano (Yahoo Finance).\n\nPetróleo mais barato demora a chegar na bomba, mas é o primeiro passo para aliviar o combustível.",
     "image": "automation/x/imagens/2026-12-30-x-noticia-10.jpg"
+  },
+  {
+    "id": "2026-12-31-x-noticia-1",
+    "publishAt": "2026-12-31T08:00:00-03:00",
+    "type": "post",
+    "text": "URGENTE: BITCOIN SALTA E VOLTA AOS US$ 51 MIL NO ÚLTIMO DIA DE 2026\n\nEra negociado a US$ 51.069 nesta quinta (31/12), alta de 4,78% em 24 horas (CoinGlass). No ano, a queda passa de 44%.\n\nUm dia bom não apaga um ano ruim. Cripto, só com dinheiro que aguenta o tranco.",
+    "image": "automation/x/imagens/2026-12-31-x-noticia-1.jpg"
+  },
+  {
+    "id": "2026-12-31-x-noticia-2",
+    "publishAt": "2026-12-31T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: ATA DO FED APONTA MAIS ALTAS DE JURO NOS EUA EM 2027\n\nDivulgada na quarta (30/12), mostra quase todos os dirigentes prevendo nova alta. A taxa está entre 4% e 4,25%. O S&P 500 caiu 0,8% (Exame, AP).\n\nJuro alto lá fora puxa o dólar e o crédito aqui.",
+    "image": "automation/x/imagens/2026-12-31-x-noticia-2.jpg"
+  },
+  {
+    "id": "2026-12-31-x-noticia-3",
+    "publishAt": "2026-12-31T10:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: IBOVESPA FECHA 2026 COM ALTA DE 4,33%\n\nNo último pregão, na quarta (30/12), caiu 0,07% e terminou aos 168.104 pontos. Só em dezembro, perdeu 5,74% (InfoMoney, Suno).\n\nAno no azul com dezembro no vermelho: quem olha a bolsa todo dia sofre à toa.",
+    "image": "automation/x/imagens/2026-12-31-x-noticia-3.jpg"
+  },
+  {
+    "id": "2026-12-31-x-noticia-4",
+    "publishAt": "2026-12-31T11:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: DÓLAR FECHA 2026 EM ALTA DE 4,39%, A R$ 5,73\n\nNo último pregão, na quarta (30/12), subiu 0,92%. Em dezembro, a alta foi de 2,90% (Gazeta Mercantil, Campo Grande News).\n\nViagem e produto importado começam 2027 mais caros. Ponha isso no orçamento de janeiro.",
+    "image": "automation/x/imagens/2026-12-31-x-noticia-4.jpg"
+  },
+  {
+    "id": "2026-12-31-x-noticia-5",
+    "publishAt": "2026-12-31T12:30:00-03:00",
+    "type": "post",
+    "text": "URGENTE: INDÚSTRIA DA CHINA ENCOLHE PELO TERCEIRO MÊS SEGUIDO\n\nO PMI oficial subiu de 49,4 para 49,5 em dezembro, mas abaixo de 50 indica contração. Encomendas caíram (CNBC, Bloomberg).\n\nChina fraca costuma comprar menos minério do Brasil, e isso pesa na bolsa daqui.",
+    "image": "automation/x/imagens/2026-12-31-x-noticia-5.jpg"
   }
 ]
