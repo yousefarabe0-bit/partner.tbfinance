@@ -2436,5 +2436,11 @@
     "type": "post",
     "text": "URGENTE: INDÚSTRIA DA CHINA ENCOLHE PELO TERCEIRO MÊS SEGUIDO\n\nO PMI oficial subiu de 49,4 para 49,5 em dezembro, mas abaixo de 50 indica contração. Encomendas caíram (CNBC, Bloomberg).\n\nChina fraca costuma comprar menos minério do Brasil, e isso pesa na bolsa daqui.",
     "image": "automation/x/imagens/2026-12-31-x-noticia-5.jpg"
+  },
+  {
+    "id": "2026-12-31-x-opiniao",
+    "publishAt": "2026-12-31T13:00:00-03:00",
+    "type": "post",
+    "text": "Atrelar benefício ao salário mínimo faz o gasto crescer no piloto automático. Em 2027 o piso vai a R$ 1.743, alta de 7,53% sobre os R$ 1.621 de 2026 (Decreto 13.219), e os benefícios do INSS no piso sobem junto. Sem rever a regra, quem paga a conta sem mais imposto?"
   }
 ]
