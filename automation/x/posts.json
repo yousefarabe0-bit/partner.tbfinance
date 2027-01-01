@@ -2512,5 +2512,11 @@
     "type": "post",
     "text": "AGORA: CHINA APLICA TARIFA MENOR A 936 PRODUTOS IMPORTADOS EM 2027\n\nA tabela nova vale desde hoje (1º/1), com taxas abaixo da padrão para componentes, minérios, remédios e bens de consumo (China Briefing).\n\nPorta mais aberta na China pode ajudar quem exporta, como o Brasil.",
     "image": "automation/x/imagens/2027-01-01-x-noticia-5.jpg"
+  },
+  {
+    "id": "2027-01-01-x-opiniao",
+    "publishAt": "2027-01-01T13:00:00-03:00",
+    "type": "post",
+    "text": "Imposto mais simples só vale se não vier mais caro. Desde hoje a CBS substitui o PIS e a Cofins, e o IPI vai a zero para quase todos os produtos (Receita Federal). Se a carga total subir na transição, o ganho some. Quem garante que a conta do consumidor não aumenta?"
   }
 ]
