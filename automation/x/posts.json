@@ -2477,5 +2477,40 @@
     "type": "post",
     "text": "ALERTA: CMN CORTA JURO DO MINHA CASA, MINHA VIDA PARA A FAIXA 3\n\nRenda de R$ 5.000,01 a R$ 7.600, recursos do Fundo Social: a taxa cai de 8,16% para 7,50% ao ano. Cotista do FGTS: de 7,66% para 7% (Agência Brasil).\n\nEm 30 anos de financiamento, meio ponto muda a conta toda.",
     "image": "automation/x/imagens/2026-12-31-x-noticia-10.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-1",
+    "publishAt": "2027-01-01T08:00:00-03:00",
+    "type": "post",
+    "text": "AGORA: BITCOIN COMEÇA 2027 ABAIXO DE US$ 50 MIL\n\nEra negociado perto de US$ 49.200 na madrugada desta sexta (1º/1), depois de bater US$ 51.691 no dia 31 (CoinGlass, CryptoTimes).\n\nVirar o ano não muda a cripto: quem entra precisa aguentar queda de uma noite para o dia.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-1.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-2",
+    "publishAt": "2027-01-01T09:30:00-03:00",
+    "type": "post",
+    "text": "ALERTA: S&P 500 FECHA 2026 COM ALTA DE 6,1%, O PIOR ANO DESDE 2022\n\nTerminou aos 7.265,61 pontos, depois de cair 0,9% no último pregão, na quinta (31/12). O Fed subiu o juro duas vezes no ano (CNN, Yahoo Finance).\n\nJuro alto esfria até a bolsa americana. Aqui, esfria o crédito.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-2.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-3",
+    "publishAt": "2027-01-01T10:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: LCI E LCA NOVAS PASSAM A PAGAR 5% DE IMPOSTO DE RENDA\n\nVale para títulos emitidos e pagos desde hoje (1º/1). Quem aplicou até 31/12 segue isento até o vencimento (Lei 15.588/2026).\n\nAntes de renovar a aplicação, compare a taxa já descontado o imposto.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-3.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-4",
+    "publishAt": "2027-01-01T11:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: TETO DO MEI SOBE PARA R$ 110 MIL POR ANO A PARTIR DE HOJE\n\nEram R$ 81 mil. O microempreendedor também passa a poder contratar até 2 empregados (Lei Complementar 238/2026, Contábeis).\n\nMais espaço para crescer. Só não misture o caixa da empresa com o seu.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-4.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-5",
+    "publishAt": "2027-01-01T12:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: CHINA APLICA TARIFA MENOR A 936 PRODUTOS IMPORTADOS EM 2027\n\nA tabela nova vale desde hoje (1º/1), com taxas abaixo da padrão para componentes, minérios, remédios e bens de consumo (China Briefing).\n\nPorta mais aberta na China pode ajudar quem exporta, como o Brasil.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-5.jpg"
   }
 ]
