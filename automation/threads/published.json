@@ -758,8 +758,8 @@
     "lastAttemptAt": "2026-12-31T22:02:26.530Z"
   },
   "2026-12-31-th-conversa": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "me/threads: API access blocked.",
-    "lastAttemptAt": "2026-12-31T22:02:26.332Z"
+    "lastAttemptAt": "2027-01-01T02:02:02.692Z"
   }
 }
