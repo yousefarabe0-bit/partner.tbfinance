@@ -2229,18 +2229,18 @@
     "lastAttemptAt": "2027-01-01T18:01:22.203Z"
   },
   "2027-01-01-x-noticia-5": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2027-01-01T18:01:22.591Z"
+    "lastAttemptAt": "2027-01-01T18:02:34.731Z"
   },
   "2027-01-01-x-opiniao": {
-    "attempts": 2,
+    "attempts": 3,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2027-01-01T18:01:22.639Z"
+    "lastAttemptAt": "2027-01-01T18:02:34.801Z"
   },
   "2027-01-01-x-noticia-6": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2027-01-01T18:01:23.046Z"
+    "lastAttemptAt": "2027-01-01T18:02:35.211Z"
   }
 }
