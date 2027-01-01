@@ -2518,5 +2518,40 @@
     "publishAt": "2027-01-01T13:00:00-03:00",
     "type": "post",
     "text": "Imposto mais simples só vale se não vier mais caro. Desde hoje a CBS substitui o PIS e a Cofins, e o IPI vai a zero para quase todos os produtos (Receita Federal). Se a carga total subir na transição, o ganho some. Quem garante que a conta do consumidor não aumenta?"
+  },
+  {
+    "id": "2027-01-01-x-noticia-6",
+    "publishAt": "2027-01-01T15:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: LULA SANCIONA LDO DE 2027 COM META DE SUPERÁVIT DE R$ 73,2 BI\n\nSaiu no Diário Oficial de 31/12. Com a margem de tolerância, R$ 36,6 bi já cumprem a meta (Metrópoles).\n\nMeta que aceita a metade não segura gasto. E gasto sem freio volta para você em juro alto.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-6.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-7",
+    "publishAt": "2027-01-01T16:30:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: TRUMP SOBE PARA 35% A TARIFA SOBRE CARROS E PEÇAS DO CANADÁ\n\nEra 25%. O início depende de aviso do Departamento de Comércio. O Canadá chamou de injustificada (CNBC, NPR).\n\nGuerra de tarifa encarece carro e pressiona a inflação no mundo todo.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-7.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-8",
+    "publishAt": "2027-01-01T18:00:00-03:00",
+    "type": "post",
+    "text": "ALERTA: BITCOIN FECHA 2026 COM QUEDA DE 43,6%, O SEGUNDO ANO SEGUIDO NO VERMELHO\n\nTerminou perto de US$ 49.300. Só em dezembro, caiu 17,2%. Pior ano desde 2022 (Cryptonews).\n\nQuem pôs a reserva de emergência em cripto sentiu na pele.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-8.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-9",
+    "publishAt": "2027-01-01T19:30:00-03:00",
+    "type": "post",
+    "text": "AGORA: SALÁRIO MÍNIMO DE R$ 1.743 PASSA A VALER HOJE\n\nSão R$ 122 a mais que em 2026. Com carteira assinada, o valor novo cai no pagamento de fevereiro. Aposentadoria de um mínimo sobe junto (Agência Brasil).\n\nAumento de salário não é licença para parcelar mais.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-9.jpg"
+  },
+  {
+    "id": "2027-01-01-x-noticia-10",
+    "publishAt": "2027-01-01T21:00:00-03:00",
+    "type": "post",
+    "text": "ATENÇÃO: OURO FECHA 2026 COM QUEDA DE CERCA DE 17%, O PIOR ANO DESDE 2013\n\nA alta de juros dos bancos centrais tirou força do metal, perto de 36% abaixo do recorde de janeiro (CNBC).\n\nNenhum porto seguro é seguro o tempo todo. Dividir o dinheiro ainda é a regra.",
+    "image": "automation/x/imagens/2027-01-01-x-noticia-10.jpg"
   }
 ]
