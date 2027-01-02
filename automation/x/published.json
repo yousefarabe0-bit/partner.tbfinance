@@ -2264,13 +2264,18 @@
     "lastAttemptAt": "2027-01-02T10:55:15.528Z"
   },
   "2027-01-02-x-fio-netflix-dvd": {
-    "attempts": 1,
+    "attempts": 2,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2027-01-02T12:02:21.559Z"
+    "lastAttemptAt": "2027-01-02T13:02:19.565Z"
   },
   "2027-01-02-x-noticia-1": {
+    "attempts": 2,
+    "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "lastAttemptAt": "2027-01-02T13:02:20.033Z"
+  },
+  "2027-01-02-x-noticia-2": {
     "attempts": 1,
     "lastError": "HTTP 402 {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
-    "lastAttemptAt": "2027-01-02T12:02:21.923Z"
+    "lastAttemptAt": "2027-01-02T13:02:20.470Z"
   }
 }
